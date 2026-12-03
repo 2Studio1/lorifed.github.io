@@ -364,7 +364,7 @@ let cl = '';
 const tutti = [...R, K];
 for (let i = 0; i < 170; i++) { const a = rnd() * 6.283, d = Math.sqrt(rnd()) * 58, c = tutti[i % tutti.length].col; cl += `<circle cx="${(CX + Math.cos(a) * d).toFixed(1)}" cy="${(CY + Math.sin(a) * d).toFixed(1)}" r="${(0.7 + rnd() * 1.1).toFixed(2)}" fill="${c}" opacity="${(0.35 + rnd() * 0.5).toFixed(2)}"/>`; }
 for (let i = 0; i < 46; i++) { const a = rnd() * 6.283, d = rnd() * 54, b = a + (rnd() - .5) * 1.6, e = rnd() * 54; cl += `<line x1="${(CX + Math.cos(a) * d).toFixed(1)}" y1="${(CY + Math.sin(a) * d).toFixed(1)}" x2="${(CX + Math.cos(b) * e).toFixed(1)}" y2="${(CY + Math.sin(b) * e).toFixed(1)}" stroke="#8b91a3" stroke-width=".35" opacity=".35"/>`; }
-s += `<g id="nuvola">${cl}<circle cx="${CX}" cy="${CY}" r="23" fill="#0b0d14" stroke="#D97757" stroke-opacity=".55"/><svg x="${CX - 15}" y="${CY - 15}" width="30" height="30" viewBox="0 0 24 24">${I.claude}</svg>
+s += `<g id="nuvola">${cl}</g><g id="claude"><circle cx="${CX}" cy="${CY}" r="23" fill="#0b0d14" stroke="#D97757" stroke-opacity=".55"/><svg x="${CX - 15}" y="${CY - 15}" width="30" height="30" viewBox="0 0 24 24">${I.claude}</svg>
 <rect x="${CX - 30}" y="${CY + 27}" width="60" height="16" rx="8" fill="#0b0d14" stroke="#D97757" stroke-opacity=".5"/><text x="${CX}" y="${CY + 39}" text-anchor="middle" style="font:700 9.5px/1 'IN';letter-spacing:.14em;fill:#D97757">CLAUDE</text></g>`;
 // reparti: hub numerato + un nodo per agente
 const P = {};
