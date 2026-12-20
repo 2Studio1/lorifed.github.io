@@ -76,6 +76,7 @@
       '<div class="pk-campi">'+
         '<div class="pk-campo"><label for="pkNome">'+L('Full name *','Nome e cognome *')+'</label><input id="pkNome" autocomplete="name" required></div>'+
         '<div class="pk-campo"><label for="pkEmail">Email *</label><input id="pkEmail" type="email" autocomplete="email" required></div>'+
+        '<div class="pk-campo"><label for="pkTel">'+L('WhatsApp number *','Numero WhatsApp *')+'</label><input id="pkTel" type="tel" autocomplete="tel" inputmode="tel" required placeholder="+39 ..."></div>'+
         '<div class="pk-campo"><label for="pkAzienda">'+L('Company *','Azienda *')+'</label><input id="pkAzienda" autocomplete="organization" required></div>'+
         '<div class="pk-campo"><label for="pkSito">'+L('Website <span>(optional)</span>','Sito <span>(facoltativo)</span>')+'</label><input id="pkSito" autocomplete="url" placeholder="'+L('yoursite.com','tuosito.it')+'"></div>'+
         '<label class="pk-ok"><input type="checkbox" id="pkOk"> '+L('I agree to the processing of my data so you can get back to me. No newsletters, no lists.','Acconsento al trattamento dei dati per essere ricontattato. Niente newsletter, niente liste.')+'</label>'+
@@ -85,7 +86,7 @@
       '<p class="pk-sr" aria-live="polite" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)"></p></section>'+
     '<section class="pk-step pk-res" data-s="4"><span class="pk-kick">'+L('Your agent plan','Il tuo piano di agenti')+'</span><h2 id="pkT4" tabindex="-1"></h2>'+
       '<p class="pk-sub pk-why"></p><ul class="pk-ags"></ul><div class="pk-tot"></div>'+
-      '<p class="pk-nota">'+L('Prices from our catalogue, one-off + VAT. We check the plan with you on the call: nothing to pay now.','Prezzi dal nostro catalogo, una tantum + IVA. Rivediamo il piano insieme in call: ora non paghi niente.')+'</p></section>'+
+      '<p class="pk-nota">'+L('Prices from our catalogue, one-off + VAT. Message me on WhatsApp: I reply myself and, if it makes sense, we book a call. Nothing to pay now.','Prezzi dal nostro catalogo, una tantum + IVA. Scrivimi su WhatsApp: ti rispondo io e, se ha senso, fissiamo una call. Ora non paghi niente.')+'</p></section>'+
     (MODALE?'<section class="pk-step" data-s="5"><h2 id="pkT5" tabindex="-1">'+L('Pick a time for the call.','Scegli quando fare la call.')+'</h2>'+
       '<p class="pk-sub">'+L('Thirty minutes on Google Meet. We go through your plan together.','Trenta minuti su Google Meet. Guardiamo insieme il tuo piano.')+'</p><div id="prenota">'+
       '<div class="scheda"><div class="passo"><b>01</b><span>'+L('Pick a time','Scegli quando')+'</span><i class="fuso" id="fuso"></i></div>'+
@@ -165,6 +166,7 @@
       if(!R.rev) return [L('Pick a revenue range, or "Rather not say".','Scegli una fascia di fatturato, o «Preferisco non dirlo».'),$('[data-k="rev"] .pk-opt',pk)];
       if(!val('pkNome')) return [L('Add your name.','Scrivi il tuo nome.'),$('#pkNome',pk),1];
       if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val('pkEmail'))) return [L('Add a valid email.','Scrivi un’email valida.'),$('#pkEmail',pk),1];
+      if(val('pkTel').replace(/\D/g,'').length<8) return [L('Add your WhatsApp number.','Scrivi il tuo numero WhatsApp.'),$('#pkTel',pk),1];
       if(!val('pkAzienda')) return [L('Add your company name.','Scrivi il nome dell’azienda.'),$('#pkAzienda',pk),1];
       if(!$('#pkOk',pk).checked) return [L('Tick the consent to go on.','Spunta il consenso per andare avanti.'),$('#pkOk',pk)];
     }
@@ -179,7 +181,7 @@
     lab.textContent = i<3 ? L('Step ','Passo ')+(i+1)+L(' of 3',' di 3') : (i===5 ? L('Pick a time','Scegli quando') : (i===3 ? '' : L('Your plan','Il tuo piano')));
     bBack.hidden = i===0 || i===3;
     bNext.hidden = i===3 || i===5;
-    bNext.innerHTML = i===2 ? L('Build my plan &rarr;','Crea il mio piano &rarr;') : (i===4 ? L('Pick a time &rarr;','Scegli quando &rarr;') : L('Continue &rarr;','Continua &rarr;'));
+    bNext.innerHTML = i===2 ? L('Build my plan &rarr;','Crea il mio piano &rarr;') : (i===4 ? L('Message me on WhatsApp &rarr;','Scrivimi su WhatsApp &rarr;') : L('Continue &rarr;','Continua &rarr;'));
     err.textContent='';
     if(fuoco!==false){
       var h=$('.pk-step.on h2',pk); if(h) h.focus({preventScroll:true});
@@ -193,7 +195,7 @@
       if(cur===2) return costruisci();
       return vai(cur+1);
     }
-    if(cur===4) calendario();
+    if(cur===4) whatsapp();
   }
   bNext.addEventListener('click',avanti);
   bBack.addEventListener('click',function(){ vai(cur===4?2:cur-1) });
@@ -312,7 +314,7 @@
   }
   function raccogli(tipo){
     return {tipo:tipo, quando_inviato:new Date().toISOString(),
-      nome:val('pkNome'), azienda:val('pkAzienda'), email:val('pkEmail'), telefono:'', sito:val('pkSito'),
+      nome:val('pkNome'), azienda:val('pkAzienda'), email:val('pkEmail'), telefono:val('pkTel'), sito:val('pkSito'),
       dimensione:R.team, fatturato:R.rev, fascia:'', aree:R.needs.map(function(k){ return N[k].t }).join(', '), dove:'', quando:'',
       agente:PICK.agente?PICK.agente.slug:(PICK.piano?'piano-'+PICK.piano.k:(PLAN?PLAN.primo.slug:'')),
       racconto:riepilogo(), pagina:location.href};
@@ -322,6 +324,21 @@
     try{ fetch(CONFIG.ENDPOINT,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(dati)}).catch(function(){}) }catch(_e){}
   }
   window.__candidatura=function(){ return raccogli('prenotazione') };   /* letto da js/calendario.js alla conferma */
+
+  /* --- dopo il piano: WhatsApp con il riepilogo, la call si fissa in chat (decisione di Lorenzo 19/12) --- */
+  function whatsapp(){
+    var ALFA='ABCDEFGHJKLMNPQRSTUVWXYZ23456789', codice='';
+    try{ var rnd=crypto.getRandomValues(new Uint8Array(6)); for(var k=0;k<6;k++) codice+=ALFA[rnd[k]&31] }catch(_c){}
+    var d=raccogli('whatsapp'); d.racconto+='\nCodice WhatsApp: '+codice; invia(d);
+    var testo=L('Hi, I\u2019m ','Ciao, sono ')+val('pkNome')+L(' from ',' di ')+val('pkAzienda')+L('. I filled in the form on 21studio.io.','. Ho compilato il modulo su 21studio.io.')+
+      '\n'+L('Business: ','Attività: ')+B[R.biz].t+
+      '\n'+L('To hand over: ','Da affidare: ')+R.needs.map(function(k){ return N[k].t }).join(', ')+
+      '\n'+L('People: ','Persone: ')+R.team+' · '+L('Revenue: ','Fatturato: ')+R.rev+
+      (codice?'\n#'+codice:'');
+    var url='https://wa.me/'+((window.CONFIG&&CONFIG.WHATSAPP)||'393924311252')+'?text='+encodeURIComponent(testo);
+    var w=window.open(url,'_blank');   /* con 'noopener' window.open torna sempre null */
+    if(w) w.opener=null; else location.href=url;
+  }
 
   /* --- calendario: quello di contatti.html (js/calendario.js), col modulo gia' compilato --- */
   function calendario(){
