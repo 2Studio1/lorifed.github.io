@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>21studio — An AI agent for every department of your business</title>
-<meta name="description" content="26 AI agents in 9 departments, built around your business. We install and tune them for you. Pay once, and the agent is yours.">
+<meta name="description" content="26 AI agents across 9 departments, built on your business. We install and fine-tune them. Pay once and the agent stays yours.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..800&family=Inter:wght@400..700&family=Inter+Tight:wght@700&family=JetBrains+Mono:wght@400;500&family=Caveat:wght@500&family=Newsreader:opsz,wght@6..72,400&display=swap">
@@ -1695,6 +1695,7 @@ section#trio.ccp::before{content:"";position:absolute;inset:0;pointer-events:non
 .ccp-dot::after{opacity:.3}
 .ccp-cfg article b{flex:1;min-width:0;font-size:.88rem;font-weight:600;letter-spacing:-.016em;color:var(--ccp-t3);
   white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:color .35s ease}
+.ccp-cfg article{flex-wrap:wrap;row-gap:2px}.ccp-cfg article b{flex:1 0 auto;white-space:normal;line-height:1.15} /* it: nomi reparto più lunghi, vanno a capo invece di troncarsi */
 .ccp-cfg article u{flex:none;text-decoration:none;font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ccp-t3)}
 .ccp-cfg article.is-on{border-color:rgba(183,193,126,.32);background:rgba(183,193,126,.06)}
 .ccp-cfg article.is-on .ccp-dot{opacity:1;transform:none;filter:none}
@@ -1736,6 +1737,7 @@ section#trio.ccp::before{content:"";position:absolute;inset:0;pointer-events:non
   .ccp-orbs u{font-size:11px;letter-spacing:.02em}
   .ccp-row,.ccp-row.low{grid-template-columns:repeat(2,minmax(0,1fr))}
   .ccp-cfg article u{display:none}
+  .ccp-cfg article b{font-size:.8rem}
   .ccp-cfg article{padding:9px 11px}
   .ccp-cfp{gap:5px}
   .ccp-cfb{font-size:10px;padding:6px 10px}
@@ -1797,6 +1799,27 @@ footer.ft a:focus-visible{outline:2px solid #B7C17E;outline-offset:3px;border-ra
 <link rel="stylesheet" href="css/analisi.css">
 <link rel="stylesheet" href="css/prenota.css">
 <link rel="stylesheet" href="css/apple-motion.css">
+<style>/* 20/12/2026 */
+.hx-row{display:grid;grid-template-columns:repeat(10,minmax(0,84px));gap:10px 4px;justify-content:center;width:100%}
+.hx-ag{min-width:0;width:100%}
+.fx-stats span strong{color:var(--ox-t1,#151812);font-weight:600}
+.why .ox-ico{border-color:transparent}
+.why .ox-ico svg{stroke:#fff}
+.why .ox-card:nth-child(1) .ox-ico{background:linear-gradient(180deg,#A9BC4A,#5D7022)}
+.why .ox-card:nth-child(2) .ox-ico{background:linear-gradient(180deg,#6FAFA2,#2F6B62)}
+.why .ox-card:nth-child(3) .ox-ico{background:linear-gradient(180deg,#C9C243,#8A8320)}
+.why .ox-card:nth-child(4) .ox-ico{background:linear-gradient(180deg,#82AA88,#3F6A4C)}
+.why .ox-card:nth-child(5) .ox-ico{background:linear-gradient(180deg,#8CC7A6,#3F8466)}
+.why .ox-card:nth-child(6) .ox-ico{background:linear-gradient(180deg,#BBAE62,#75692C)}
+@media(max-width:900px){.hx-row{grid-template-columns:repeat(5,minmax(0,1fr))}}
+.hx-off{list-style:none;margin:18px auto 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.hx-off li{padding:7px 14px;border-radius:999px;background:rgba(183,193,126,.22);border:1px solid rgba(92,106,50,.28);font-size:13.5px;font-weight:600;color:#2F3A14}
+.hx-off li::before{content:"\2713";margin-right:7px;color:#5C6A32}
+.g-off{list-style:none;margin:14px 0 4px;padding:0;display:grid;gap:8px}
+.g-off li{display:block;text-align:left;font-size:14.5px;line-height:1.45;color:rgba(255,255,255,.72);padding-left:24px;position:relative}
+.g-off li::before{content:"\2713";position:absolute;left:0;color:#B7C17E;font-weight:700}
+.g-off b{color:#fff;font-weight:600}
+</style>
 <!-- lingue: scritto da _nav.py -->
 <link rel="canonical" href="https://21studio.io/">
 <link rel="alternate" hreflang="en" href="https://21studio.io/">
@@ -1810,7 +1833,7 @@ footer.ft a:focus-visible{outline:2px solid #B7C17E;outline-offset:3px;border-ra
   <link rel="stylesheet" href="css/megamenu.css">
   <div class="mh-shell">
     <div class="mh-bar">
-      <a href="index.html" class="mh-brand wm" aria-label="21studio, go to the home page">21STUDIO</a>
+      <a href="index.html" class="mh-brand wm" aria-label="21studio, home">21STUDIO</a>
       <nav class="mh-links" aria-label="Sections">
         <div class="mm" data-mm>
           <a class="mm-a" href="servizi/agenti/index.html" aria-haspopup="true" aria-expanded="false" aria-controls="mmP">Agents<svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></a>
@@ -1831,19 +1854,19 @@ footer.ft a:focus-visible{outline:2px solid #B7C17E;outline-offset:3px;border-ra
               <li><a href="servizi/agenti/documenti.html"><span class="orb-w" aria-hidden="true"><span class="orb" data-o="8"><svg viewBox="0 0 24 24"><path d="M14 3H7a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V7z"/><path d="M14 3v4h4"/><path d="M9.5 12.5h5M9.5 16h3.5"/></svg></span><b>D</b></span><span class="mm-t"><b>Documents</b><span>Invoices, quotes and contracts drafted in minutes.</span></span></a></li>
               <li><a href="servizi/agenti/automazioni.html"><span class="orb-w" aria-hidden="true"><span class="orb" data-o="9"><svg viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M4.3 7.7L12 12l7.7-4.3"/><path d="M12 12v8.6"/></svg></span><b>A</b></span><span class="mm-t"><b>Automations</b><span>Your apps talk to each other.</span></span></a></li>
             </ul>
-            <a class="mm-tutti" href="servizi/agenti/index.html">Browse all agents <span aria-hidden="true">&nearr;</span></a>
+            <a class="mm-tutti" href="servizi/agenti/index.html">See all agents <span aria-hidden="true">&nearr;</span></a>
             </div>
             <div class="mm-dx">
-              <a class="mm-feat" href="index.html#pricing">
+              <a class="mm-feat" href="index.html#garanzia">
                 <span class="mm-k">Featured</span>
-                <b>Your whole company, in one pack</b>
-                <span class="mm-d">All 16 available agents, installed and working as one team.</span>
+                <b>Custom AI system</b>
+                <span class="mm-d">Agents working together on your company’s processes. First version in 48 hours.</span>
                 <span class="mh-orbs" aria-hidden="true"><i data-o="1"></i><i data-o="3"></i><i data-o="4"></i><i data-o="6"></i><i data-o="8"></i></span>
-                <span class="mm-pr">&euro;2,490 <small>once + VAT</small></span>
-                <span class="mm-go">See the pack <span aria-hidden="true">&nearr;</span></span>
+                <span class="mm-pr">from &euro;1,500 <small>+ VAT</small></span>
+                <span class="mm-go">See how it works <span aria-hidden="true">&nearr;</span></span>
               </a>
               <a class="mm-mese" href="abbonamento.html">
-                <span class="mm-k">Prefer monthly?</span>
+                <span class="mm-k">Prefer to pay monthly?</span>
                 <b>Plans from &euro;79/month</b>
                 <span class="mm-d">AI credits included.</span>
                 <span class="mm-fr" aria-hidden="true">&rarr;</span>
@@ -1853,7 +1876,7 @@ footer.ft a:focus-visible{outline:2px solid #B7C17E;outline-offset:3px;border-ra
           </div>
         </div>
         <a href="index.html#how-it-works">How it works</a>
-        <a href="index.html#custom">Custom</a>
+        <a href="index.html#garanzia">Custom</a>
         <a href="contatti.html">Contact</a>
       </nav>
       <div class="mh-dx">
@@ -1862,7 +1885,7 @@ footer.ft a:focus-visible{outline:2px solid #B7C17E;outline-offset:3px;border-ra
           <span class="mh-cta-t">Book a call</span>
           <span class="mh-orbs" aria-hidden="true"><i data-o="1"></i><i data-o="3"></i><i data-o="4"></i><i data-o="6"></i><i data-o="8"></i></span>
         </a>
-        <button class="mh-tog" id="mhTog" type="button" aria-expanded="false" aria-controls="mhMenu" aria-label="Open the menu">
+        <button class="mh-tog" id="mhTog" type="button" aria-expanded="false" aria-controls="mhMenu" aria-label="Open menu">
           <span aria-hidden="true"></span>
         </button>
       </div>
@@ -1871,7 +1894,7 @@ footer.ft a:focus-visible{outline:2px solid #B7C17E;outline-offset:3px;border-ra
       <nav aria-label="Sections (menu)">
         <a href="servizi/agenti/index.html">Agents</a>
         <a href="index.html#how-it-works">How it works</a>
-        <a href="index.html#custom">Custom</a>
+        <a href="index.html#garanzia">Custom</a>
         <a href="contatti.html">Contact</a>
       </nav>
       <div class="mh-lang mh-lang-m" role="group" aria-label="Language"><span aria-current="true">EN</span><a href="it/index.html" hreflang="it" lang="it" aria-label="Italiano">IT</a></div>
@@ -1895,29 +1918,29 @@ footer.ft a:focus-visible{outline:2px solid #B7C17E;outline-offset:3px;border-ra
   <div class="hx-bg" aria-hidden="true"><canvas class="hx-ascii"></canvas></div>
 
   <div class="inner">
-    <span class="hx-eyebrow">AI agents, built around your business</span>
     <h1 id="h1">
-      <span class="h1r">When you stop,</span> <span class="h1r">your business stops.</span>
+      <span class="h1r">When you stop,</span> <span class="h1r">everything stops.</span>
     </h1>
-    <p class="lead" id="herolead"><span>An AI agent for every department, tuned to the way you work.</span></p>
+    <p class="lead" id="herolead"><span>AI agents working together on your company’s processes.</span></p>
     <div class="bs up" id="herobtn">
-      <a class="b su" href="contatti.html"><i>Book a call</i></a>
-      <a class="hlink" href="servizi/agenti/index.html">See the agents <span aria-hidden="true">&rarr;</span></a>
+      <a class="b su" href="#how-it-works"><i>See how it works</i></a>
+      <a class="hlink" href="servizi/agenti/index.html">Need just one agent? <span aria-hidden="true">&rarr;</span></a>
     </div>
+    <ul class="hx-off" aria-label="L'offerta"><li>Pay once</li><li>Pay only if it works</li><li>30 days of support included</li></ul>
 
     <div class="hx-agents up" id="heroagents">
-      <p class="hx-lab" id="hxLab">Flagship agents, working 24/7</p>
+      <p class="hx-lab" id="hxLab">Top agents, working 24/7</p>
       <ul class="hx-row" aria-labelledby="hxLab">
-        <li><a class="hx-ag" href="servizi/agenti/trova-clienti.html"><span class="hx-oi" aria-hidden="true"><span class="hx-ic" data-o="2"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span><b>LF</b></span><span>Lead Finder</span></a><span class="hx-tip" aria-hidden="true"><b>Lead Finder</b><i>Finds companies that fit, writes the email, sends it after your yes.</i></span></li>
+        <li><a class="hx-ag" href="servizi/agenti/trova-clienti.html"><span class="hx-oi" aria-hidden="true"><span class="hx-ic" data-o="2"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span><b>TC</b></span><span>Find Clients</span></a><span class="hx-tip" aria-hidden="true"><b>Find Clients</b><i>Finds the right companies, writes the email, sends it after your yes.</i></span></li>
         <li><a class="hx-ag" href="servizi/agenti/social.html"><span class="hx-oi" aria-hidden="true"><span class="hx-ic" data-o="3"><svg viewBox="0 0 24 24"><path d="M8.5 5.6v12.8a.8.8 0 0 0 1.22.68l10.1-6.4a.8.8 0 0 0 0-1.36L9.72 4.92a.8.8 0 0 0-1.22.68z"/></svg></span><b>S</b></span><span>Social</span></a><span class="hx-tip" aria-hidden="true"><b>Social</b><i>Plans the week and writes posts and carousels in your voice.</i></span></li>
-        <li><a class="hx-ag" href="servizi/agenti/dm-instagram.html"><span class="hx-oi" aria-hidden="true"><span class="hx-ic" data-o="3"><svg viewBox="0 0 24 24"><path d="M8.5 5.6v12.8a.8.8 0 0 0 1.22.68l10.1-6.4a.8.8 0 0 0 0-1.36L9.72 4.92a.8.8 0 0 0-1.22.68z"/></svg></span><b>ID</b></span><span>Instagram DM</span></a><span class="hx-tip" aria-hidden="true"><b>Instagram DM</b><i>Comment a word, get the link in a private message.</i></span></li>
-        <li><a class="hx-ag" href="servizi/agenti/annunci-concorrenti.html"><span class="hx-oi" aria-hidden="true"><span class="hx-ic" data-o="4"><svg viewBox="0 0 24 24"><path d="M3 10.5v3a1 1 0 0 0 1 1h2.5l5.5 4v-13l-5.5 4H4a1 1 0 0 0-1 1z"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6"/><path d="M18.5 6a8.4 8.4 0 0 1 0 12"/></svg></span><b>CA</b></span><span>Competitor Ads</span></a><span class="hx-tip" aria-hidden="true"><b>Competitor Ads</b><i>Every week, your competitors&rsquo; new ads and what to learn from them.</i></span></li>
-        <li><a class="hx-ag" href="servizi/agenti/email.html"><span class="hx-oi" aria-hidden="true"><span class="hx-ic" data-o="7"><svg viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="1.6"/><path d="M3.6 6.5 12 13l8.4-6.5"/></svg></span><b>E</b></span><span>Email</span></a><span class="hx-tip" aria-hidden="true"><b>Email</b><i>Sorts your inbox by urgency and sums it up every morning.</i></span></li>
-        <li><a class="hx-ag" href="servizi/agenti/documenti.html"><span class="hx-oi" aria-hidden="true"><span class="hx-ic" data-o="8"><svg viewBox="0 0 24 24"><path d="M14 3H7a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V7z"/><path d="M14 3v4h4"/><path d="M9.5 12.5h5M9.5 16h3.5"/></svg></span><b>D</b></span><span>Documents</span></a><span class="hx-tip" aria-hidden="true"><b>Documents</b><i>Drafts quotes, invoices and contracts from a request in plain words.</i></span></li>
-        <li><a class="hx-ag" href="servizi/agenti/assistenza-telefono.html"><span class="hx-oi" aria-hidden="true"><span class="hx-ic" data-o="6"><svg viewBox="0 0 24 24"><path d="M20 11.5a8 8 0 0 1-11.7 7.1L4 19.8l1.1-4A8 8 0 1 1 20 11.5z"/><path d="M8.6 11.6h.01M12 11.6h.01M15.4 11.6h.01" class="pt"/></svg></span><b>PS</b></span><span>Phone Support</span></a><span class="hx-tip" aria-hidden="true"><b>Phone Support</b><i>Answers calls, books appointments, passes you the hard cases.</i></span></li>
-        <li><a class="hx-ag" href="servizi/agenti/vendite-telefono.html"><span class="hx-oi" aria-hidden="true"><span class="hx-ic" data-o="2"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span><b>SC</b></span><span>Sales Calls</span></a><span class="hx-tip" aria-hidden="true"><b>Sales Calls</b><i>Calls your contacts, qualifies them and books the meeting.</i></span></li>
+        <li><a class="hx-ag" href="servizi/agenti/dm-instagram.html"><span class="hx-oi" aria-hidden="true"><span class="hx-ic" data-o="3"><svg viewBox="0 0 24 24"><path d="M8.5 5.6v12.8a.8.8 0 0 0 1.22.68l10.1-6.4a.8.8 0 0 0 0-1.36L9.72 4.92a.8.8 0 0 0-1.22.68z"/></svg></span><b>MI</b></span><span>Instagram</span></a><span class="hx-tip" aria-hidden="true"><b>Instagram Messages</b><i>They comment a word, they get the link in private.</i></span></li>
+        <li><a class="hx-ag" href="servizi/agenti/annunci-concorrenti.html"><span class="hx-oi" aria-hidden="true"><span class="hx-ic" data-o="4"><svg viewBox="0 0 24 24"><path d="M3 10.5v3a1 1 0 0 0 1 1h2.5l5.5 4v-13l-5.5 4H4a1 1 0 0 0-1 1z"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6"/><path d="M18.5 6a8.4 8.4 0 0 1 0 12"/></svg></span><b>AC</b></span><span>Competitors</span></a><span class="hx-tip" aria-hidden="true"><b>Competitor Ads</b><i>Every week, competitors’ new ads, and what to learn.</i></span></li>
+        <li><a class="hx-ag" href="servizi/agenti/email.html"><span class="hx-oi" aria-hidden="true"><span class="hx-ic" data-o="7"><svg viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="1.6"/><path d="M3.6 6.5 12 13l8.4-6.5"/></svg></span><b>E</b></span><span>Email</span></a><span class="hx-tip" aria-hidden="true"><b>Email</b><i>Sorts your inbox by urgency and summarizes it every morning.</i></span></li>
+        <li><a class="hx-ag" href="servizi/agenti/documenti.html"><span class="hx-oi" aria-hidden="true"><span class="hx-ic" data-o="8"><svg viewBox="0 0 24 24"><path d="M14 3H7a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V7z"/><path d="M14 3v4h4"/><path d="M9.5 12.5h5M9.5 16h3.5"/></svg></span><b>D</b></span><span>Documents</span></a><span class="hx-tip" aria-hidden="true"><b>Documents</b><i>Prepares quotes, invoices and contracts from a request in your own words.</i></span></li>
+        <li><a class="hx-ag" href="servizi/agenti/assistenza-telefono.html"><span class="hx-oi" aria-hidden="true"><span class="hx-ic" data-o="6"><svg viewBox="0 0 24 24"><path d="M20 11.5a8 8 0 0 1-11.7 7.1L4 19.8l1.1-4A8 8 0 1 1 20 11.5z"/><path d="M8.6 11.6h.01M12 11.6h.01M15.4 11.6h.01" class="pt"/></svg></span><b>AT</b></span><span>Phone</span></a><span class="hx-tip" aria-hidden="true"><b>Phone Support</b><i>Answers calls, books appointments, passes you the tricky cases.</i></span></li>
+        <li><a class="hx-ag" href="servizi/agenti/vendite-telefono.html"><span class="hx-oi" aria-hidden="true"><span class="hx-ic" data-o="2"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span><b>CV</b></span><span>Calls</span></a><span class="hx-tip" aria-hidden="true"><b>Sales Calls</b><i>Calls your contacts, finds out who is interested and books the meeting.</i></span></li>
         <li><a class="hx-ag" href="servizi/agenti/e-commerce.html"><span class="hx-oi" aria-hidden="true"><span class="hx-ic" data-o="5"><svg viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="13" rx="1.6"/><path d="M8.5 20.5h7M12 17.5v3"/></svg></span><b>E</b></span><span>E-commerce</span></a><span class="hx-tip" aria-hidden="true"><b>E-commerce</b><i>Builds and runs your Shopify or WooCommerce store.</i></span></li>
-        <li><a class="hx-ag" href="servizi/agenti/coordinatore.html"><span class="hx-oi" aria-hidden="true"><span class="hx-ic" data-o="1"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.6"/><path d="M15.6 8.4l-2.1 5.1-5.1 2.1 2.1-5.1z"/></svg></span><b>C</b></span><span>Coordinator</span></a><span class="hx-tip" aria-hidden="true"><b>Coordinator</b><i>Routes work between agents, checks it, sends you a weekly report.</i></span></li>
+        <li><a class="hx-ag" href="servizi/agenti/coordinatore.html"><span class="hx-oi" aria-hidden="true"><span class="hx-ic" data-o="1"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.6"/><path d="M15.6 8.4l-2.1 5.1-5.1 2.1 2.1-5.1z"/></svg></span><b>C</b></span><span>Coordinator</span></a><span class="hx-tip" aria-hidden="true"><b>Coordinator</b><i>Assigns work to the agents, checks it and sends you a report every week.</i></span></li>
       </ul>
       <p class="hx-tools"><span>Works with</span> <span class="hx-tool" id="hxTool" aria-live="off" data-tools='[["claude","Claude"],["openai","ChatGPT"],["openai","Codex"],["gemini","Gemini"],["cursor","Cursor"],["perplexity","Perplexity"],["mistral","Mistral"],["deepseek","DeepSeek"],["grok","Grok"],["meta","Meta AI"],["copilot","GitHub Copilot"]]'><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#lg-claude"/></svg>Claude</span></p>
     </div>
@@ -1929,7 +1952,7 @@ footer.ft a:focus-visible{outline:2px solid #B7C17E;outline-offset:3px;border-ra
   <div class="wrap">
     <div class="centro sis-testa">
       <span class="lab up">The system</span>
-      <h2 style="margin-top:1rem">All your agents. One place.</h2>
+      <h2 style="margin-top:1rem">All your agents. In one place.</h2>
     </div>
   </div>
   <!-- dashboard d'esempio a 8 schede: markup generato da js/dashboard.js, stile in css/dashboard.css -->
@@ -1937,10 +1960,10 @@ footer.ft a:focus-visible{outline:2px solid #B7C17E;outline-offset:3px;border-ra
   <!-- sotto la dashboard: titolo a sinistra, punti a destra, sulla stessa larghezza della finestra -->
   <div class="wrap dx-intro">
     <div class="sish">
-      <h3>They do the work. You give the yes.</h3>
-      <p class="body up">Every agent reports here. Check it, approve it, move on.</p>
+      <h3>They work. You say yes.</h3>
+      <p class="body up">Every agent reports here. Check, approve, move on.</p>
     </div>
-    <ul class="tlist sisl up"><li><s>&#10003;</s><span>Nothing leaves without your yes</span></li><li><s>&#10003;</s><span>Every action logged: who, what, when</span></li><li><s>&#10003;</s><span>Add an agent, it joins the same place</span></li></ul>
+    <ul class="tlist sisl up"><li><s>&#10003;</s><span>Nothing goes out without your yes</span></li><li><s>&#10003;</s><span>Every action logged: who, what, when</span></li><li><s>&#10003;</s><span>Add an agent and it shows up here, with the others</span></li></ul>
   </div>
 </section>
 
@@ -1958,18 +1981,18 @@ footer.ft a:focus-visible{outline:2px solid #B7C17E;outline-offset:3px;border-ra
   <div class="wrap">
     <div class="pc">
       <div class="pc-testo">
-        <h2 class="pc-h2"><span>The work is there.</span> <span class="pc-grigio">The problem: it all goes through you.</span></h2>
+        <h2 class="pc-h2"><span>The work is there.</span> <span class="pc-grigio">The problem: everything goes through you.</span></h2>
         <ul class="pc-lista">
-          <li>Too many tools, none of them connected.</li>
-          <li>Hours lost to repetitive tasks.</li>
-          <li>Staff costs that keep climbing.</li>
+          <li>Too many tools, scattered and disconnected.</li>
+          <li>Hours lost on repetitive tasks.</li>
+          <li>Staff who cost more and more.</li>
           <li>Delegated work done badly, or late.</li>
-          <li>And every answer has to come from you.</li>
+          <li>And every answer has to go through you.</li>
         </ul>
-        <p class="pc-chiusa">And the real work hasn&rsquo;t even started.</p>
+        <p class="pc-chiusa">And the real work hasn’t even started.</p>
       </div>
 
-      <figure class="pc-card" id="pcDiagramma" aria-label="Diagram: Gmail, WhatsApp and Google Sheets on top, ChatGPT, Gemini and Claude below. Every thread runs through you, in the middle.">
+      <figure class="pc-card" id="pcDiagramma" aria-label="Diagram: Gmail, WhatsApp and Google Sheets at the top, ChatGPT, Gemini and Claude at the bottom. Every thread runs through you, in the center.">
         <svg class="pc-fili" aria-hidden="true"></svg>
 
         <p class="pc-gruppo">Your tools</p>
@@ -1994,9 +2017,9 @@ footer.ft a:focus-visible{outline:2px solid #B7C17E;outline-offset:3px;border-ra
             <span class="pc-avatar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4.5 21a7.5 7.5 0 0 1 15 0"/></svg></span>
             <b>You</b>
           </div>
-          <q class="pc-voce pc-dx">I&rsquo;ve explained it three times.</q>
+          <q class="pc-voce pc-dx">I’ve explained it three times.</q>
         </div>
-        <p class="pc-dida" id="pcDida">You&rsquo;re the one holding it all together.</p>
+        <p class="pc-dida" id="pcDida">You’re the one holding it all together.</p>
 
         <ul class="pc-tools pc-giu">
           <li data-filo="giu">
@@ -2017,397 +2040,42 @@ footer.ft a:focus-visible{outline:2px solid #B7C17E;outline-offset:3px;border-ra
     </div>
 
     <div class="aios up">
-      <h3>An agent for every job that now waits on you.</h3>
-      <p class="body">Each agent does one job: it answers, prepares, follows up, checks. It knows your business, works your way and stops when it needs your yes. Start with one, pay once. Add more, and they pass the work between them.</p>
+      <h3>A system of agents that does the work now waiting on you.</h3>
+      <p class="body">Each agent does one job: replies, prepares, follows up, checks. It knows your business, works the way you work and stops when it needs your yes. They work together and hand work to each other, like a team.</p>
     </div>
   </div>
 </section>
 
-<!-- ============ 3. COME FUNZIONA: tre passi animati (js/home-passi.js) ============ -->
-<section class="band" id="how-it-works" aria-labelledby="paTitolo">
-  <span id="come-funziona" class="pa-anchor"></span>
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="pa-gmail" viewBox="0 0 24 24"><path fill="#EA4335" d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></symbol><symbol id="pa-whatsapp" viewBox="0 0 24 24"><path fill="#25D366" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol><symbol id="pa-instagram" viewBox="0 0 24 24"><path fill="#FF0069" d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></symbol><symbol id="pa-googledrive" viewBox="0 0 24 24"><path fill="#4285F4" d="M12.01 1.485c-2.082 0-3.754.02-3.743.047.01.02 1.708 3.001 3.774 6.62l3.76 6.574h3.76c2.081 0 3.753-.02 3.742-.047-.005-.02-1.708-3.001-3.775-6.62l-3.76-6.574zm-4.76 1.73a789.828 789.861 0 0 0-3.63 6.319L0 15.868l1.89 3.298 1.885 3.297 3.62-6.335 3.618-6.33-1.88-3.287C8.1 4.704 7.255 3.22 7.25 3.214zm2.259 12.653-.203.348c-.114.198-.96 1.672-1.88 3.287a423.93 423.948 0 0 1-1.698 2.97c-.01.026 3.24.042 7.222.042h7.244l1.796-3.157c.992-1.734 1.85-3.23 1.906-3.323l.104-.167h-7.249z"/></symbol></svg>
-  <div class="wrap">
-    <div class="centro">
-      <span class="lab pa-rv">How it works</span>
-      <h2 id="paTitolo" class="pa-rv" style="margin-top:1rem;--d:.06s">From the catalogue to your business, in three steps.</h2>
-      <p class="body pa-rv" style="--d:.12s">You choose what you need. We do the technical work.</p>
-    </div>
-
-    <ol class="pa-steps">
-      <li class="pa-step pa-rv">
-        <div class="pa-vis" aria-hidden="true">
-          <div class="pa-cap"><b>The catalogue</b><span class="pa-count">Department · Advertising</span></div>
-          <svg class="pa-gr" viewBox="-200 -186 400 196">
-            <g class="pa-ghost"><path d="M-18.8 -6.8L-78.9 -28.7M-52.6 -19.2L-105.2 -24.3M-78.9 -28.7L-96.2 -49.0"/><path d="M-13.4 -14.9L-56.2 -62.4M-37.5 -41.6L-81.5 -70.9M-56.2 -62.4L-61.9 -88.5"/><path d="M-4.8 -19.4L-20.3 -81.5M-13.5 -54.3L-38.7 -100.8M-20.3 -81.5L-13.2 -107.2"/><path d="M4.8 -19.4L20.3 -81.5M13.5 -54.3L13.2 -107.2M20.3 -81.5L38.7 -100.8"/><path d="M13.4 -14.9L56.2 -62.4M37.5 -41.6L61.9 -88.5M56.2 -62.4L81.5 -70.9"/><path d="M18.8 -6.8L78.9 -28.7M52.6 -19.2L96.2 -49.0M78.9 -28.7L105.2 -24.3"/></g>
-            <g class="pa-d on"><path class="pa-b" pathLength="1" d="M-18.8 -6.8L-78.9 -28.7M-52.6 -19.2L-105.2 -24.3M-78.9 -28.7L-96.2 -49.0"/><circle cx="-78.9" cy="-28.7" r="3"/><circle cx="-105.2" cy="-24.3" r="2.4"/><circle cx="-96.2" cy="-49.0" r="2.4"/><text x="-114.6" y="-41.7" dy="3" text-anchor="end" transform="rotate(20.0 -114.6 -41.7)">SALES</text></g>
-            <g class="pa-d on"><path class="pa-b" pathLength="1" d="M-13.4 -14.9L-56.2 -62.4M-37.5 -41.6L-81.5 -70.9M-56.2 -62.4L-61.9 -88.5"/><circle cx="-56.2" cy="-62.4" r="3"/><circle cx="-81.5" cy="-70.9" r="2.4"/><circle cx="-61.9" cy="-88.5" r="2.4"/><text x="-81.6" y="-90.7" dy="3" text-anchor="end" transform="rotate(48.0 -81.6 -90.7)">SOCIAL</text></g>
-            <g class="pa-d on"><path class="pa-b" pathLength="1" d="M-4.8 -19.4L-20.3 -81.5M-13.5 -54.3L-38.7 -100.8M-20.3 -81.5L-13.2 -107.2"/><circle cx="-20.3" cy="-81.5" r="3"/><circle cx="-38.7" cy="-100.8" r="2.4"/><circle cx="-13.2" cy="-107.2" r="2.4"/><text x="-29.5" y="-118.4" dy="3" text-anchor="end" transform="rotate(76.0 -29.5 -118.4)">CUSTOMERS</text></g>
-            <g class="pa-d on"><path class="pa-b" pathLength="1" d="M4.8 -19.4L20.3 -81.5M13.5 -54.3L13.2 -107.2M20.3 -81.5L38.7 -100.8"/><circle cx="20.3" cy="-81.5" r="3"/><circle cx="13.2" cy="-107.2" r="2.4"/><circle cx="38.7" cy="-100.8" r="2.4"/><text x="29.5" y="-118.4" dy="3" text-anchor="start" transform="rotate(-76.0 29.5 -118.4)">LEADERSHIP</text></g>
-            <g class="pa-d on"><path class="pa-b" pathLength="1" d="M13.4 -14.9L56.2 -62.4M37.5 -41.6L61.9 -88.5M56.2 -62.4L81.5 -70.9"/><circle cx="56.2" cy="-62.4" r="3"/><circle cx="61.9" cy="-88.5" r="2.4"/><circle cx="81.5" cy="-70.9" r="2.4"/><text x="81.6" y="-90.7" dy="3" text-anchor="start" transform="rotate(-48.0 81.6 -90.7)">OPERATIONS</text></g>
-            <g class="pa-d on"><path class="pa-b" pathLength="1" d="M18.8 -6.8L78.9 -28.7M52.6 -19.2L96.2 -49.0M78.9 -28.7L105.2 -24.3"/><circle cx="78.9" cy="-28.7" r="3"/><circle cx="96.2" cy="-49.0" r="2.4"/><circle cx="105.2" cy="-24.3" r="2.4"/><text x="114.6" y="-41.7" dy="3" text-anchor="start" transform="rotate(-20.0 114.6 -41.7)">ADVERTISING</text></g>
-            <circle class="pa-halo" r="22"/><circle class="pa-core" r="11"/>
-          </svg>
-        </div>
-        <div class="pa-body">
-          <span class="pa-n">1</span>
-          <h3>Pick the agent</h3>
-          <p>26 agents in 9 departments, each with what it does and its price. Not sure which one? We figure it out on a call.</p>
-        </div>
-      </li>
-      <li class="pa-step pa-rv" style="--d:.1s">
-        <span id="strumenti" class="pa-anchor"></span><!-- ancora per i vecchi link "index.html#strumenti" -->
-        <div class="pa-vis pa-oc" aria-hidden="true">
-          <div class="pa-cap"><b>Setup</b></div>
-          <div class="pa-oc-in">
-            <div class="pa-list">
-              <div class="pa-row done"><span class="pa-logo"><svg><use href="#pa-gmail"/></svg></span><b>Gmail</b><span class="pa-btn"><svg class="pa-ok" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><span>Connected</span></span></div>
-              <div class="pa-row done"><span class="pa-logo"><svg><use href="#pa-whatsapp"/></svg></span><b>WhatsApp</b><span class="pa-btn"><svg class="pa-ok" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><span>Connected</span></span></div>
-              <div class="pa-row done"><span class="pa-logo"><svg><use href="#pa-instagram"/></svg></span><b>Instagram</b><span class="pa-btn"><svg class="pa-ok" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><span>Connected</span></span></div>
-              <div class="pa-row done"><span class="pa-logo"><svg><use href="#pa-googledrive"/></svg></span><b>Google Drive</b><span class="pa-btn"><svg class="pa-ok" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><span>Connected</span></span></div>
-            </div>
-            <div class="pa-brain"><span class="pa-ring"></span><span class="pa-nucleo"></span>
-              <span class="pa-slot in" style="--x:0.0px;--y:-40px;--r:90.0deg"><svg><use href="#pa-gmail"/></svg></span>
-              <span class="pa-slot in" style="--x:40px;--y:0.0px;--r:-180.0deg"><svg><use href="#pa-whatsapp"/></svg></span>
-              <span class="pa-slot in" style="--x:0.0px;--y:40px;--r:-90.0deg"><svg><use href="#pa-instagram"/></svg></span>
-              <span class="pa-slot in" style="--x:-40px;--y:0.0px;--r:-0.0deg"><svg><use href="#pa-googledrive"/></svg></span>
-            </div>
-          </div>
-          <svg class="pa-cur" viewBox="0 0 24 24"><path d="M5 3l13 7.4-5.6 1.5-2.9 5.6z"/></svg>
-        </div>
-        <div class="pa-body">
-          <span class="pa-n">2</span>
-          <h3>We install and tune it</h3>
-          <p>We connect it to the tools you already use and tune it to your business: your tone, your clients, your products. You install nothing.</p>
-        </div>
-      </li>
-      <li class="pa-step pa-rv" style="--d:.2s">
-        <div class="pa-vis pa-aw" aria-hidden="true">
-          <div class="pa-cap"><b>Example, one morning</b></div>
-          <div class="pa-ags">
-            <div class="pa-ag done"><span class="pa-av">T</span><span class="pa-t"><b>Lead Finder</b><span>Writes to companies that fit</span></span><span class="pa-st"><svg class="pa-ok" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Done</span><span class="pa-act"><svg class="pa-ok" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>12 emails wait for your OK</span></div>
-            <div class="pa-ag done"><span class="pa-av">S</span><span class="pa-t"><b>Social</b><span>Prepares the week&rsquo;s posts</span></span><span class="pa-st"><svg class="pa-ok" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Done</span><span class="pa-act"><svg class="pa-ok" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>5 posts to approve</span></div>
-            <div class="pa-ag done"><span class="pa-av">D</span><span class="pa-t"><b>Documents</b><span>Prepares quotes and contracts</span></span><span class="pa-st"><svg class="pa-ok" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Done</span><span class="pa-act"><svg class="pa-ok" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>3 draft quotes</span></div>
-          </div>
-        </div>
-        <div class="pa-body">
-          <span class="pa-n">3</span>
-          <h3>It&rsquo;s yours</h3>
-          <p>Pay once and the agent stays yours, code and data included. We look after it for the first 30 days, then it keeps working for you.</p>
-        </div>
-      </li>
-    </ol>
-
-    <p class="body pa-nota pa-rv">Using software you don&rsquo;t see here? <b>We check it on the call</b>, before you spend a cent.</p>
-  </div>
-</section>
 
 <!-- ============ IL TRITTICO: REPARTI / CERVELLO / SISTEMA ============ -->
 <!-- ============ COSA COSTRUIAMO (giro 5, disposizione pletor) ============ -->
 <!-- ============ COSA COSTRUIAMO (giro 5, disposizione pletor) ============ -->
-<section class="band ccp" id="trio" aria-labelledby="ccpTitolo">
-  <div class="ccp-track" id="ccpTrack">
-    <div class="ccp-sticky">
-      <div class="wrap ccp-grid">
-
-        <!-- sinistra: il visual della voce attiva -->
-        <div class="ccp-stage" id="ccpStage" data-on="0">
-          <div class="ccp-glow" aria-hidden="true"></div>
-
-          <!-- 01 I reparti -->
-          <div class="ccp-vis ccp-pad is-on" id="ccpV0" role="group" aria-label="The nine departments">
-            <div class="ccp-reps">
-              <div class="ccp-sh"><b>Departments</b><span>26 agents in 9 departments</span></div>
-              <ul class="ccp-orbs">
-                <li style="--k:0"><a class="ccp-rl" href="servizi/agenti/index.html#rep-direzione"><span class="ccp-orb" data-o="1"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.6"/><path d="M15.6 8.4l-2.1 5.1-5.1 2.1 2.1-5.1z"/></svg></span><b>Leadership</b><u>4 agents</u></a></li>
-                <li style="--k:1"><a class="ccp-rl" href="servizi/agenti/index.html#rep-vendite"><span class="ccp-orb" data-o="2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span><b>Sales</b><u>4 agents</u></a></li>
-                <li style="--k:2"><a class="ccp-rl" href="servizi/agenti/index.html#rep-social"><span class="ccp-orb" data-o="3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5.6v12.8a.8.8 0 0 0 1.22.68l10.1-6.4a.8.8 0 0 0 0-1.36L9.72 4.92a.8.8 0 0 0-1.22.68z"/></svg></span><b>Social</b><u>6 agents</u></a></li>
-                <li style="--k:3"><a class="ccp-rl" href="servizi/agenti/index.html#rep-pubblicita"><span class="ccp-orb" data-o="4"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5v3a1 1 0 0 0 1 1h2.5l5.5 4v-13l-5.5 4H4a1 1 0 0 0-1 1z"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6"/><path d="M18.5 6a8.4 8.4 0 0 1 0 12"/></svg></span><b>Advertising</b><u>3 agents</u></a></li>
-                <li style="--k:4"><a class="ccp-rl" href="servizi/agenti/index.html#rep-siti"><span class="ccp-orb" data-o="5"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.5" width="18" height="13" rx="1.6"/><path d="M8.5 20.5h7M12 17.5v3"/></svg></span><b>Websites &amp; e-commerce</b><u>3 agents</u></a></li>
-                <li style="--k:5"><a class="ccp-rl" href="servizi/agenti/index.html#rep-clienti"><span class="ccp-orb" data-o="6"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-11.7 7.1L4 19.8l1.1-4A8 8 0 1 1 20 11.5z"/><path d="M8.6 11.6h.01M12 11.6h.01M15.4 11.6h.01" class="pt"/></svg></span><b>Customers</b><u>2 agents</u></a></li>
-                <li style="--k:6"><a class="ccp-rl" href="servizi/agenti/index.html#rep-comunicazione"><span class="ccp-orb" data-o="7"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="1.6"/><path d="M3.6 6.5 12 13l8.4-6.5"/></svg></span><b>Communication</b><u>1 agent</u></a></li>
-                <li style="--k:7"><a class="ccp-rl" href="servizi/agenti/index.html#rep-amministrazione"><span class="ccp-orb" data-o="8"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V7z"/><path d="M14 3v4h4"/><path d="M9.5 12.5h5M9.5 16h3.5"/></svg></span><b>Admin</b><u>2 agents</u></a></li>
-                <li style="--k:8"><a class="ccp-rl" href="servizi/agenti/index.html#rep-operazioni"><span class="ccp-orb" data-o="9"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M4.3 7.7L12 12l7.7-4.3"/><path d="M12 12v8.6"/></svg></span><b>Operations</b><u>1 agent</u></a></li>
-              </ul>
-              <p class="ccp-cfn">Every department has its agents. All of them answer to you.</p>
-            </div>
-          </div>
-
-          <!-- 02 Il cervello -->
-          <div class="ccp-vis ccp-frame" id="ccpV1" role="group" aria-label="Your company brain" inert aria-hidden="true">
-            <iframe id="ccpBrain" title="Your company brain" loading="lazy" sandbox="allow-scripts" data-src="data:text/html;base64,PG1ldGEgY2hhcnNldD0idXRmLTgiPgo8bWV0YSBuYW1lPSJ2aWV3cG9ydCIgY29udGVudD0id2lkdGg9ZGV2aWNlLXdpZHRoLCBpbml0aWFsLXNjYWxlPTEiPgo8dGl0bGU+MjFzdHVkaW8g4oCUIHRoZSBicmFpbjwvdGl0bGU+CjxsaW5rIHJlbD0icHJlY29ubmVjdCIgaHJlZj0iaHR0cHM6Ly9mb250cy5nb29nbGVhcGlzLmNvbSI+CjxsaW5rIHJlbD0icHJlY29ubmVjdCIgaHJlZj0iaHR0cHM6Ly9mb250cy5nc3RhdGljLmNvbSIgY3Jvc3NvcmlnaW4+CjxsaW5rIHJlbD0ic3R5bGVzaGVldCIgaHJlZj0iaHR0cHM6Ly9mb250cy5nb29nbGVhcGlzLmNvbS9jc3MyP2ZhbWlseT1JbnRlcitUaWdodDp3Z2h0QDQwMDs1MDA7NjAwJmZhbWlseT1KZXRCcmFpbnMrTW9ubzp3Z2h0QDQwMDs1MDAmZGlzcGxheT1zd2FwIj4KCjxzdHlsZT4KOnJvb3R7CiAgLS1iZzojMDQwNjBBOyAtLWFjYzojNkU3RDNDOyAtLWFjYzI6I0I3QzE3RTsgLS1pY2U6I0U5RjBDNDsKICAtLXRleHQ6I0Y3RjdGNTsgLS1tdXRlZDojOUE5MThCOyAtLWRpbTojNkE2MjVEOwogIC0tbGluZTpyZ2JhKDI1NSwyNTUsMjU1LC4wOSk7IC0tbGluZTI6cmdiYSgyNTUsMjU1LDI1NSwuMTgpOwogIC0tc2FuczoiSW50ZXIgVGlnaHQiLC1hcHBsZS1zeXN0ZW0sQmxpbmtNYWNTeXN0ZW1Gb250LHNhbnMtc2VyaWY7CiAgLS1tb25vOiJKZXRCcmFpbnMgTW9ubyIsdWktbW9ub3NwYWNlLE1lbmxvLG1vbm9zcGFjZTsKfQoqe2JveC1zaXppbmc6Ym9yZGVyLWJveDttYXJnaW46MDtwYWRkaW5nOjB9CmJvZHl7YmFja2dyb3VuZDojMDQwNjBBO2NvbG9yOnZhcigtLXRleHQpO2ZvbnQtZmFtaWx5OnZhcigtLXNhbnMpOy13ZWJraXQtZm9udC1zbW9vdGhpbmc6YW50aWFsaWFzZWR9Cgoud3JhcHt3aWR0aDptaW4oMTM2MHB4LDEwMCUgLSAzMnB4KTttYXJnaW46MjRweCBhdXRvfQoKLyog4pWQ4pWQ4pWQ4pWQ4pWQIGlsIHF1YWRybyDilZDilZDilZDilZDilZAgKi8KLmNvcmV7cG9zaXRpb246cmVsYXRpdmU7Ym9yZGVyOjFweCBzb2xpZCB2YXIoLS1saW5lKTtib3JkZXItcmFkaXVzOjE0cHg7b3ZlcmZsb3c6aGlkZGVuOwogIGJhY2tncm91bmQ6cmFkaWFsLWdyYWRpZW50KGVsbGlwc2UgNzAlIDYwJSBhdCA1MCUgNDYlLCAjMEUxMzBDIDAlLCAjMDQwNjBBIDY4JSk7CiAgYXNwZWN0LXJhdGlvOjE2Lzk7bWluLWhlaWdodDo1MjBweDtjdXJzb3I6Y3Jvc3NoYWlyO3RvdWNoLWFjdGlvbjpub25lOwogIGJveC1zaGFkb3c6MCA2MHB4IDE1MHB4IC01MHB4ICMwMDAsIDAgMCAwIDFweCByZ2JhKDI1NSwyNTUsMjU1LC4wMikgaW5zZXR9Ci5jb3JlIGNhbnZhc3twb3NpdGlvbjphYnNvbHV0ZTtpbnNldDowO3dpZHRoOjEwMCU7aGVpZ2h0OjEwMCU7ZGlzcGxheTpibG9ja30KCi8qIOKVkOKVkOKVkOKVkOKVkCBiYXJyYSBhbHRhLCBjb21lIGxhIGxvcm8g4pWQ4pWQ4pWQ4pWQ4pWQICovCi50b3B7cG9zaXRpb246YWJzb2x1dGU7dG9wOjEycHg7bGVmdDoxMnB4O3JpZ2h0OjEycHg7ZGlzcGxheTpmbGV4O2dhcDo4cHg7YWxpZ24taXRlbXM6c3RyZXRjaDsKICB6LWluZGV4OjY7cG9pbnRlci1ldmVudHM6bm9uZTtmb250LWZhbWlseTp2YXIoLS1tb25vKTtmb250LXNpemU6MTBweDtsZXR0ZXItc3BhY2luZzouMTRlbTt0ZXh0LXRyYW5zZm9ybTp1cHBlcmNhc2V9Ci5jaGlwe3BvaW50ZXItZXZlbnRzOmF1dG87Ym9yZGVyOjFweCBzb2xpZCB2YXIoLS1saW5lKTtib3JkZXItcmFkaXVzOjhweDtiYWNrZ3JvdW5kOnJnYmEoNiw5LDE0LC43Mik7CiAgLXdlYmtpdC1iYWNrZHJvcC1maWx0ZXI6Ymx1cigxMHB4KTtiYWNrZHJvcC1maWx0ZXI6Ymx1cigxMHB4KTtwYWRkaW5nOjhweCAxMnB4O2Rpc3BsYXk6ZmxleDthbGlnbi1pdGVtczpjZW50ZXI7Z2FwOjEwcHh9Ci5jaGlwLm5vbWV7ZmxleC1kaXJlY3Rpb246Y29sdW1uO2FsaWduLWl0ZW1zOmZsZXgtc3RhcnQ7Z2FwOjJweH0KLmNoaXAubm9tZSBie2ZvbnQtc2l6ZToxM3B4O2xldHRlci1zcGFjaW5nOi4yNGVtO2NvbG9yOnZhcigtLXRleHQpO2ZvbnQtd2VpZ2h0OjUwMH0KLmNoaXAubm9tZSBzcGFue2NvbG9yOnZhcigtLWRpbSk7Zm9udC1zaXplOjguNXB4O2xldHRlci1zcGFjaW5nOi4xNmVtfQouY2hpcCAuZG90e3dpZHRoOjdweDtoZWlnaHQ6N3B4O2JvcmRlci1yYWRpdXM6NTAlO2JhY2tncm91bmQ6dmFyKC0tYWNjKTtib3gtc2hhZG93OjAgMCAxMHB4IHZhcigtLWFjYyk7CiAgYW5pbWF0aW9uOmJlYXQgMi42cyBlYXNlLWluLW91dCBpbmZpbml0ZX0KQGtleWZyYW1lcyBiZWF0ezAlLDEwMCV7b3BhY2l0eToxfTUwJXtvcGFjaXR5Oi4zfX0KLnNlZ3tkaXNwbGF5OmZsZXg7Z2FwOjJweDtwYWRkaW5nOjNweH0KLnNlZyBidXR0b257Zm9udDppbmhlcml0O2NvbG9yOnZhcigtLWRpbSk7YmFja2dyb3VuZDpub25lO2JvcmRlcjowO2JvcmRlci1yYWRpdXM6NnB4O3BhZGRpbmc6NXB4IDEwcHg7Y3Vyc29yOnBvaW50ZXI7CiAgbGV0dGVyLXNwYWNpbmc6LjE0ZW07dGV4dC10cmFuc2Zvcm06dXBwZXJjYXNlfQouc2VnIGJ1dHRvbi5vbntiYWNrZ3JvdW5kOnJnYmEoMTgzLDE5MywxMjYsLjE0KTtjb2xvcjp2YXIoLS1hY2MpfQouc3RhdHttYXJnaW4tbGVmdDphdXRvO2Rpc3BsYXk6ZmxleDtnYXA6MThweDthbGlnbi1pdGVtczpjZW50ZXJ9Ci5zdGF0IGRpdnt0ZXh0LWFsaWduOnJpZ2h0fQouc3RhdCBpe2Rpc3BsYXk6YmxvY2s7Zm9udC1zdHlsZTpub3JtYWw7Y29sb3I6dmFyKC0tZGltKTtmb250LXNpemU6OC41cHh9Ci5zdGF0IGJ7Zm9udC13ZWlnaHQ6NDAwO2NvbG9yOnZhcigtLXRleHQpO2ZvbnQtc2l6ZToxMnB4O2xldHRlci1zcGFjaW5nOi4wNmVtfQouc3RhdCBiLnZ7Y29sb3I6dmFyKC0tYWNjKX0KQG1lZGlhKG1heC13aWR0aDo5NjBweCl7LnN0YXR7ZGlzcGxheTpub25lfX0KCi50YWJze3Bvc2l0aW9uOmFic29sdXRlO3RvcDo2NHB4O2xlZnQ6MTJweDt6LWluZGV4OjY7ZGlzcGxheTpmbGV4O2dhcDoycHg7CiAgYm9yZGVyOjFweCBzb2xpZCB2YXIoLS1saW5lKTtib3JkZXItcmFkaXVzOjhweDtiYWNrZ3JvdW5kOnJnYmEoNiw5LDE0LC42KTtwYWRkaW5nOjNweDsKICAtd2Via2l0LWJhY2tkcm9wLWZpbHRlcjpibHVyKDEwcHgpO2JhY2tkcm9wLWZpbHRlcjpibHVyKDEwcHgpfQoudGFicyBidXR0b257Zm9udC1mYW1pbHk6dmFyKC0tbW9ubyk7Zm9udC1zaXplOjkuNXB4O2xldHRlci1zcGFjaW5nOi4xNmVtO3RleHQtdHJhbnNmb3JtOnVwcGVyY2FzZTsKICBjb2xvcjp2YXIoLS1kaW0pO2JhY2tncm91bmQ6bm9uZTtib3JkZXI6MDtwYWRkaW5nOjZweCAxMXB4O2JvcmRlci1yYWRpdXM6NnB4O2N1cnNvcjpwb2ludGVyfQoudGFicyBidXR0b24ub257Y29sb3I6dmFyKC0tdGV4dCk7YmFja2dyb3VuZDpyZ2JhKDI1NSwyNTUsMjU1LC4wNil9CgovKiDilZDilZDilZDilZDilZAgZXRpY2hldHRlIHNvcHJhIGlsIGNhbnZhcyDilZDilZDilZDilZDilZAgKi8KLm5vZGV7cG9zaXRpb246YWJzb2x1dGU7dHJhbnNmb3JtOnRyYW5zbGF0ZSgtNTAlLC01MCUpO3otaW5kZXg6NDtwb2ludGVyLWV2ZW50czphdXRvO2N1cnNvcjpwb2ludGVyOwogIGZvbnQtZmFtaWx5OnZhcigtLW1vbm8pO2ZvbnQtc2l6ZTo5LjVweDtsZXR0ZXItc3BhY2luZzouMTNlbTt0ZXh0LXRyYW5zZm9ybTp1cHBlcmNhc2U7CiAgY29sb3I6dmFyKC0tbXV0ZWQpO2JhY2tncm91bmQ6cmdiYSg1LDgsMTIsLjYyKTtib3JkZXI6MXB4IHNvbGlkIHZhcigtLWxpbmUpOwogIGJvcmRlci1yYWRpdXM6NXB4O3BhZGRpbmc6M3B4IDhweDt3aGl0ZS1zcGFjZTpub3dyYXA7d2lsbC1jaGFuZ2U6dHJhbnNmb3JtLG9wYWNpdHk7CiAgLXdlYmtpdC1iYWNrZHJvcC1maWx0ZXI6Ymx1cig0cHgpO2JhY2tkcm9wLWZpbHRlcjpibHVyKDRweCk7CiAgdHJhbnNpdGlvbjpjb2xvciAuMnMsYm9yZGVyLWNvbG9yIC4ycyxiYWNrZ3JvdW5kIC4yc30KLm5vZGU6aG92ZXIsLm5vZGUub257Y29sb3I6IzA0MDYwQTtiYWNrZ3JvdW5kOnZhcigtLWFjYzIpO2JvcmRlci1jb2xvcjp2YXIoLS1hY2MyKX0KLm5vZGUuaHVie2ZvbnQtc2l6ZTo5cHg7bGV0dGVyLXNwYWNpbmc6LjJlbTtjb2xvcjp2YXIoLS1kaW0pO2JhY2tncm91bmQ6bm9uZTtib3JkZXI6MDtwYWRkaW5nOjJweCA0cHh9Ci5ub2RlLmh1Yjpob3Zlciwubm9kZS5odWIub257Y29sb3I6dmFyKC0tYWNjMik7YmFja2dyb3VuZDpub25lfQoubm9kZS5odWIgZW17Zm9udC1zdHlsZTpub3JtYWw7Y29sb3I6dmFyKC0tYWNjKTttYXJnaW4tbGVmdDo2cHh9CgovKiDilZDilZDilZDilZDilZAgcGFubmVsbG8gY2hlIGVudHJhIGRhIGRlc3RyYSDilZDilZDilZDilZDilZAgKi8KLmRyYXdlcntwb3NpdGlvbjphYnNvbHV0ZTt0b3A6NTZweDtyaWdodDoxMnB4O2JvdHRvbToxMnB4O3dpZHRoOm1pbigzMzBweCw0NiUpO3otaW5kZXg6ODsKICBib3JkZXI6MXB4IHNvbGlkIHZhcigtLWxpbmUyKTtib3JkZXItcmFkaXVzOjEycHg7YmFja2dyb3VuZDpyZ2JhKDcsMTAsMTUsLjkpOwogIC13ZWJraXQtYmFja2Ryb3AtZmlsdGVyOmJsdXIoMThweCk7YmFja2Ryb3AtZmlsdGVyOmJsdXIoMThweCk7CiAgdHJhbnNmb3JtOnRyYW5zbGF0ZVgoY2FsYygxMDAlICsgMjBweCkpO29wYWNpdHk6MDt0cmFuc2l0aW9uOi40MnMgY3ViaWMtYmV6aWVyKC4xNiwxLC4zLDEpOwogIGRpc3BsYXk6ZmxleDtmbGV4LWRpcmVjdGlvbjpjb2x1bW47b3ZlcmZsb3c6aGlkZGVufQouZHJhd2VyLm9ue3RyYW5zZm9ybTpub25lO29wYWNpdHk6MX0KLmRyYXdlciAuZGh7ZGlzcGxheTpmbGV4O2FsaWduLWl0ZW1zOmNlbnRlcjtnYXA6OXB4O3BhZGRpbmc6MTFweCAxMnB4O2JvcmRlci1ib3R0b206MXB4IHNvbGlkIHZhcigtLWxpbmUpOwogIGZvbnQtZmFtaWx5OnZhcigtLW1vbm8pO2ZvbnQtc2l6ZToxMHB4O2xldHRlci1zcGFjaW5nOi4xNmVtO3RleHQtdHJhbnNmb3JtOnVwcGVyY2FzZX0KLmRyYXdlciAuZGggLnRhZ3tjb2xvcjp2YXIoLS1hY2MpO2JvcmRlcjoxcHggc29saWQgcmdiYSgxODMsMTkzLDEyNiwuNCk7Ym9yZGVyLXJhZGl1czo0cHg7cGFkZGluZzoxcHggNnB4O2ZvbnQtc2l6ZTo4LjVweH0KLmRyYXdlciAuZGggLnh7bWFyZ2luLWxlZnQ6YXV0bztjdXJzb3I6cG9pbnRlcjtjb2xvcjp2YXIoLS1kaW0pO2ZvbnQtc2l6ZToxM3B4fQouZHJhd2VyIC5kaCAueDpob3Zlcntjb2xvcjp2YXIoLS10ZXh0KX0KLmRyYXdlciAuZHR7ZGlzcGxheTpmbGV4O2dhcDoycHg7cGFkZGluZzo4cHggMTBweDtib3JkZXItYm90dG9tOjFweCBzb2xpZCB2YXIoLS1saW5lKX0KLmRyYXdlciAuZHQgYnV0dG9ue2ZvbnQtZmFtaWx5OnZhcigtLW1vbm8pO2ZvbnQtc2l6ZTo5cHg7bGV0dGVyLXNwYWNpbmc6LjE0ZW07dGV4dC10cmFuc2Zvcm06dXBwZXJjYXNlOwogIGNvbG9yOnZhcigtLWRpbSk7YmFja2dyb3VuZDpub25lO2JvcmRlcjowO3BhZGRpbmc6NXB4IDlweDtib3JkZXItcmFkaXVzOjVweDtjdXJzb3I6cG9pbnRlcn0KLmRyYXdlciAuZHQgYnV0dG9uLm9ue2NvbG9yOnZhcigtLXRleHQpO2JhY2tncm91bmQ6cmdiYSgyNTUsMjU1LDI1NSwuMDcpfQouZHJhd2VyIC5kYntwYWRkaW5nOjE0cHggMTJweDtvdmVyZmxvdzphdXRvO2ZsZXg6MX0KLmRyYXdlciAuaWR0e2Rpc3BsYXk6ZmxleDthbGlnbi1pdGVtczpjZW50ZXI7Z2FwOjEwcHg7bWFyZ2luLWJvdHRvbToxMnB4fQouZHJhd2VyIC5pZHQgLmF2e3dpZHRoOjM0cHg7aGVpZ2h0OjM0cHg7Ym9yZGVyLXJhZGl1czo4cHg7Ym9yZGVyOjFweCBzb2xpZCB2YXIoLS1saW5lMik7CiAgZGlzcGxheTpncmlkO3BsYWNlLWl0ZW1zOmNlbnRlcjtmb250LWZhbWlseTp2YXIoLS1tb25vKTtmb250LXNpemU6MTNweDtjb2xvcjp2YXIoLS1hY2MpfQouZHJhd2VyIC5pZHQgaDN7Zm9udC1zaXplOjE1cHg7Zm9udC13ZWlnaHQ6NjAwO2xldHRlci1zcGFjaW5nOi0uMDFlbX0KLmRyYXdlciAuaWR0IHNwYW57Zm9udC1mYW1pbHk6dmFyKC0tbW9ubyk7Zm9udC1zaXplOjlweDtsZXR0ZXItc3BhY2luZzouMTRlbTt0ZXh0LXRyYW5zZm9ybTp1cHBlcmNhc2U7Y29sb3I6dmFyKC0tZGltKX0KLmRyYXdlciAuYnRuc3tkaXNwbGF5OmZsZXg7Z2FwOjZweDttYXJnaW4tYm90dG9tOjEycHh9Ci5kcmF3ZXIgLmJ0bnMgYntmb250LWZhbWlseTp2YXIoLS1tb25vKTtmb250LXNpemU6OS41cHg7Zm9udC13ZWlnaHQ6NDAwO2xldHRlci1zcGFjaW5nOi4xZW07CiAgYm9yZGVyOjFweCBzb2xpZCB2YXIoLS1saW5lMik7Ym9yZGVyLXJhZGl1czo2cHg7cGFkZGluZzo2cHggMTBweDtjb2xvcjp2YXIoLS10ZXh0KTtjdXJzb3I6cG9pbnRlcn0KLmRyYXdlciAuYnRucyBiOmhvdmVye2JhY2tncm91bmQ6cmdiYSgyNTUsMjU1LDI1NSwuMDYpfQouZHJhd2VyIHB7Zm9udC1zaXplOjEyLjVweDtsaW5lLWhlaWdodDoxLjY7Y29sb3I6dmFyKC0tbXV0ZWQpfQouZHJhd2VyIC5wYXRoe21hcmdpbi10b3A6MTJweDtkaXNwbGF5OmZsZXg7anVzdGlmeS1jb250ZW50OnNwYWNlLWJldHdlZW47Z2FwOjEwcHg7CiAgYm9yZGVyOjFweCBzb2xpZCB2YXIoLS1saW5lKTtib3JkZXItcmFkaXVzOjZweDtwYWRkaW5nOjdweCA5cHg7Zm9udC1mYW1pbHk6dmFyKC0tbW9ubyk7Zm9udC1zaXplOjkuNXB4fQouZHJhd2VyIC5wYXRoIGl7Zm9udC1zdHlsZTpub3JtYWw7Y29sb3I6dmFyKC0tZGltKTtsZXR0ZXItc3BhY2luZzouMTRlbTt0ZXh0LXRyYW5zZm9ybTp1cHBlcmNhc2V9Ci5kcmF3ZXIgLnBhdGggc3Bhbntjb2xvcjp2YXIoLS1hY2MpfQouZHJhd2VyIC5sYmx7bWFyZ2luLXRvcDoxNnB4O2ZvbnQtZmFtaWx5OnZhcigtLW1vbm8pO2ZvbnQtc2l6ZTo5cHg7bGV0dGVyLXNwYWNpbmc6LjE4ZW07CiAgdGV4dC10cmFuc2Zvcm06dXBwZXJjYXNlO2NvbG9yOnZhcigtLWRpbSk7bWFyZ2luLWJvdHRvbTo4cHh9Ci5kcmF3ZXIgLnJvd3tkaXNwbGF5OmZsZXg7anVzdGlmeS1jb250ZW50OnNwYWNlLWJldHdlZW47YWxpZ24taXRlbXM6Y2VudGVyO2dhcDoxMHB4OwogIGJvcmRlcjoxcHggc29saWQgdmFyKC0tbGluZSk7Ym9yZGVyLXJhZGl1czo2cHg7cGFkZGluZzo4cHggOXB4O21hcmdpbi1ib3R0b206NnB4O2ZvbnQtc2l6ZToxMnB4fQouZHJhd2VyIC5yb3cgdXt0ZXh0LWRlY29yYXRpb246bm9uZTtjb2xvcjp2YXIoLS10ZXh0KTtkaXNwbGF5OmZsZXg7YWxpZ24taXRlbXM6Y2VudGVyO2dhcDo4cHh9Ci5kcmF3ZXIgLnJvdyB1IGl7d2lkdGg6NnB4O2hlaWdodDo2cHg7Ym9yZGVyLXJhZGl1czo1MCU7YmFja2dyb3VuZDp2YXIoLS1hY2MpO2ZvbnQtc3R5bGU6bm9ybWFsfQouZHJhd2VyIC5yb3cgdSBpLnd7YmFja2dyb3VuZDojN0ZBN0UwfQouZHJhd2VyIC5yb3cgdSBpLmZ7YmFja2dyb3VuZDpyZ2JhKDI1NSwyNTUsMjU1LC4zKX0KLmRyYXdlciAucm93IHNwYW57Zm9udC1mYW1pbHk6dmFyKC0tbW9ubyk7Zm9udC1zaXplOjlweDtjb2xvcjp2YXIoLS1kaW0pO2xldHRlci1zcGFjaW5nOi4wOGVtfQoKLyog4pWQ4pWQ4pWQ4pWQ4pWQIHJpZ2hlIGJhc3NlIOKVkOKVkOKVkOKVkOKVkCAqLwouYm90e3Bvc2l0aW9uOmFic29sdXRlO2xlZnQ6MTJweDtyaWdodDoxMnB4O2JvdHRvbToxMHB4O3otaW5kZXg6NTtkaXNwbGF5OmZsZXg7anVzdGlmeS1jb250ZW50OnNwYWNlLWJldHdlZW47CiAgZm9udC1mYW1pbHk6dmFyKC0tbW9ubyk7Zm9udC1zaXplOjlweDtsZXR0ZXItc3BhY2luZzouMTZlbTt0ZXh0LXRyYW5zZm9ybTp1cHBlcmNhc2U7Y29sb3I6dmFyKC0tZGltKTtwb2ludGVyLWV2ZW50czpub25lfQouYm90IGl7d2lkdGg6NnB4O2hlaWdodDo2cHg7Ym9yZGVyLXJhZGl1czo1MCU7ZGlzcGxheTppbmxpbmUtYmxvY2s7bWFyZ2luLXJpZ2h0OjZweDtmb250LXN0eWxlOm5vcm1hbDt2ZXJ0aWNhbC1hbGlnbjptaWRkbGV9Ci5ib3QgLmxne2Rpc3BsYXk6ZmxleDtnYXA6MTZweH0KCi5zb3R0b3ttYXJnaW4tdG9wOjE0cHg7Zm9udC1mYW1pbHk6dmFyKC0tbW9ubyk7Zm9udC1zaXplOjEwcHg7bGV0dGVyLXNwYWNpbmc6LjEyZW07CiAgdGV4dC10cmFuc2Zvcm06dXBwZXJjYXNlO2NvbG9yOnZhcigtLWRpbSk7dGV4dC1hbGlnbjpjZW50ZXJ9CgovKiDilZDilZDilZDilZDilZAgaW5uZXN0bzogZGVudHJvIGxhIGNvcm5pY2UgZGVsIHNpdG8gcmllbXBpZSB0dXR0byDilZDilZDilZDilZDilZAgKi8KaHRtbCxib2R5e2hlaWdodDoxMDAlO292ZXJmbG93OmhpZGRlbn0KLndyYXB7d2lkdGg6MTAwJTttYXJnaW46MDtoZWlnaHQ6MTAwJX0KLmNvcmV7aGVpZ2h0OjEwMCU7YXNwZWN0LXJhdGlvOmF1dG87bWluLWhlaWdodDowO2JvcmRlcjowO2JvcmRlci1yYWRpdXM6MDtib3gtc2hhZG93Om5vbmV9Ci5zb3R0b3tkaXNwbGF5Om5vbmV9Cjwvc3R5bGU+Cgo8ZGl2IGNsYXNzPSJ3cmFwIj4KICA8ZGl2IGNsYXNzPSJjb3JlIiBpZD0iY29yZSI+CiAgICA8Y2FudmFzIGlkPSJjdiI+PC9jYW52YXM+CgogICAgPGRpdiBjbGFzcz0idG9wIj4KICAgICAgPGRpdiBjbGFzcz0iY2hpcCBub21lIj48Yj4yMVNUVURJTzwvYj48c3Bhbj5icmFpbiDCtyBjb25uZWN0ZWQ8L3NwYW4+PC9kaXY+CiAgICAgIDxkaXYgY2xhc3M9ImNoaXAgc2VnIiBpZD0ic2VnIj4KICAgICAgICA8YnV0dG9uIGNsYXNzPSJvbiIgZGF0YS1tPSJhemllbmRhIj7il48gQ29tcGFueTwvYnV0dG9uPgogICAgICAgIDxidXR0b24gZGF0YS1tPSJjbGllbnRpIj5DdXN0b21lcnM8L2J1dHRvbj4KICAgICAgPC9kaXY+CiAgICAgIDxkaXYgY2xhc3M9ImNoaXAiPjxzcGFuIGNsYXNzPSJkb3QiPjwvc3Bhbj5FeGFtcGxlIMK3IHNhbXBsZSBkYXRhPC9kaXY+CiAgICAgIDxkaXYgY2xhc3M9ImNoaXAgc3RhdCI+CiAgICAgICAgPGRpdj48aT5BZ2VudHM8L2k+PGIgY2xhc3M9InYiIGlkPSJrTXJyIj4yNjwvYj48L2Rpdj4KICAgICAgICA8ZGl2PjxpPkRlcGFydG1lbnRzPC9pPjxiIGlkPSJrTGVhZCI+OTwvYj48L2Rpdj4KICAgICAgICA8ZGl2PjxpPlRhc2tzPC9pPjxiIGlkPSJrSm9iIj4yNSw5Njc8L2I+PC9kaXY+CiAgICAgICAgPGRpdj48aT5SdW5uaW5nIGZvcjwvaT48YiBpZD0ia1VwIj4wMDowMDowMDwvYj48L2Rpdj4KICAgICAgPC9kaXY+CiAgICA8L2Rpdj4KCiAgICA8ZGl2IGNsYXNzPSJ0YWJzIiBpZD0idGFicyI+CiAgICAgIDxidXR0b24gY2xhc3M9Im9uIj5EZXBhcnRtZW50czwvYnV0dG9uPjxidXR0b24+VGVhbTwvYnV0dG9uPjxidXR0b24+VXNhZ2U8L2J1dHRvbj48YnV0dG9uPk1lbW9yeTwvYnV0dG9uPgogICAgPC9kaXY+CgogICAgPGFzaWRlIGNsYXNzPSJkcmF3ZXIiIGlkPSJkdyI+CiAgICAgIDxkaXYgY2xhc3M9ImRoIj48c3BhbiBpZD0iZHdOYW1lIj5TQUxFUzwvc3Bhbj48c3BhbiBjbGFzcz0idGFnIiBpZD0iZHdUYWciPmFjdGl2ZTwvc3Bhbj48c3BhbiBjbGFzcz0ieCIgaWQ9ImR3WCI+4pyVPC9zcGFuPjwvZGl2PgogICAgICA8ZGl2IGNsYXNzPSJkdCIgaWQ9ImR3VGFicyI+PGJ1dHRvbiBjbGFzcz0ib24iPk92ZXJ2aWV3PC9idXR0b24+PGJ1dHRvbj5UYXNrczwvYnV0dG9uPjxidXR0b24+QWdlbnRzPC9idXR0b24+PC9kaXY+CiAgICAgIDxkaXYgY2xhc3M9ImRiIj4KICAgICAgICA8ZGl2IGNsYXNzPSJpZHQiPjxkaXYgY2xhc3M9ImF2IiBpZD0iZHdBdiI+UzwvZGl2PjxkaXY+PGgzIGlkPSJkd1RpdCI+U2FsZXM8L2gzPjxzcGFuIGlkPSJkd1N1YiI+ZGVwYXJ0bWVudCDCtyA0IGFnZW50czwvc3Bhbj48L2Rpdj48L2Rpdj4KICAgICAgICA8ZGl2IGNsYXNzPSJidG5zIj48Yj5PcGVuIGRlcGFydG1lbnQ8L2I+PGI+RG93bmxvYWQgc2hlZXQ8L2I+PC9kaXY+CiAgICAgICAgPHAgaWQ9ImR3VHh0Ij48L3A+CiAgICAgICAgPGRpdiBjbGFzcz0icGF0aCI+PGk+Rm9sZGVyPC9pPjxzcGFuIGlkPSJkd1BhdGgiPmJyYWluL3NhbGVzPC9zcGFuPjwvZGl2PgogICAgICAgIDxkaXYgY2xhc3M9ImxibCI+QWN0aXZlIGFnZW50czwvZGl2PgogICAgICAgIDxkaXYgaWQ9ImR3Um93cyI+PC9kaXY+CiAgICAgIDwvZGl2PgogICAgPC9hc2lkZT4KCiAgICA8ZGl2IGNsYXNzPSJib3QiPgogICAgICA8ZGl2IGNsYXNzPSJsZyI+CiAgICAgICAgPHNwYW4+PGkgc3R5bGU9ImJhY2tncm91bmQ6I0YyRjNFRiI+PC9pPmFnZW50PC9zcGFuPgogICAgICAgIDxzcGFuPjxpIHN0eWxlPSJiYWNrZ3JvdW5kOnZhcigtLWFjYykiPjwvaT53b3JraW5nPC9zcGFuPgogICAgICAgIDxzcGFuPjxpIHN0eWxlPSJiYWNrZ3JvdW5kOiM3RkE3RTAiPjwvaT53YWl0aW5nIGZvciB5b3U8L3NwYW4+CiAgICAgIDwvZGl2PgogICAgICA8c3BhbiBpZD0iYk5ldXIiPuKAlCBzeW5hcHNlcyDCtyA5IHJlZ2lvbnM8L3NwYW4+CiAgICA8L2Rpdj4KICA8L2Rpdj4KICA8cCBjbGFzcz0ic290dG8iPkhvdmVyIGEgbm9kZSDCtyBjbGljayB0byBvcGVuIMK3IGRyYWcgdG8gcm90YXRlPC9wPgo8L2Rpdj4KCjxzY3JpcHQ+CihmdW5jdGlvbigpewpjb25zdCBSSUQ9ISEod2luZG93Lm1hdGNoTWVkaWEmJm1hdGNoTWVkaWEoJyhwcmVmZXJzLXJlZHVjZWQtbW90aW9uOiByZWR1Y2UpJykubWF0Y2hlcyk7CmNvbnN0IGJveD1kb2N1bWVudC5nZXRFbGVtZW50QnlJZCgnY29yZScpLCBjdj1kb2N1bWVudC5nZXRFbGVtZW50QnlJZCgnY3YnKSwgY3R4PWN2LmdldENvbnRleHQoJzJkJyk7CmNvbnN0IGR3PWRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdkdycpOwoKLyog4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQIGRhdGkg4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQICovCmNvbnN0IERFUFM9Wwoge2lkOidsZWFkJywgbm9tZTonTGVhZGVyc2hpcCcsIG46NCwgY29sOicjQjdDMTdFJywgcGF0aDonYnJhaW4vbGVhZGVyc2hpcCcsCiAgdHh0OidXaGVyZSBldmVyeXRoaW5nIGNvbWVzIHRvZ2V0aGVyLiBXb3JrIGlzIHJvdXRlZCB0byB0aGUgcmlnaHQgYWdlbnQgYW5kIGNoZWNrZWQgYmVmb3JlIGl0IHJlYWNoZXMgeW91LicsCiAgYWc6W1snQ29vcmRpbmF0b3InLCdsYXZvcmEnLCc0IHRhc2tzJ10sWydBZHZpc29yJywnZmVybW8nLCcxIHRhc2snXSxbJ1N1bW1hcmllcycsJ2xhdm9yYScsJzMgdGFza3MnXSxbJ09mZmVyICYgUHJpY2luZycsJ2FzcGV0dGEnLCcxIHdhaXRpbmcnXV19LAoge2lkOidzYWxlcycsIG5vbWU6J1NhbGVzJywgbjo0LCBjb2w6JyNENkRGQTYnLCBwYXRoOidicmFpbi9zYWxlcycsCiAgdHh0OidOZXcgY2xpZW50cywgcGFydG5lcnMgYW5kIHF1b3Rlcy4gRm9sbG93LXVwcyBnbyBvdXQgb24gdGltZSwgYWZ0ZXIgeW91ciB5ZXMuJywKICBhZzpbWydMZWFkIEZpbmRlcicsJ2xhdm9yYScsJzEyIHRhc2tzJ10sWydTdXBwbGllciAmIFBhcnRuZXIgRmluZGVyJywnbGF2b3JhJywnMyB0YXNrcyddLFsnQ1JNICYgUXVvdGVzJywnYXNwZXR0YScsJzIgd2FpdGluZyddLFsnU2FsZXMgQ2FsbHMnLCdmZXJtbycsJ3Nvb24nXV19LAoge2lkOidzb2NpYWwnLCBub21lOidTb2NpYWwnLCBuOjYsIGNvbDonI0I3QzE3RScsIHBhdGg6J2JyYWluL3NvY2lhbCcsCiAgdHh0OidQb3N0cywgc3RvcmllcywgcmVlbHMgYW5kIERNcyBpbiB5b3VyIHZvaWNlLiBFdmVyeSBNb25kYXkgaXQgc3RhcnRzIGZyb20gd2hhdCB3b3JrZWQgbGFzdCB3ZWVrLicsCiAgYWc6W1snU29jaWFsJywnYXNwZXR0YScsJzUgZHJhZnRzJ10sWydJbnN0YWdyYW0gU3RvcmllcycsJ2Zlcm1vJywnc29vbiddLFsnVmlkZW8gJiBSZWVscycsJ2xhdm9yYScsJzIgdGFza3MnXSxbJ0luc3RhZ3JhbSBETScsJ2xhdm9yYScsJzE0IHJlcGxpZXMnXSxbJ0luc3RhZ3JhbSBSZXBvcnQnLCdmZXJtbycsJ21vbnRobHknXSxbJ1lvdVR1YmUnLCdmZXJtbycsJ3Nvb24nXV19LAoge2lkOidhZHMnLCBub21lOidBZHZlcnRpc2luZycsIG46MywgY29sOicjQjdDMTdFJywgcGF0aDonYnJhaW4vYWR2ZXJ0aXNpbmcnLAogIHR4dDonQ29tcGV0aXRvcnMsIGJ1ZGdldHMgYW5kIGNyZWF0aXZlcy4gSXQgcHJvcG9zZXMsIHlvdSBhcHByb3ZlIGJlZm9yZSBhbnkgbW9uZXkgbW92ZXMuJywKICBhZzpbWydDb21wZXRpdG9yIEFkcycsJ2xhdm9yYScsJzcgbmV3IGFkcyddLFsnQWRzIE1hbmFnZXInLCdmZXJtbycsJ3Nvb24nXSxbJ0FkIENyZWF0aXZlcycsJ2Zlcm1vJywnc29vbiddXX0sCiB7aWQ6J3dlYicsIG5vbWU6J1dlYnNpdGVzJywgbjozLCBjb2w6JyNFMEEyNkYnLCBwYXRoOidicmFpbi93ZWJzaXRlcycsCiAgdHh0OidTaXRlcywgbGFuZGluZyBwYWdlcyBhbmQgc3RvcmVzLiBJdCBmaW5kcyB3aGVyZSB5b3UgbG9zZSBjdXN0b21lcnMgYW5kIHByb3Bvc2VzIHRoZSBmaXguJywKICBhZzpbWydXZWJzaXRlcyAmIExhbmRpbmcgUGFnZXMnLCdsYXZvcmEnLCcxIHRhc2snXSxbJ0Z1bm5lbHMgJiBDb252ZXJzaW9uJywnYXNwZXR0YScsJzMgZml4ZXMnXSxbJ0UtY29tbWVyY2UnLCdsYXZvcmEnLCcxNCBsaXN0aW5ncyddXX0sCiB7aWQ6J2N1c3QnLCBub21lOidDdXN0b21lcnMnLCBuOjIsIGNvbDonIzdGQTdFMCcsIHBhdGg6J2JyYWluL2N1c3RvbWVycycsCiAgdHh0OidDYWxscyBhbnN3ZXJlZCBhbmQgcmV2aWV3cyByZXF1ZXN0ZWQuIFRoZSBoYXJkIGNhc2VzIGNvbWUgc3RyYWlnaHQgdG8geW91LicsCiAgYWc6W1snUGhvbmUgU3VwcG9ydCcsJ2Zlcm1vJywnc29vbiddLFsnUmV2aWV3cycsJ2Zlcm1vJywnc29vbiddXX0sCiB7aWQ6J2NvbW0nLCBub21lOidDb21tdW5pY2F0aW9uJywgbjoxLCBjb2w6JyM3RkE3RTAnLCBwYXRoOidicmFpbi9jb21tdW5pY2F0aW9uJywKICB0eHQ6J1lvdXIgaW5ib3gsIHNvcnRlZCBieSB1cmdlbmN5LCB3aXRoIGEgc3VtbWFyeSBldmVyeSBtb3JuaW5nLicsCiAgYWc6W1snRW1haWwnLCdsYXZvcmEnLCczOCBzb3J0ZWQnXV19LAoge2lkOidhZG1pbicsIG5vbWU6J0FkbWluJywgbjoyLCBjb2w6JyNFMEEyNkYnLCBwYXRoOidicmFpbi9hZG1pbicsCiAgdHh0OidRdW90ZXMsIGludm9pY2VzLCBjb250cmFjdHMgYW5kIHJlbWluZGVycy4gVGhlIHBhcnQgbm9ib2R5IHNlZXMsIGFuZCB0aGF0IG5ldmVyIHN0b3BzLicsCiAgYWc6W1snRG9jdW1lbnRzJywnYXNwZXR0YScsJzMgZHJhZnRzJ10sWydQYXltZW50IFJlbWluZGVycycsJ2Zlcm1vJywnc29vbiddXX0sCiB7aWQ6J29wcycsIG5vbWU6J09wZXJhdGlvbnMnLCBuOjEsIGNvbDonIzdGQTdFMCcsIHBhdGg6J2JyYWluL29wZXJhdGlvbnMnLAogIHR4dDonQ29ubmVjdHMgeW91ciB0b29scyBhbmQgYXV0b21hdGVzIHRoZSByZXBldGl0aXZlIHN0ZXBzIGJldHdlZW4gdGhlbS4nLAogIGFnOltbJ0F1dG9tYXRpb25zJywnbGF2b3JhJywnNiBmbG93cyddXX0KXTsKLyogZXRpY2hldHRlLWFnZW50ZSBzcGFyc2UgKi8KY29uc3QgUElDSz1bWydsZWFkJywwXSxbJ2xlYWQnLDJdLFsnc2FsZXMnLDBdLFsnc2FsZXMnLDFdLFsnc29jaWFsJywwXSxbJ3NvY2lhbCcsM10sWydzb2NpYWwnLDJdLAogICAgICAgICAgICBbJ2FkcycsMF0sWyd3ZWInLDJdLFsnd2ViJywxXSxbJ2N1c3QnLDBdLFsnY29tbScsMF0sWydhZG1pbicsMF0sWydhZG1pbicsMV0sWydvcHMnLDBdLFsnc2FsZXMnLDJdXTsKCi8qIOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkCBzdGF0byDilZDilZDilZDilZDilZDilZDilZDilZDilZAgKi8KbGV0IFc9MCxIPTAsRFBSPTEsY3g9MCxjeT0wLFM9MDsKbGV0IHJvdFk9MCwgcm90WD0uMTIsIHZlbFk9LjAwMDM1LCBkcmFnZ2luZz1mYWxzZSwgbGFzdD17eDowLHk6MH07CmxldCBtb3VzZT17eDotOTk5OSx5Oi05OTk5LGluOmZhbHNlfTsKbGV0IGhvdmVyPW51bGwsIHNlbD1udWxsLCB0MD1wZXJmb3JtYW5jZS5ub3coKTsKY29uc3Qgcm5kPXM9Pntjb25zdCB4PU1hdGguc2luKHMqMTI3LjEpKjQzNzU4LjU0NTM7cmV0dXJuIHgtTWF0aC5mbG9vcih4KX07CgovKiBudXZvbGEgZGkgcHVudGkgaW4gcHJvZm9uZGl0w6AgKi8KbGV0IGNsb3VkPVtdOwpmdW5jdGlvbiBidWlsZENsb3VkKCl7CiAgY2xvdWQ9W107CiAgY29uc3Qgbj1NYXRoLm1pbig0NjAsTWF0aC5yb3VuZChXKkgvMjYwMCkpOwogIGZvcihsZXQgaT0wO2k8bjtpKyspewogICAgY29uc3QgdGg9cm5kKGkqMS43KSpNYXRoLlBJKjIsIHBoPU1hdGguYWNvcygyKnJuZChpKjMuMyktMSksIHI9LjM1K01hdGgucG93KHJuZChpKjUuOSksLjUpKi45NTsKICAgIGNsb3VkLnB1c2goewogICAgICB4Ok1hdGguc2luKHBoKSpNYXRoLmNvcyh0aCkqciwgeTpNYXRoLmNvcyhwaCkqciouNjIsIHo6TWF0aC5zaW4ocGgpKk1hdGguc2luKHRoKSpyLAogICAgICBwaDpybmQoaSo3LjEpKjYuMjgsIHNwOi4yK3JuZChpKjIuOSkqLjYsIHM6LjUrcm5kKGkqNC4xKSoxLjQsCiAgICAgIHRvbm86IHJuZChpKjguOCk8LjE4PzE6MAogICAgfSk7CiAgfQp9CgovKiBub2RpOiBudWNsZW8sIHJlcGFydGkgKGh1YiksIGFnZW50aSBzY2VsdGkgKi8KY29uc3QgTj1bXTsKZnVuY3Rpb24gYnVpbGROb2RlcygpewogIE4ubGVuZ3RoPTA7CiAgREVQUy5mb3JFYWNoKChkLGkpPT57CiAgICBjb25zdCB0aD1pL0RFUFMubGVuZ3RoKk1hdGguUEkqMisuNSwgcj0xLjAyOwogICAgTi5wdXNoKHt0OidodWInLGRlcDpkLGksYng6TWF0aC5jb3ModGgpKnIsYnk6KHJuZChpKjExKS0uNSkqLjQyLGJ6Ok1hdGguc2luKHRoKSpyLAogICAgICBwaDpybmQoaSoxMykqNi4yOCwgc3A6LjE4K3JuZChpKjE5KSouMzB9KTsKICB9KTsKICBQSUNLLmZvckVhY2goKFtpZCxrXSxqKT0+ewogICAgY29uc3QgZD1ERVBTLmZpbmQoeD0+eC5pZD09PWlkKSwgaD1OLmZpbmQoeD0+eC50PT09J2h1YicmJnguZGVwPT09ZCk7CiAgICBjb25zdCBhPXJuZChqKjE3LjMpKjYuMjgsIHJyPS4zMCtybmQoaioyMy4xKSouMjI7CiAgICBOLnB1c2goe3Q6J2FnJyxkZXA6ZCxrLGh1YjpoLG5vbWU6ZC5hZ1trXVswXSxzdGF0bzpkLmFnW2tdWzFdLGpvYjpkLmFnW2tdWzJdLAogICAgICBieDpoLmJ4K01hdGguY29zKGEpKnJyLCBieTpoLmJ5KyhybmQoaioyOSktLjUpKi4zNiwgYno6aC5ieitNYXRoLnNpbihhKSpyciwKICAgICAgcGg6cm5kKGoqMzEpKjYuMjgsIHNwOi4yMitybmQoaiozNykqLjQyfSk7CiAgfSk7Cn0KCi8qIGltcHVsc2kgKi8KbGV0IFA9W107CmZ1bmN0aW9uIHB1bHNlKCl7CiAgY29uc3QgYWdzPU4uZmlsdGVyKG49Pm4udD09PSdhZycpOwogIGNvbnN0IGE9YWdzW01hdGguZmxvb3IoTWF0aC5yYW5kb20oKSphZ3MubGVuZ3RoKV07CiAgUC5wdXNoKHthZzphLHQ6MCxzcDouMDA3K01hdGgucmFuZG9tKCkqLjAwOX0pOwp9CgpmdW5jdGlvbiByZXNpemUoKXsKICBjb25zdCByPWJveC5nZXRCb3VuZGluZ0NsaWVudFJlY3QoKTsKICBEUFI9TWF0aC5taW4oMixkZXZpY2VQaXhlbFJhdGlvfHwxKTsgVz1yLndpZHRoOyBIPXIuaGVpZ2h0OwogIGN2LndpZHRoPU1hdGgucm91bmQoVypEUFIpOyBjdi5oZWlnaHQ9TWF0aC5yb3VuZChIKkRQUik7CiAgY3R4LnNldFRyYW5zZm9ybShEUFIsMCwwLERQUiwwLDApOwogIGN4PVcvMjsgY3k9SC8yOyBTPU1hdGgubWluKFcsSCkqLjQ2OwogIGJ1aWxkQ2xvdWQoKTsgbWFrZUxhYmVscygpOwogIGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdiTmV1cicpLnRleHRDb250ZW50PShjbG91ZC5sZW5ndGgqNykudG9Mb2NhbGVTdHJpbmcoJ2VuLVVTJykrJyBzeW5hcHNlcyDCtyA5IHJlZ2lvbnMnOwp9CgovKiBwcm9pZXppb25lIDNEIOKGkiAyRCAqLwpjb25zdCBGT1Y9Mi42OwpmdW5jdGlvbiBwcm9qKHgseSx6LHQsZHJpZnQpewogIGlmKGRyaWZ0KXsgeCs9TWF0aC5zaW4odCpkcmlmdC5zcCtkcmlmdC5waCkqLjAzNTsgeSs9TWF0aC5jb3ModCpkcmlmdC5zcCouOCtkcmlmdC5waCkqLjAzOyB9CiAgY29uc3QgY0E9TWF0aC5jb3Mocm90WSksIHNBPU1hdGguc2luKHJvdFkpOwogIGxldCBYPXgqY0EgLSB6KnNBLCBaPXgqc0EgKyB6KmNBOwogIGNvbnN0IGNCPU1hdGguY29zKHJvdFgpLCBzQj1NYXRoLnNpbihyb3RYKTsKICBsZXQgWT15KmNCIC0gWipzQjsgWj15KnNCICsgWipjQjsKICBjb25zdCBrPUZPVi8oRk9WK1opOwogIHJldHVybiB7eDpjeCtYKmsqUywgeTpjeStZKmsqUywgaywgejpafTsKfQoKLyog4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQIGV0aWNoZXR0ZSDilZDilZDilZDilZDilZDilZDilZDilZDilZAgKi8KbGV0IGxhYmVscz1bXTsKZnVuY3Rpb24gbWFrZUxhYmVscygpewogIGxhYmVscy5mb3JFYWNoKGw9PmwuZWwucmVtb3ZlKCkpOyBsYWJlbHM9W107CiAgTi5mb3JFYWNoKG49PnsKICAgIGNvbnN0IGVsPWRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoJ2RpdicpOwogICAgaWYobi50PT09J2h1YicpeyBlbC5jbGFzc05hbWU9J25vZGUgaHViJzsgZWwuaW5uZXJIVE1MPSfil44gJytuLmRlcC5ub21lLnRvVXBwZXJDYXNlKCkrJzxlbT4nK24uZGVwLm4rJzwvZW0+JzsgfQogICAgZWxzZXsgZWwuY2xhc3NOYW1lPSdub2RlJzsgZWwudGV4dENvbnRlbnQ9bi5ub21lOyB9CiAgICBlbC5hZGRFdmVudExpc3RlbmVyKCdtb3VzZWVudGVyJywoKT0+aG92ZXI9bi5kZXAuaWQpOwogICAgZWwuYWRkRXZlbnRMaXN0ZW5lcignbW91c2VsZWF2ZScsKCk9PmhvdmVyPW51bGwpOwogICAgZWwuYWRkRXZlbnRMaXN0ZW5lcignY2xpY2snLGU9PntlLnN0b3BQcm9wYWdhdGlvbigpO2Fwcmkobi5kZXApfSk7CiAgICBib3guYXBwZW5kQ2hpbGQoZWwpOyBsYWJlbHMucHVzaCh7ZWwsbn0pOwogIH0pOwp9CmZ1bmN0aW9uIG1vdmVMYWJlbHModCl7CiAgbGFiZWxzLmZvckVhY2goKHtlbCxufSk9PnsKICAgIGNvbnN0IHA9cHJvaihuLmJ4LG4uYnksbi5ieix0LG4pOwogICAgY29uc3QgYWNjZXNvID0gIWN1cigpIHx8IGN1cigpPT09bi5kZXAuaWQ7CiAgICBlbC5zdHlsZS50cmFuc2Zvcm09J3RyYW5zbGF0ZSgtNTAlLC01MCUpIHRyYW5zbGF0ZSgnK3AueC50b0ZpeGVkKDEpKydweCwnK3AueS50b0ZpeGVkKDEpKydweCkgc2NhbGUoJysoLjgyK3AuayouMykudG9GaXhlZCgzKSsnKSc7CiAgICBlbC5zdHlsZS5vcGFjaXR5ID0gKGFjY2Vzbz8gTWF0aC5taW4oMSxwLmsqMS4xNSkgOiAuMTIpLnRvRml4ZWQoMik7CiAgICBlbC5zdHlsZS56SW5kZXggPSA0K01hdGgucm91bmQocC5rKjEwKTsKICAgIGVsLmNsYXNzTGlzdC50b2dnbGUoJ29uJywgY3VyKCk9PT1uLmRlcC5pZCk7CiAgICBlbC5zdHlsZS5wb2ludGVyRXZlbnRzID0gYWNjZXNvPydhdXRvJzonbm9uZSc7CiAgfSk7Cn0KY29uc3QgY3VyPSgpPT4gc2VsP3NlbC5pZDpob3ZlcjsKCi8qIOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkCBwYW5uZWxsbyDilZDilZDilZDilZDilZDilZDilZDilZDilZAgKi8KZnVuY3Rpb24gYXByaShkKXsKICBzZWw9ZDsKICBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgnZHdOYW1lJykudGV4dENvbnRlbnQ9ZC5ub21lLnRvVXBwZXJDYXNlKCk7CiAgZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ2R3QXYnKS50ZXh0Q29udGVudD1kLm5vbWVbMF07CiAgZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ2R3VGl0JykudGV4dENvbnRlbnQ9ZC5ub21lOwogIGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdkd1N1YicpLnRleHRDb250ZW50PSdkZXBhcnRtZW50IMK3ICcrZC5uKyhkLm49PT0xPycgYWdlbnQnOicgYWdlbnRzJyk7CiAgZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ2R3VHh0JykudGV4dENvbnRlbnQ9ZC50eHQ7CiAgZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ2R3UGF0aCcpLnRleHRDb250ZW50PWQucGF0aDsKICBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgnZHdSb3dzJykuaW5uZXJIVE1MPWQuYWcubWFwKGE9PgogICAgJzxkaXYgY2xhc3M9InJvdyI+PHU+PGkgY2xhc3M9IicrKGFbMV09PT0nbGF2b3JhJz8nJzphWzFdPT09J2FzcGV0dGEnPyd3JzonZicpKyciPjwvaT4nK2FbMF0rJzwvdT48c3Bhbj4nK2FbMl0rJzwvc3Bhbj48L2Rpdj4nKS5qb2luKCcnKTsKICBkdy5jbGFzc0xpc3QuYWRkKCdvbicpOwp9CmZ1bmN0aW9uIGNoaXVkaSgpeyBzZWw9bnVsbDsgZHcuY2xhc3NMaXN0LnJlbW92ZSgnb24nKSB9CmRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdkd1gnKS5hZGRFdmVudExpc3RlbmVyKCdjbGljaycsY2hpdWRpKTsKZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ2R3VGFicycpLmFkZEV2ZW50TGlzdGVuZXIoJ2NsaWNrJyxlPT57CiAgaWYoZS50YXJnZXQudGFnTmFtZSE9PSdCVVRUT04nKXJldHVybjsKICBbLi4uZS5jdXJyZW50VGFyZ2V0LmNoaWxkcmVuXS5mb3JFYWNoKGI9PmIuY2xhc3NMaXN0LnRvZ2dsZSgnb24nLGI9PT1lLnRhcmdldCkpOwp9KTsKZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ3RhYnMnKS5hZGRFdmVudExpc3RlbmVyKCdjbGljaycsZT0+ewogIGlmKGUudGFyZ2V0LnRhZ05hbWUhPT0nQlVUVE9OJylyZXR1cm47CiAgWy4uLmUuY3VycmVudFRhcmdldC5jaGlsZHJlbl0uZm9yRWFjaChiPT5iLmNsYXNzTGlzdC50b2dnbGUoJ29uJyxiPT09ZS50YXJnZXQpKTsKfSk7CmRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdzZWcnKS5hZGRFdmVudExpc3RlbmVyKCdjbGljaycsZT0+ewogIGlmKGUudGFyZ2V0LnRhZ05hbWUhPT0nQlVUVE9OJylyZXR1cm47CiAgWy4uLmUuY3VycmVudFRhcmdldC5jaGlsZHJlbl0uZm9yRWFjaChiPT5iLmNsYXNzTGlzdC50b2dnbGUoJ29uJyxiPT09ZS50YXJnZXQpKTsKfSk7CgovKiDilZDilZDilZDilZDilZDilZDilZDilZDilZAgbW91c2UgZSB0cmFzY2luYW1lbnRvIOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkCAqLwpib3guYWRkRXZlbnRMaXN0ZW5lcigncG9pbnRlcmRvd24nLGU9PnsKICBpZihlLnRhcmdldCE9PWN2KSByZXR1cm47CiAgZHJhZ2dpbmc9dHJ1ZTsgbGFzdD17eDplLmNsaWVudFgseTplLmNsaWVudFl9OyBib3guc2V0UG9pbnRlckNhcHR1cmUoZS5wb2ludGVySWQpOwp9KTsKYm94LmFkZEV2ZW50TGlzdGVuZXIoJ3BvaW50ZXJ1cCcsKCk9PmRyYWdnaW5nPWZhbHNlKTsKYm94LmFkZEV2ZW50TGlzdGVuZXIoJ3BvaW50ZXJtb3ZlJyxlPT57CiAgY29uc3Qgcj1ib3guZ2V0Qm91bmRpbmdDbGllbnRSZWN0KCk7CiAgbW91c2UueD1lLmNsaWVudFgtci5sZWZ0OyBtb3VzZS55PWUuY2xpZW50WS1yLnRvcDsgbW91c2UuaW49dHJ1ZTsKICBpZihkcmFnZ2luZyl7CiAgICByb3RZICs9IChlLmNsaWVudFgtbGFzdC54KSouMDA1OwogICAgcm90WCA9IE1hdGgubWF4KC0uNSxNYXRoLm1pbiguNSwgcm90WCArIChlLmNsaWVudFktbGFzdC55KSouMDAzKSk7CiAgICBsYXN0PXt4OmUuY2xpZW50WCx5OmUuY2xpZW50WX07IHZlbFk9MDsKICB9Cn0pOwpib3guYWRkRXZlbnRMaXN0ZW5lcigncG9pbnRlcmxlYXZlJywoKT0+e21vdXNlLmluPWZhbHNlO2RyYWdnaW5nPWZhbHNlO2hvdmVyPW51bGx9KTsKYm94LmFkZEV2ZW50TGlzdGVuZXIoJ2NsaWNrJyxlPT57IGlmKGUudGFyZ2V0PT09Y3YpIGNoaXVkaSgpIH0pOwoKLyog4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQIGRpc2Vnbm8g4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQICovCmZ1bmN0aW9uIGRyYXcobm93KXsKICBjb25zdCB0PShub3ctdDApLzEwMDA7CiAgaWYoIWRyYWdnaW5nKSByb3RZICs9IHZlbFk7CiAgY3R4LmNsZWFyUmVjdCgwLDAsVyxIKTsKICBjb25zdCBhdHRpdm89Y3VyKCksIGdpdT1hdHRpdm8/LjE2OjE7CgogIC8qIDEgwrcgbnV2b2xhIGluIHByb2ZvbmRpdMOgLCBjb24gc2ZvY2F0dXJhIHN1aSBsb250YW5pICovCiAgY29uc3QgcHRzPWNsb3VkLm1hcChjPT57CiAgICBjb25zdCBwPXByb2ooYy54LGMueSxjLnosdCxjKTsKICAgIHJldHVybiB7cCxjfTsKICB9KS5zb3J0KChhLGIpPT5hLnAuay1iLnAuayk7CgogIGN0eC5nbG9iYWxDb21wb3NpdGVPcGVyYXRpb249J2xpZ2h0ZXInOwogIHB0cy5mb3JFYWNoKCh7cCxjfSk9PnsKICAgIGlmKHAuazw9MCkgcmV0dXJuOwogICAgY29uc3QgcHVsPS41NSsuNDUqTWF0aC5zaW4odCpjLnNwKjIrYy5waCk7CiAgICBjb25zdCBuZWFyPShwLmstLjYpLy44OwogICAgY29uc3Qgcj1jLnMqKC42K3AuayoxLjUpOwogICAgY29uc3QgYT0oYy50b25vPy41NTouMykqcHVsKmdpdSpNYXRoLm1pbigxLHAuayoxLjEpOwogICAgaWYobmVhcjwuMzUpeyAvKiBsb250YW5vIOKGkiBhbG9uZSBtb3JiaWRvLCBlZmZldHRvIHNmb2NhdG8gKi8KICAgICAgY29uc3QgZz1jdHguY3JlYXRlUmFkaWFsR3JhZGllbnQocC54LHAueSwwLHAueCxwLnksciozLjIpOwogICAgICBnLmFkZENvbG9yU3RvcCgwLCdyZ2JhKDE4MywxOTMsMTI2LCcrKGEqLjUpLnRvRml4ZWQoMykrJyknKTsKICAgICAgZy5hZGRDb2xvclN0b3AoMSwncmdiYSgxODMsMTkzLDEyNiwwKScpOwogICAgICBjdHguZmlsbFN0eWxlPWc7IGN0eC5iZWdpblBhdGgoKTsgY3R4LmFyYyhwLngscC55LHIqMy4yLDAsNyk7IGN0eC5maWxsKCk7CiAgICB9ZWxzZXsKICAgICAgY3R4LmZpbGxTdHlsZT0oYy50b25vPydyZ2JhKDIxNCwyMjMsMTY2LCc6J3JnYmEoMTgzLDE5MywxMjYsJykrYS50b0ZpeGVkKDMpKycpJzsKICAgICAgY3R4LmJlZ2luUGF0aCgpOyBjdHguYXJjKHAueCxwLnksciouNzUsMCw3KTsgY3R4LmZpbGwoKTsKICAgIH0KICB9KTsKICBjdHguZ2xvYmFsQ29tcG9zaXRlT3BlcmF0aW9uPSdzb3VyY2Utb3Zlcic7CgogIC8qIGZpbGkgc290dGlsaSBmcmEgcHVudGkgdmljaW5pICovCiAgY3R4LmxpbmVXaWR0aD0xOwogIGZvcihsZXQgaT0wO2k8cHRzLmxlbmd0aDtpKz0yKXsKICAgIGZvcihsZXQgaj1pKzI7ajxpKzEwJiZqPHB0cy5sZW5ndGg7ais9Mil7CiAgICAgIGNvbnN0IEE9cHRzW2ldLnAsQj1wdHNbal0ucDsKICAgICAgaWYoQS5rPC41fHxCLms8LjUpIGNvbnRpbnVlOwogICAgICBjb25zdCBkPU1hdGguaHlwb3QoQS54LUIueCxBLnktQi55KTsKICAgICAgaWYoZDxTKi4xOSl7CiAgICAgICAgY3R4LnN0cm9rZVN0eWxlPSdyZ2JhKDE4MywxOTMsMTI2LCcrKCgxLWQvKFMqLjE5KSkqLjEwKmdpdSkudG9GaXhlZCgzKSsnKSc7CiAgICAgICAgY3R4LmJlZ2luUGF0aCgpO2N0eC5tb3ZlVG8oQS54LEEueSk7Y3R4LmxpbmVUbyhCLngsQi55KTtjdHguc3Ryb2tlKCk7CiAgICAgIH0KICAgIH0KICB9CgogIC8qIDIgwrcgZmlsaSBudWNsZW8g4oaSIGh1YiDihpIgYWdlbnRlLCB0cmF0dGVnZ2lhdGkgZSBpbiBtb3ZpbWVudG8gKi8KICBjb25zdCBPPXt4OmN4LHk6Y3l9OwogIGN0eC5zZXRMaW5lRGFzaChbMiw1XSk7IGN0eC5saW5lRGFzaE9mZnNldD0tdCoyMjsKICBOLmZvckVhY2gobj0+ewogICAgaWYobi50IT09J2h1YicpIHJldHVybjsKICAgIGNvbnN0IHA9cHJvaihuLmJ4LG4uYnksbi5ieix0LG4pOwogICAgY29uc3Qgb249IWF0dGl2b3x8YXR0aXZvPT09bi5kZXAuaWQ7CiAgICBjdHguc3Ryb2tlU3R5bGU9b24/J3JnYmEoMTgzLDE5MywxMjYsLjM0KSc6J3JnYmEoMTgzLDE5MywxMjYsLjA2KSc7CiAgICBjdHgubGluZVdpZHRoPW9uPzEuMjoxOwogICAgY3R4LmJlZ2luUGF0aCgpO2N0eC5tb3ZlVG8oTy54LE8ueSk7Y3R4LmxpbmVUbyhwLngscC55KTtjdHguc3Ryb2tlKCk7CiAgfSk7CiAgY3R4LnNldExpbmVEYXNoKFtdKTsKICBOLmZvckVhY2gobj0+ewogICAgaWYobi50IT09J2FnJykgcmV0dXJuOwogICAgY29uc3QgYT1wcm9qKG4uYngsbi5ieSxuLmJ6LHQsbiksIGg9cHJvaihuLmh1Yi5ieCxuLmh1Yi5ieSxuLmh1Yi5ieix0LG4uaHViKTsKICAgIGNvbnN0IG9uPSFhdHRpdm98fGF0dGl2bz09PW4uZGVwLmlkOwogICAgY3R4LnN0cm9rZVN0eWxlPW9uPydyZ2JhKDI1NSwyNTUsMjU1LC4xNSknOidyZ2JhKDI1NSwyNTUsMjU1LC4wMyknOwogICAgY3R4LmxpbmVXaWR0aD0xOwogICAgY3R4LmJlZ2luUGF0aCgpO2N0eC5tb3ZlVG8oaC54LGgueSk7Y3R4LmxpbmVUbyhhLngsYS55KTtjdHguc3Ryb2tlKCk7CiAgfSk7CgogIC8qIDMgwrcgaW1wdWxzaSAqLwogIGN0eC5nbG9iYWxDb21wb3NpdGVPcGVyYXRpb249J2xpZ2h0ZXInOwogIFAuZm9yRWFjaChxPT57CiAgICBxLnQrPXEuc3A7CiAgICBjb25zdCBoPXByb2oocS5hZy5odWIuYngscS5hZy5odWIuYnkscS5hZy5odWIuYnosdCxxLmFnLmh1Yik7CiAgICBjb25zdCBhPXByb2oocS5hZy5ieCxxLmFnLmJ5LHEuYWcuYnosdCxxLmFnKTsKICAgIGxldCB4LHk7CiAgICBpZihxLnQ8MSl7IHg9Ty54KyhoLngtTy54KSpxLnQ7IHk9Ty55KyhoLnktTy55KSpxLnQgfQogICAgZWxzZXsgY29uc3Qgaz1xLnQtMTsgeD1oLngrKGEueC1oLngpKms7IHk9aC55KyhhLnktaC55KSprIH0KICAgIGNvbnN0IG9uPSFhdHRpdm98fGF0dGl2bz09PXEuYWcuZGVwLmlkLCBhbD1vbj8xOi4xMjsKICAgIGNvbnN0IGc9Y3R4LmNyZWF0ZVJhZGlhbEdyYWRpZW50KHgseSwwLHgseSwxMCk7CiAgICBnLmFkZENvbG9yU3RvcCgwLCdyZ2JhKDIzMCwyNDAsMjAwLCcrKC45NSphbCkrJyknKTsKICAgIGcuYWRkQ29sb3JTdG9wKDEsJ3JnYmEoMTgzLDE5MywxMjYsMCknKTsKICAgIGN0eC5maWxsU3R5bGU9ZztjdHguYmVnaW5QYXRoKCk7Y3R4LmFyYyh4LHksMTAsMCw3KTtjdHguZmlsbCgpOwogIH0pOwogIFA9UC5maWx0ZXIocT0+cS50PDIpOwoKICAvKiA0IMK3IGlsIHZvcnRpY2UgYWwgY2VudHJvICovCiAgY29uc3QgZ2xvdz1jdHguY3JlYXRlUmFkaWFsR3JhZGllbnQoY3gsY3ksMCxjeCxjeSxTKi44NSk7CiAgZ2xvdy5hZGRDb2xvclN0b3AoMCwncmdiYSgxNTAsMTkwLDI1NSwuMTQpJyk7CiAgZ2xvdy5hZGRDb2xvclN0b3AoLjM1LCdyZ2JhKDEyMCwxNjAsMjMwLC4wNSknKTsKICBnbG93LmFkZENvbG9yU3RvcCgxLCdyZ2JhKDAsMCwwLDApJyk7CiAgY3R4LmZpbGxTdHlsZT1nbG93O2N0eC5iZWdpblBhdGgoKTtjdHguYXJjKGN4LGN5LFMqLjg1LDAsNyk7Y3R4LmZpbGwoKTsKCiAgY29uc3QgUlI9UyouNDI7CiAgZm9yKGxldCBpPTA7aTw3O2krKyl7CiAgICBjb25zdCBzcD0uMjIraSouMDg1LCB0aWx0PWkqLjYyK3Qqc3AsIHNxPS4yMCsuMzAqTWF0aC5hYnMoTWF0aC5zaW4odCouMzEraSkpOwogICAgY29uc3QgYTA9dCooLjU1K2kqLjE0KStpKjEuOSwgYTE9YTArMS41K01hdGguc2luKHQqLjQraSkqLjg7CiAgICBjdHguc2F2ZSgpOwogICAgY3R4LnRyYW5zbGF0ZShjeCxjeSk7IGN0eC5yb3RhdGUodGlsdCk7IGN0eC5zY2FsZSgxLHNxKTsKICAgIGNvbnN0IGc9Y3R4LmNyZWF0ZUxpbmVhckdyYWRpZW50KC1SUiwwLFJSLDApOwogICAgZy5hZGRDb2xvclN0b3AoMCwncmdiYSgxMjAsMTcwLDI1NSwwKScpOwogICAgZy5hZGRDb2xvclN0b3AoLjQ1LCdyZ2JhKDIyMCwyMzYsMjU1LCcrKC41NS1pKi4wNSkrJyknKTsKICAgIGcuYWRkQ29sb3JTdG9wKC43NSwncmdiYSgyNTUsMjU1LDI1NSwnKyguNzUtaSouMDcpKycpJyk7CiAgICBnLmFkZENvbG9yU3RvcCgxLCdyZ2JhKDE0MCwxOTAsMjU1LDApJyk7CiAgICBjdHguc3Ryb2tlU3R5bGU9ZzsgY3R4LmxpbmVXaWR0aD0oNy1pKSouOSsxOyBjdHgubGluZUNhcD0ncm91bmQnOwogICAgY3R4LnNoYWRvd0NvbG9yPSdyZ2JhKDE2MCwyMDAsMjU1LC43KSc7IGN0eC5zaGFkb3dCbHVyPTIyOwogICAgY3R4LmJlZ2luUGF0aCgpOyBjdHguYXJjKDAsMCxSUiooLjYyK2kqLjA1NSksYTAsYTEpOyBjdHguc3Ryb2tlKCk7CiAgICBjdHgucmVzdG9yZSgpOwogIH0KICBmb3IobGV0IGk9MDtpPDE4O2krKyl7CiAgICBjb25zdCBhPXQqKC41K3JuZChpKSoxLjQpK2ksIHJyPVJSKiguNStybmQoaSozKSouNjIpLCBzcT0uMytybmQoaSo3KSouNTsKICAgIGNvbnN0IHg9Y3grTWF0aC5jb3MoYSkqcnIsIHk9Y3krTWF0aC5zaW4oYSkqcnIqc3E7CiAgICBjdHguZmlsbFN0eWxlPSdyZ2JhKDIzNSwyNDUsMjU1LCcrKC4yNStybmQoaSo1KSouNSkrJyknOwogICAgY3R4LmJlZ2luUGF0aCgpO2N0eC5hcmMoeCx5LDEuMStybmQoaSo5KSwwLDcpO2N0eC5maWxsKCk7CiAgfQogIGN0eC5nbG9iYWxDb21wb3NpdGVPcGVyYXRpb249J3NvdXJjZS1vdmVyJzsKICBjb25zdCBob2xlPWN0eC5jcmVhdGVSYWRpYWxHcmFkaWVudChjeCxjeSwwLGN4LGN5LFJSKi41Mik7CiAgaG9sZS5hZGRDb2xvclN0b3AoMCwnIzAyMDQwQScpOyBob2xlLmFkZENvbG9yU3RvcCguNzUsJyMwMzA1MEInKTsgaG9sZS5hZGRDb2xvclN0b3AoMSwncmdiYSgzLDUsMTEsMCknKTsKICBjdHguZmlsbFN0eWxlPWhvbGU7Y3R4LmJlZ2luUGF0aCgpO2N0eC5hcmMoY3gsY3ksUlIqLjUyLDAsNyk7Y3R4LmZpbGwoKTsKCiAgLyogNSDCtyBwYWxsaW5pIGRlaSBub2RpIHNvcHJhIGlsIGNhbnZhcyAqLwogIE4uZm9yRWFjaChuPT57CiAgICBjb25zdCBwPXByb2oobi5ieCxuLmJ5LG4uYnosdCxuKTsKICAgIGlmKHAuazw9MCkgcmV0dXJuOwogICAgY29uc3Qgb249IWF0dGl2b3x8YXR0aXZvPT09bi5kZXAuaWQ7CiAgICBpZihuLnQ9PT0naHViJyl7CiAgICAgIGN0eC5zdHJva2VTdHlsZT1vbj8ncmdiYSgyMTQsMjIzLDE2NiwuOCknOidyZ2JhKDE4MywxOTMsMTI2LC4xNSknOwogICAgICBjdHgubGluZVdpZHRoPTEuMjtjdHguYmVnaW5QYXRoKCk7Y3R4LmFyYyhwLngscC55LDUuNSpwLmssMCw3KTtjdHguc3Ryb2tlKCk7CiAgICAgIGN0eC5maWxsU3R5bGU9JyMwNDA2MEEnO2N0eC5maWxsKCk7CiAgICAgIGlmKG9uKXtjdHguZmlsbFN0eWxlPSdyZ2JhKDIxNCwyMjMsMTY2LC45KSc7Y3R4LmJlZ2luUGF0aCgpO2N0eC5hcmMocC54LHAueSwxLjkqcC5rLDAsNyk7Y3R4LmZpbGwoKX0KICAgIH1lbHNlewogICAgICBjb25zdCBjb2wgPSBuLnN0YXRvPT09J2xhdm9yYSc/WzE4MywxOTMsMTI2XTogbi5zdGF0bz09PSdhc3BldHRhJz9bMTI3LDE2NywyMjRdOlsyNDIsMjQzLDIzOV07CiAgICAgIGNvbnN0IHB1bD0uNisuNCpNYXRoLnNpbih0KjEuNytuLnBoKTsKICAgICAgaWYob24mJm4uc3RhdG8hPT0nZmVybW8nKXsKICAgICAgICBjb25zdCBnPWN0eC5jcmVhdGVSYWRpYWxHcmFkaWVudChwLngscC55LDAscC54LHAueSwxMipwLmspOwogICAgICAgIGcuYWRkQ29sb3JTdG9wKDAsJ3JnYmEoJytjb2wrJywnKyguMzAqcHVsKSsnKScpO2cuYWRkQ29sb3JTdG9wKDEsJ3JnYmEoJytjb2wrJywwKScpOwogICAgICAgIGN0eC5maWxsU3R5bGU9ZztjdHguYmVnaW5QYXRoKCk7Y3R4LmFyYyhwLngscC55LDEyKnAuaywwLDcpO2N0eC5maWxsKCk7CiAgICAgIH0KICAgICAgY3R4LmZpbGxTdHlsZT0ncmdiYSgnK2NvbCsnLCcrKChvbj8uOTU6LjE0KSoobi5zdGF0bz09PSdmZXJtbyc/LjU1OnB1bCkpLnRvRml4ZWQoMykrJyknOwogICAgICBjdHguYmVnaW5QYXRoKCk7Y3R4LmFyYyhwLngscC55LChuLnN0YXRvPT09J2Zlcm1vJz8yOjIuOSkqcC5rLDAsNyk7Y3R4LmZpbGwoKTsKICAgIH0KICB9KTsKCiAgbW92ZUxhYmVscyh0KTsKICBpZighUklEKSByZXF1ZXN0QW5pbWF0aW9uRnJhbWUoZHJhdyk7Cn0KCi8qIG9yb2xvZ2lvICovCnNldEludGVydmFsKCgpPT57CiAgY29uc3Qgcz1NYXRoLmZsb29yKChwZXJmb3JtYW5jZS5ub3coKS10MCkvMTAwMCksIHA9dj0+U3RyaW5nKHYpLnBhZFN0YXJ0KDIsJzAnKTsKICBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgna1VwJykudGV4dENvbnRlbnQ9cChzLzM2MDB8MCkrJzonK3AoKHMvNjB8MCklNjApKyc6JytwKHMlNjApOwogIGNvbnN0IGo9ZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ2tKb2InKTsgai50ZXh0Q29udGVudD0oMjU5NjcrIChzKjN8MCkpLnRvTG9jYWxlU3RyaW5nKCdlbi1VUycpOwp9LDEwMDApOwoKYnVpbGROb2RlcygpOyByZXNpemUoKTsgYWRkRXZlbnRMaXN0ZW5lcigncmVzaXplJyxyZXNpemUpOwppZihSSUQpIGRyYXcocGVyZm9ybWFuY2Uubm93KCkpOwplbHNlewogIHJlcXVlc3RBbmltYXRpb25GcmFtZShkcmF3KTsKICBmb3IobGV0IGk9MDtpPDY7aSsrKSBwdWxzZSgpOwogIHNldEludGVydmFsKCgpPT57IGlmKCFkb2N1bWVudC5oaWRkZW4gJiYgUC5sZW5ndGg8MTYpIHB1bHNlKCkgfSwzODApOwp9Cn0pKCk7Cjwvc2NyaXB0Pgo="></iframe>
-          </div>
-
-          <!-- 03 Prima di agire -->
-          <div class="ccp-vis ccp-pad" id="ccpV2" role="group" aria-label="The context read before acting" inert aria-hidden="true">
-            <div class="ccp-ctx">
-              <div class="ccp-sh"><b>Shared context</b><span>in sync</span></div>
-              <div class="ccp-row">
-                <article><b>Offer &amp; brand</b><i>positioning, voice, prices</i></article>
-                <article><b>Playbook</b><i>procedures, approvals, flows</i></article>
-                <article><b>Customer context</b><i>notes, history, outcomes</i></article>
-              </div>
-              <div class="ccp-link" aria-hidden="true"><i></i></div>
-              <div class="ccp-core"><b>Your company brain</b><i>one source for every agent</i></div>
-              <div class="ccp-link down" aria-hidden="true"><i></i></div>
-              <div class="ccp-row low">
-                <article><span class="d"></span><b>Sales</b><i>context updated</i></article>
-                <article><span class="d"></span><b>Social</b><i>context updated</i></article>
-                <article><span class="d"></span><b>Advertising</b><i>context updated</i></article>
-                <article><span class="d"></span><b>Admin</b><i>context updated</i></article>
-              </div>
-            </div>
-          </div>
-
-          <!-- 04 Su misura -->
-          <div class="ccp-vis ccp-pad" id="ccpV3" role="group" aria-label="Custom setup" inert aria-hidden="true">
-            <div class="ccp-cf">
-              <div class="ccp-sh"><b>Setup</b><span>three examples</span></div>
-              <div class="ccp-cfp" id="ccpCfp">
-                <button type="button" class="ccp-cfb is-on" data-p="0" aria-pressed="true">E-commerce</button>
-                <button type="button" class="ccp-cfb" data-p="1" aria-pressed="false">Professional firm</button>
-                <button type="button" class="ccp-cfb" data-p="2" aria-pressed="false">Custom manufacturing</button>
-              </div>
-              <div class="ccp-cfg" id="ccpCfg" aria-live="polite">
-                <article><span class="ccp-dot" data-o="1"></span><b>Leadership</b><u>4 agents</u></article>
-                <article><span class="ccp-dot" data-o="2"></span><b>Sales</b><u>4 agents</u></article>
-                <article><span class="ccp-dot" data-o="3"></span><b>Social</b><u>6 agents</u></article>
-                <article><span class="ccp-dot" data-o="4"></span><b>Advertising</b><u>3 agents</u></article>
-                <article><span class="ccp-dot" data-o="5"></span><b>Websites &amp; e-commerce</b><u>3 agents</u></article>
-                <article><span class="ccp-dot" data-o="6"></span><b>Customers</b><u>2 agents</u></article>
-                <article><span class="ccp-dot" data-o="7"></span><b>Communication</b><u>1 agent</u></article>
-                <article><span class="ccp-dot" data-o="8"></span><b>Admin</b><u>2 agents</u></article>
-                <article><span class="ccp-dot" data-o="9"></span><b>Operations</b><u>1 agent</u></article>
-              </div>
-              <p class="ccp-cfn">Same foundation. Departments, rules and approvals change from business to business.</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- destra: titolo, intro e le quattro voci -->
-        <div class="ccp-side">
-          <span class="ccp-lab">What we build for you</span>
-          <h2 id="ccpTitolo">Not an assistant.<br>A whole company.</h2>
-          <p class="ccp-intro">Agent teams for every department, one brain that keeps them aligned, and the context they read before acting. Every agent is tuned to your business before it starts.</p>
-
-          <ol class="ccp-list" id="ccpList">
-            <li class="ccp-item is-on">
-              <i class="ccp-rail" aria-hidden="true"><b></b></i>
-              <h3><button type="button" class="ccp-btn" id="ccpB0" aria-expanded="true" aria-controls="ccpD0 ccpV0"><em>01</em><span>Departments</span></button></h3>
-              <div class="ccp-desc" id="ccpD0" role="region" aria-labelledby="ccpB0"><div class="ccp-desc-in">
-                <p>In every department, agents pass the work along like a real team, trained on the methods of the best in that field and on your own data.</p>
-                <div class="ccp-slot"></div>
-              </div></div>
-            </li>
-            <li class="ccp-item">
-              <i class="ccp-rail" aria-hidden="true"><b></b></i>
-              <h3><button type="button" class="ccp-btn" id="ccpB1" aria-expanded="false" aria-controls="ccpD1 ccpV1"><em>02</em><span>The brain</span></button></h3>
-              <div class="ccp-desc" id="ccpD1" role="region" aria-labelledby="ccpB1"><div class="ccp-desc-in">
-                <p>Offer, prices, tone of voice, playbook and customer history in one place. Every department reads it before it moves, and writes back what it learns.</p>
-                <div class="ccp-slot"></div>
-              </div></div>
-            </li>
-            <li class="ccp-item">
-              <i class="ccp-rail" aria-hidden="true"><b></b></i>
-              <h3><button type="button" class="ccp-btn" id="ccpB2" aria-expanded="false" aria-controls="ccpD2 ccpV2"><em>03</em><span>Before acting</span></button></h3>
-              <div class="ccp-desc" id="ccpD2" role="region" aria-labelledby="ccpB2"><div class="ccp-desc-in">
-                <p>Before it writes a line or spends a cent, the agent reads your tone, your prices, your rules and the customer&rsquo;s file. Nobody starts from a blank page.</p>
-                <div class="ccp-slot"></div>
-              </div></div>
-            </li>
-            <li class="ccp-item">
-              <i class="ccp-rail" aria-hidden="true"><b></b></i>
-              <h3><button type="button" class="ccp-btn" id="ccpB3" aria-expanded="false" aria-controls="ccpD3 ccpV3"><em>04</em><span>Custom</span></button></h3>
-              <div class="ccp-desc" id="ccpD3" role="region" aria-labelledby="ccpB3"><div class="ccp-desc-in">
-                <p>Start with a single agent. Need several departments together? We design the system around how you work: two businesses in the same field end up with two different systems.</p>
-                <div class="ccp-slot"></div>
-              </div></div>
-            </li>
-          </ol>
-        </div>
-
-      </div>
-    </div>
-  </div>
-
-  <div class="wrap">
-    <div class="ccp-foot">
-      <p>Not sure where to start? We pick the first agent together on a call.</p>
-      <a class="b su" href="contatti.html"><i>Book a call</i><s>&rarr;</s></a>
-    </div>
-  </div>
-</section>
 
 <!-- ============ SEZIONI DA ORBITAGENTS.COM ("What founders are building" → fine), rifatte nello stile 21studio.
      Pattern sì, testi/immagini/codice no. Niente prezzi in abbonamento, niente "Start free": solo call, catalogo, scrivici. ============ -->
 
 <!-- A. Cosa costruiscono (pattern: tab per caso d'uso + giro in tre passi con contatore e risultato) -->
-<section class="band ox" id="built" aria-labelledby="builtT">
-  <div class="wrap">
-    <div class="ox-head">
-      <h2 id="builtT">What businesses build with 21studio.</h2>
-      <p>One agent, one job, start to finish. Pick one and watch it work.</p>
-    </div>
-    <div class="ox-tabs" data-ovok role="tablist" aria-label="Example agents">
-      <button class="ox-tab" role="tab" id="uct0" aria-controls="ucp0"><i class="ag-o" aria-hidden="true" data-o="2"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></i>Lead Finder</button>
-      <button class="ox-tab" role="tab" id="uct1" aria-controls="ucp1"><i class="ag-o" aria-hidden="true" data-o="3"><svg viewBox="0 0 24 24"><path d="M8.5 5.6v12.8a.8.8 0 0 0 1.22.68l10.1-6.4a.8.8 0 0 0 0-1.36L9.72 4.92a.8.8 0 0 0-1.22.68z"/></svg></i>Social</button>
-      <button class="ox-tab" role="tab" id="uct2" aria-controls="ucp2"><i class="ag-o" aria-hidden="true" data-o="4"><svg viewBox="0 0 24 24"><path d="M3 10.5v3a1 1 0 0 0 1 1h2.5l5.5 4v-13l-5.5 4H4a1 1 0 0 0-1 1z"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6"/><path d="M18.5 6a8.4 8.4 0 0 1 0 12"/></svg></i>Competitor Ads</button>
-      <button class="ox-tab" role="tab" id="uct3" aria-controls="ucp3"><i class="ag-o" aria-hidden="true" data-o="6"><svg viewBox="0 0 24 24"><path d="M20 11.5a8 8 0 0 1-11.7 7.1L4 19.8l1.1-4A8 8 0 1 1 20 11.5z"/><path d="M8.6 11.6h.01M12 11.6h.01M15.4 11.6h.01" class="pt"/></svg></i>Phone Support</button>
-      <button class="ox-tab" role="tab" id="uct4" aria-controls="ucp4"><i class="ag-o" aria-hidden="true" data-o="8"><svg viewBox="0 0 24 24"><path d="M14 3H7a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V7z"/><path d="M14 3v4h4"/><path d="M9.5 12.5h5M9.5 16h3.5"/></svg></i>Documents</button>
-      <button class="ox-tab" role="tab" id="uct5" aria-controls="ucp5"><i class="ag-o" aria-hidden="true" data-o="5"><svg viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="13" rx="1.6"/><path d="M8.5 20.5h7M12 17.5v3"/></svg></i>E-commerce</button>
-      <button class="ox-tab" role="tab" id="uct6" aria-controls="ucp6"><i class="ag-o" aria-hidden="true" data-o="8"><svg viewBox="0 0 24 24"><path d="M14 3H7a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V7z"/><path d="M14 3v4h4"/><path d="M9.5 12.5h5M9.5 16h3.5"/></svg></i>Payment Reminders</button>
-      <button class="ox-tab" role="tab" id="uct7" aria-controls="ucp7"><i class="ag-o" aria-hidden="true" data-o="1"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.6"/><path d="M15.6 8.4l-2.1 5.1-5.1 2.1 2.1-5.1z"/></svg></i>Coordinator</button>
-    </div>
-
-    <div class="uc-panel ox-dots">
-      <div class="uc-win ox-card" id="ucp0" role="tabpanel" aria-labelledby="uct0" tabindex="0">
-        <ol class="uc-steps"><li class="on"><i>1</i>Describe your ideal client</li><li class="on"><i>2</i>Scan websites and directories</li><li class="on"><i>3</i>Get a ready list</li></ol>
-        <div class="uc-body">
-          <span class="uc-ag"><i class="ag-oi" aria-hidden="true"><i class="ag-o" data-o="2"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></i><i class="ag-in">LF</i></i><span>Lead Finder</span></span>
-          <span class="uc-st ok" data-n="186" data-run="Checking companies · #" data-done="Done · # companies checked">&#10003; Done · 186 companies checked</span>
-          <div class="uc-res on">
-            <article class="uc-main"><header><i class="uc-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 20.5h17"/><path d="M5.5 20.5V5.3a.8.8 0 0 1 1-.8l6.5 1.7v14.3"/><path d="M13 9.5l4.9 1.3a.8.8 0 0 1 .6.8v8.9"/><path d="M8.5 9h1.5M8.5 12.5h1.5M8.5 16h1.5M15.5 13.5h.5M15.5 17h.5"/></svg></i><div><b>Oakline Kitchens</b><span>Kitchen showroom · 12 staff · Turin</span></div></header>
-              <p>Opened a second showroom last month. No online booking yet: a good reason to write.</p>
-              <div class="uc-ft"><span class="ox-pill">92% fit</span><span class="ox-pill">Email drafted</span><span class="ox-pill wait">Waits for your yes</span></div></article>
-            <div class="uc-row"><u>Bright Dental Studio · new branch, hiring</u><span class="ox-pill ok">86% fit</span></div>
-            <div class="uc-row"><u>Nordic Floors · relaunched website</u><span class="ox-pill run">71% fit</span></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="uc-win ox-card" id="ucp1" role="tabpanel" hidden aria-labelledby="uct1" tabindex="0">
-        <ol class="uc-steps"><li class="on"><i>1</i>Share your tone and topics</li><li class="on"><i>2</i>Plan the week</li><li class="on"><i>3</i>Approve the posts</li></ol>
-        <div class="uc-body">
-          <span class="uc-ag"><i class="ag-oi" aria-hidden="true"><i class="ag-o" data-o="3"><svg viewBox="0 0 24 24"><path d="M8.5 5.6v12.8a.8.8 0 0 0 1.22.68l10.1-6.4a.8.8 0 0 0 0-1.36L9.72 4.92a.8.8 0 0 0-1.22.68z"/></svg></i><i class="ag-in">S</i></i><span>Social</span></span>
-          <span class="uc-st ok" data-n="5" data-run="Writing posts · #" data-done="Done · # posts drafted">&#10003; Done · 5 posts drafted</span>
-          <div class="uc-res on">
-            <article class="uc-main"><header><i class="uc-ico logo" style="--c:#FF0069" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></i><div><b>Tuesday · Carousel</b><span>6 slides · in your tone of voice</span></div></header>
-              <p>&ldquo;3 mistakes people make when choosing a sofa, and how to avoid them.&rdquo;</p>
-              <div class="uc-ft"><span class="ox-pill">Based on your best recent post</span><span class="ox-pill wait">Needs you</span></div></article>
-            <div class="uc-row"><u>Thursday · Reel script, 30 seconds</u><span class="ox-pill ok">Ready</span></div>
-            <div class="uc-row"><u>Saturday · Behind the scenes</u><span class="ox-pill ok">Ready</span></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="uc-win ox-card" id="ucp2" role="tabpanel" hidden aria-labelledby="uct2" tabindex="0">
-        <ol class="uc-steps"><li class="on"><i>1</i>Name your competitors</li><li class="on"><i>2</i>Read their new ads</li><li class="on"><i>3</i>Get what to test</li></ol>
-        <div class="uc-body">
-          <span class="uc-ag"><i class="ag-oi" aria-hidden="true"><i class="ag-o" data-o="4"><svg viewBox="0 0 24 24"><path d="M3 10.5v3a1 1 0 0 0 1 1h2.5l5.5 4v-13l-5.5 4H4a1 1 0 0 0-1 1z"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6"/><path d="M18.5 6a8.4 8.4 0 0 1 0 12"/></svg></i><i class="ag-in">CA</i></i><span>Competitor Ads</span></span>
-          <span class="uc-st ok" data-n="42" data-run="Reading ads · #" data-done="Done · # new ads read">&#10003; Done · 42 new ads read</span>
-          <div class="uc-res on">
-            <article class="uc-main"><header><i class="uc-ico logo" style="--c:#0467DF" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6.915 4.03c-1.968 0-3.683 1.28-4.871 3.113C.704 9.208 0 11.883 0 14.449c0 .706.07 1.369.21 1.973a6.624 6.624 0 0 0 .265.86 5.297 5.297 0 0 0 .371.761c.696 1.159 1.818 1.927 3.593 1.927 1.497 0 2.633-.671 3.965-2.444.76-1.012 1.144-1.626 2.663-4.32l.756-1.339.186-.325c.061.1.121.196.183.3l2.152 3.595c.724 1.21 1.665 2.556 2.47 3.314 1.046.987 1.992 1.22 3.06 1.22 1.075 0 1.876-.355 2.455-.843a3.743 3.743 0 0 0 .81-.973c.542-.939.861-2.127.861-3.745 0-2.72-.681-5.357-2.084-7.45-1.282-1.912-2.957-2.93-4.716-2.93-1.047 0-2.088.467-3.053 1.308-.652.57-1.257 1.29-1.82 2.05-.69-.875-1.335-1.547-1.958-2.056-1.182-.966-2.315-1.303-3.454-1.303zm10.16 2.053c1.147 0 2.188.758 2.992 1.999 1.132 1.748 1.647 4.195 1.647 6.4 0 1.548-.368 2.9-1.839 2.9-.58 0-1.027-.23-1.664-1.004-.496-.601-1.343-1.878-2.832-4.358l-.617-1.028a44.908 44.908 0 0 0-1.255-1.98c.07-.109.141-.224.211-.327 1.12-1.667 2.118-2.602 3.358-2.602zm-10.201.553c1.265 0 2.058.791 2.675 1.446.307.327.737.871 1.234 1.579l-1.02 1.566c-.757 1.163-1.882 3.017-2.837 4.338-1.191 1.649-1.81 1.817-2.486 1.817-.524 0-1.038-.237-1.383-.794-.263-.426-.464-1.13-.464-2.046 0-2.221.63-4.535 1.66-6.088.454-.687.964-1.226 1.533-1.533a2.264 2.264 0 0 1 1.088-.285z"/></svg></i><div><b>Competitor A</b><span>4 new ads this week</span></div></header>
-              <p>All four push free delivery. Idea to test: free delivery on orders over &euro;500.</p>
-              <div class="uc-ft"><span class="ox-pill">2 ideas to test</span><span class="ox-pill ok">Report ready</span></div></article>
-            <div class="uc-row"><u>Competitor B · switched to video testimonials</u><span class="ox-pill run">Noted</span></div>
-            <div class="uc-row"><u>Competitor C · paused all ads</u><span class="ox-pill run">Noted</span></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="uc-win ox-card" id="ucp3" role="tabpanel" hidden aria-labelledby="uct3" tabindex="0">
-        <ol class="uc-steps"><li class="on"><i>1</i>Teach it your answers</li><li class="on"><i>2</i>It picks up every call</li><li class="on"><i>3</i>Hard cases go to you</li></ol>
-        <div class="uc-body">
-          <span class="uc-ag"><i class="ag-oi" aria-hidden="true"><i class="ag-o" data-o="6"><svg viewBox="0 0 24 24"><path d="M20 11.5a8 8 0 0 1-11.7 7.1L4 19.8l1.1-4A8 8 0 1 1 20 11.5z"/><path d="M8.6 11.6h.01M12 11.6h.01M15.4 11.6h.01" class="pt"/></svg></i><i class="ag-in">PS</i></i><span>Phone Support</span></span>
-          <span class="uc-st ok" data-n="27" data-run="Answering calls · #" data-done="Today · # calls answered">&#10003; Today · 27 calls answered</span>
-          <div class="uc-res on">
-            <article class="uc-main"><header><i class="uc-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6.6 4h2.6l1.5 3.9-1.9 1.2a10 10 0 0 0 4.1 4.1l1.2-1.9 3.9 1.5v2.6a1.6 1.6 0 0 1-1.7 1.6A14 14 0 0 1 5 5.7 1.6 1.6 0 0 1 6.6 4z"/></svg></i><div><b>Call at 10:42</b><span>New customer · 2 minutes</span></div></header>
-              <p>Table for four on Saturday at 8 pm. Booked, confirmation sent by text.</p>
-              <div class="uc-ft"><span class="ox-pill ok">Booked</span><span class="ox-pill">Added to calendar</span></div></article>
-            <div class="uc-row"><u>Call at 11:05 · opening hours</u><span class="ox-pill ok">Answered</span></div>
-            <div class="uc-row"><u>Call at 11:30 · complaint about an order</u><span class="ox-pill wait">Passed to you</span></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="uc-win ox-card" id="ucp4" role="tabpanel" hidden aria-labelledby="uct4" tabindex="0">
-        <ol class="uc-steps"><li class="on"><i>1</i>Ask in plain words</li><li class="on"><i>2</i>It drafts from your templates</li><li class="on"><i>3</i>You check and send</li></ol>
-        <div class="uc-body">
-          <span class="uc-ag"><i class="ag-oi" aria-hidden="true"><i class="ag-o" data-o="8"><svg viewBox="0 0 24 24"><path d="M14 3H7a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V7z"/><path d="M14 3v4h4"/><path d="M9.5 12.5h5M9.5 16h3.5"/></svg></i><i class="ag-in">D</i></i><span>Documents</span></span>
-          <span class="uc-st ok" data-n="38" data-run="Filling in fields · #" data-done="Done · # fields filled in">&#10003; Done · 38 fields filled in</span>
-          <div class="uc-res on">
-            <article class="uc-main"><header><i class="uc-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 3H7.5A1.5 1.5 0 0 0 6 4.5v15A1.5 1.5 0 0 0 7.5 21h9a1.5 1.5 0 0 0 1.5-1.5V7z"/><path d="M14 3v4h4"/><path d="M9 12h6M9 15.5h6"/></svg></i><div><b>Quote #118 · Kitchen renovation</b><span>From your price list and templates</span></div></header>
-              <p>&euro;4,200 + VAT, 30% upfront, delivery in 6 weeks. Same terms as the last job for this client.</p>
-              <div class="uc-ft"><span class="ox-pill">Draft ready</span><span class="ox-pill wait">Waits for your check</span></div></article>
-            <div class="uc-row"><u>Supply contract · 2 pages</u><span class="ox-pill run">Draft</span></div>
-            <div class="uc-row"><u>Invoice #233</u><span class="ox-pill run">Draft</span></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="uc-win ox-card" id="ucp5" role="tabpanel" hidden aria-labelledby="uct5" tabindex="0">
-        <ol class="uc-steps"><li class="on"><i>1</i>Connect your store</li><li class="on"><i>2</i>Fix listings and prices</li><li class="on"><i>3</i>Approve the changes</li></ol>
-        <div class="uc-body">
-          <span class="uc-ag"><i class="ag-oi" aria-hidden="true"><i class="ag-o" data-o="5"><svg viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="13" rx="1.6"/><path d="M8.5 20.5h7M12 17.5v3"/></svg></i><i class="ag-in">E</i></i><span>E-commerce</span></span>
-          <span class="uc-st ok" data-n="312" data-run="Checking products · #" data-done="Done · # products checked">&#10003; Done · 312 products checked</span>
-          <div class="uc-res on">
-            <article class="uc-main"><header><i class="uc-ico logo" style="--c:#5E8E3E" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M15.337 23.979l7.216-1.561s-2.604-17.613-2.625-17.73c-.018-.116-.114-.192-.211-.192s-1.929-.136-1.929-.136-1.275-1.274-1.439-1.411c-.045-.037-.075-.057-.121-.074l-.914 21.104h.023zM11.71 11.305s-.81-.424-1.774-.424c-1.447 0-1.504.906-1.504 1.141 0 1.232 3.24 1.715 3.24 4.629 0 2.295-1.44 3.76-3.406 3.76-2.354 0-3.54-1.465-3.54-1.465l.646-2.086s1.245 1.066 2.28 1.066c.675 0 .975-.545.975-.932 0-1.619-2.654-1.694-2.654-4.359-.034-2.237 1.571-4.416 4.827-4.416 1.257 0 1.875.361 1.875.361l-.945 2.715-.02.01zM11.17.83c.136 0 .271.038.405.135-.984.465-2.064 1.639-2.508 3.992-.656.213-1.293.405-1.889.578C7.697 3.75 8.951.84 11.17.84V.83zm1.235 2.949v.135c-.754.232-1.583.484-2.394.736.466-1.777 1.333-2.645 2.085-2.971.193.501.309 1.176.309 2.1zm.539-2.234c.694.074 1.141.867 1.429 1.755-.349.114-.735.231-1.158.366v-.252c0-.752-.096-1.371-.271-1.871v.002zm2.992 1.289c-.02 0-.06.021-.078.021s-.289.075-.714.21c-.423-1.233-1.176-2.37-2.508-2.37h-.115C12.135.209 11.669 0 11.265 0 8.159 0 6.675 3.877 6.21 5.846c-1.194.365-2.063.636-2.16.674-.675.213-.694.232-.772.87-.075.462-1.83 14.063-1.83 14.063L15.009 24l.927-21.166z"/></svg></i><div><b>14 products with no description</b><span>Shopify store</span></div></header>
-              <p>Descriptions written in your style, with size, material and care. Ready to publish.</p>
-              <div class="uc-ft"><span class="ox-pill">14 drafts</span><span class="ox-pill wait">Needs you</span></div></article>
-            <div class="uc-row"><u>6 prices out of line with similar products</u><span class="ox-pill run">Proposed</span></div>
-            <div class="uc-row"><u>3 bestsellers running low</u><span class="ox-pill wait">Flagged</span></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="uc-win ox-card" id="ucp6" role="tabpanel" hidden aria-labelledby="uct6" tabindex="0">
-        <ol class="uc-steps"><li class="on"><i>1</i>Connect your invoices</li><li class="on"><i>2</i>Spot the overdue ones</li><li class="on"><i>3</i>Send the right tone</li></ol>
-        <div class="uc-body">
-          <span class="uc-ag"><i class="ag-oi" aria-hidden="true"><i class="ag-o" data-o="8"><svg viewBox="0 0 24 24"><path d="M14 3H7a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V7z"/><path d="M14 3v4h4"/><path d="M9.5 12.5h5M9.5 16h3.5"/></svg></i><i class="ag-in">PR</i></i><span>Payment Reminders</span></span>
-          <span class="uc-st ok" data-n="64" data-run="Checking invoices · #" data-done="Done · # invoices checked">&#10003; Done · 64 invoices checked</span>
-          <div class="uc-res on">
-            <article class="uc-main"><header><i class="uc-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3.5h12v17l-2-1.3-2 1.3-2-1.3-2 1.3-2-1.3-2 1.3z"/><path d="M9 8h6M9 11.5h6M9 15h3.5"/></svg></i><div><b>Invoice 112 · &euro;980</b><span>15 days overdue · good customer</span></div></header>
-              <p>A friendly reminder, not a demand. Mentions the invoice and offers to resend it.</p>
-              <div class="uc-ft"><span class="ox-pill">Gentle tone</span><span class="ox-pill wait">Waits for your yes</span></div></article>
-            <div class="uc-row"><u>Invoice 097 · 40 days · second reminder</u><span class="ox-pill run">Firmer tone</span></div>
-            <div class="uc-row"><u>Invoice 120 · due tomorrow</u><span class="ox-pill ok">Heads-up sent</span></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="uc-win ox-card" id="ucp7" role="tabpanel" hidden aria-labelledby="uct7" tabindex="0">
-        <ol class="uc-steps"><li class="on"><i>1</i>Agents report in</li><li class="on"><i>2</i>It checks the work</li><li class="on"><i>3</i>Your Friday report</li></ol>
-        <div class="uc-body">
-          <span class="uc-ag"><i class="ag-oi" aria-hidden="true"><i class="ag-o" data-o="1"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.6"/><path d="M15.6 8.4l-2.1 5.1-5.1 2.1 2.1-5.1z"/></svg></i><i class="ag-in">C</i></i><span>Coordinator</span></span>
-          <span class="uc-st ok" data-n="142" data-run="Checking tasks · #" data-done="Done · # tasks checked">&#10003; Done · 142 tasks checked</span>
-          <div class="uc-res on">
-            <article class="uc-main"><header><i class="uc-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="16" rx="2.5"/><path d="M3.5 9h17M8 3v3M16 3v3"/><path d="M8 13.5h3M8 17h6"/></svg></i><div><b>Your week, in one page</b><span>Friday, 16:00</span></div></header>
-              <p>142 tasks done. 3 wait for you. One quote is stuck: the price list needs updating.</p>
-              <div class="uc-ft"><span class="ox-pill">3 need you</span><span class="ox-pill ok">Report sent</span></div></article>
-            <div class="uc-row"><u>Next week · Social tries carousels on Tuesday</u><span class="ox-pill run">Planned</span></div>
-            <div class="uc-row"><u>Lead Finder · 4 replies to follow up</u><span class="ox-pill run">Planned</span></div>
-          </div>
-        </div>
-      </div>
-      <div class="uc-foot"><span class="ox-tag">Example · sample data</span></div>
-    </div>
-    <div class="ox-ctas">
-      <a class="b su" href="servizi/agenti/index.html"><i>See the agents</i><s>&rarr;</s></a>
-      <a class="b suv" href="contatti.html"><i>Book a call</i><s>&rarr;</s></a>
-    </div>
-  </div>
-</section>
 
 <!-- B. Il primo agente (pattern: tre passi ad accordion + riquadro con il campo sito -> report.html; stili css/analisi.css, comportamento js/analisi.js) -->
 <section class="band ox alt" id="first-agent" aria-labelledby="dsT">
   <div class="wrap">
-    <div class="ox-head"><h2 id="dsT">Your first agent, mapped in one working day.</h2></div>
+    <div class="ox-head"><h2 id="dsT">Find out what an AI system can do for your company.</h2></div>
     <div class="ds">
       <ol class="ds-list">
-        <li class="ds-item on"><button class="ds-btn" type="button" aria-expanded="true" aria-controls="dsd0"><em>01</em><span>Enter your website</span></button><p class="ds-desc" id="dsd0">We read your business and tell you which agents fit, where you lose time and what each step costs. Free.</p></li>
-        <li class="ds-item"><button class="ds-btn" type="button" aria-expanded="false" aria-controls="dsd1"><em>02</em><span>Pick an agent, or describe the job</span></button><p class="ds-desc" id="dsd1" hidden>Choose one of our 26 agents, or tell us the job in plain words. Not in the catalogue? We build it.</p></li>
-        <li class="ds-item"><button class="ds-btn" type="button" aria-expanded="false" aria-controls="dsd2"><em>03</em><span>We install it. It works for you.</span></button><p class="ds-desc" id="dsd2" hidden>We set it up and tune it to your tone and tools. You pay once, it&rsquo;s yours, with 30 days of support.</p></li>
+        <li class="ds-item on"><button class="ds-btn" type="button" aria-expanded="true" aria-controls="dsd0"><em>01</em><span>Enter your website</span></button><p class="ds-desc" id="dsd0">We read your business and tell you where you lose time and which jobs agents can do. Free.</p></li>
+        <li class="ds-item"><button class="ds-btn" type="button" aria-expanded="false" aria-controls="dsd1"><em>02</em><span>Get the report</span></button><p class="ds-desc" id="dsd1" hidden>In a few minutes you see which jobs in your company agents can do and where to start.</p></li>
+        <li class="ds-item"><button class="ds-btn" type="button" aria-expanded="false" aria-controls="dsd2"><em>03</em><span>You decide</span></button><p class="ds-desc" id="dsd2" hidden>The report is yours, free and with no commitment. You keep it even if you don’t go ahead.</p></li>
       </ol>
       <div class="ds-box ox-dots">
         <form class="ds-card" id="faForm" novalidate>
-          <p><label for="faSite">Which business should your agents work for?</label></p>
+          <p><label for="faSite">What business will your agents work for?</label></p>
           <div class="fa-field">
             <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.9 5.6 3.9 9s-1.3 6.4-3.9 9c-2.6-2.6-3.9-5.6-3.9-9S9.4 5.6 12 3z"/></svg>
             <input id="faSite" name="site" type="text" inputmode="url" autocomplete="url" autocapitalize="off" spellcheck="false" placeholder="Enter your website" aria-describedby="faErr">
-            <button class="b su" type="submit"><i>Get my report</i><s>&rarr;</s></button>
+            <button class="b su" type="submit"><i>Get the report</i><s>&rarr;</s></button>
           </div>
           <p class="fa-err" id="faErr" role="alert"></p>
-          <small>Free · ready in minutes · no account needed</small>
+          <small>Free · ready in minutes · no sign-up</small>
         </form>
       </div>
     </div>
@@ -2418,84 +2086,84 @@ footer.ft a:focus-visible{outline:2px solid #B7C17E;outline-offset:3px;border-ra
 <section class="band ox" id="for-you" aria-labelledby="ppT">
   <div class="wrap">
     <div class="ox-head">
-      <h2 id="ppT">You run the business. Agents do the work.</h2>
-      <p>See what a team of agents looks like for you. Pick yours.</p>
+      <h2 id="ppT">You run the business. The agents do the work.</h2>
+      <p>See what a team of agents would look like for you. Pick yours.</p>
     </div>
     <div class="pp-top">
-      <div class="ox-seg" role="tablist" aria-label="Type of business">
+      <div class="ox-seg" role="tablist" aria-label="Business type">
         <button class="ox-tab" role="tab" id="ppt0" aria-controls="ppp0">E-commerce</button>
         <button class="ox-tab" role="tab" id="ppt1" aria-controls="ppp1">Professional firms</button>
         <button class="ox-tab" role="tab" id="ppt2" aria-controls="ppp2">Local services</button>
         <button class="ox-tab" role="tab" id="ppt3" aria-controls="ppp3">Agencies</button>
-        <button class="ox-tab" role="tab" id="ppt4" aria-controls="ppp4">Manufacturers</button>
+        <button class="ox-tab" role="tab" id="ppt4" aria-controls="ppp4">Manufacturing</button>
       </div>
     </div>
 
     <div class="pp-pane" id="ppp0" role="tabpanel" aria-labelledby="ppt0" tabindex="0">
       <div>
-        <h3>Run your store with fewer hands.</h3>
-        <p>Listings, ads, customer messages and reviews. Agents handle the routine, you keep the decisions.</p>
+        <h3>Run your store with fewer people.</h3>
+        <p>Product pages, ads, customer messages and reviews. Agents handle the routine, the decisions stay with you.</p>
         <ul class="pp-feat">
           <li><i class="pp-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5.5 8.5h13l-.9 10.6a1.5 1.5 0 0 1-1.5 1.4H7.9a1.5 1.5 0 0 1-1.5-1.4z"/><path d="M9 10.5V7a3 3 0 0 1 6 0v3.5"/></svg></i><div><b>A tidy store</b><span>Descriptions, prices and stock checked every week.</span></div></li>
-          <li><i class="pp-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10v4a1 1 0 0 0 1 1h2l6 4V5L7 9H5a1 1 0 0 0-1 1z"/><path d="M16.5 9.2a4 4 0 0 1 0 5.6M19 7a7 7 0 0 1 0 10"/></svg></i><div><b>Know their next move</b><span>Competitors&rsquo; new ads, and what to try.</span></div></li>
+          <li><i class="pp-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10v4a1 1 0 0 0 1 1h2l6 4V5L7 9H5a1 1 0 0 0-1 1z"/><path d="M16.5 9.2a4 4 0 0 1 0 5.6M19 7a7 7 0 0 1 0 10"/></svg></i><div><b>Stay ahead of competitors</b><span>Competitors’ new ads, and what to try.</span></div></li>
           <li><i class="pp-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4.5c4.7 0 8 3 8 6.8s-3.3 6.7-8 6.7c-.9 0-1.8-.1-2.6-.3L5.5 19.5l.9-3.4C4.9 14.9 4 13.2 4 11.3 4 7.5 7.3 4.5 12 4.5z"/></svg></i><div><b>Instant replies</b><span>A comment becomes a private message with the link.</span></div></li>
-          <li><i class="pp-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4l2.4 4.9 5.4.8-3.9 3.8.9 5.4L12 16.4l-4.8 2.5.9-5.4-3.9-3.8 5.4-.8z"/></svg></i><div><b>More reviews</b><span>Every buyer gets a kind request after the sale.</span></div></li>
+          <li><i class="pp-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4l2.4 4.9 5.4.8-3.9 3.8.9 5.4L12 16.4l-4.8 2.5.9-5.4-3.9-3.8 5.4-.8z"/></svg></i><div><b>More reviews</b><span>Every customer gets a friendly request after buying.</span></div></li>
         </ul>
         <div class="ox-ctas start"><a class="b su" href="contatti.html"><i>Book a call</i><s>&rarr;</s></a><a class="b suv" href="servizi/agenti/index.html"><i>See the agents</i><s>&rarr;</s></a></div>
       </div>
       <div class="pp-team ox-card ox-dots">
-        <header><b>Your agent team</b><span class="ox-tag">Example setup</span></header>
+        <header><b>Your team of agents</b><span class="ox-tag">Example setup</span></header>
         <ul>
-          <li><i class="ag-oi" aria-hidden="true"><i class="ag-o" data-o="5"><svg viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="13" rx="1.6"/><path d="M8.5 20.5h7M12 17.5v3"/></svg></i><i class="ag-in">EC</i></i><div><b>E-commerce</b><span>Websites &amp; e-commerce</span></div><em>&euro;490</em></li>
-          <li><i class="ag-oi" aria-hidden="true"><i class="ag-o" data-o="4"><svg viewBox="0 0 24 24"><path d="M3 10.5v3a1 1 0 0 0 1 1h2.5l5.5 4v-13l-5.5 4H4a1 1 0 0 0-1 1z"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6"/><path d="M18.5 6a8.4 8.4 0 0 1 0 12"/></svg></i><i class="ag-in">CA</i></i><div><b>Competitor Ads</b><span>Advertising</span></div><em>&euro;249</em></li>
-          <li><i class="ag-oi" aria-hidden="true"><i class="ag-o" data-o="3"><svg viewBox="0 0 24 24"><path d="M8.5 5.6v12.8a.8.8 0 0 0 1.22.68l10.1-6.4a.8.8 0 0 0 0-1.36L9.72 4.92a.8.8 0 0 0-1.22.68z"/></svg></i><i class="ag-in">DM</i></i><div><b>Instagram DM</b><span>Social</span></div><em>&euro;149</em></li>
-          <li><i class="ag-oi" aria-hidden="true"><i class="ag-o" data-o="6"><svg viewBox="0 0 24 24"><path d="M20 11.5a8 8 0 0 1-11.7 7.1L4 19.8l1.1-4A8 8 0 1 1 20 11.5z"/><path d="M8.6 11.6h.01M12 11.6h.01M15.4 11.6h.01" class="pt"/></svg></i><i class="ag-in">RV</i></i><div><b>Reviews</b><span>Customers</span></div><em>&euro;149</em></li>
+          <li><i class="ag-oi" aria-hidden="true"><i class="ag-o" data-o="5"><svg viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="13" rx="1.6"/><path d="M8.5 20.5h7M12 17.5v3"/></svg></i><i class="ag-in">EC</i></i><div><b>E-commerce</b><span>Websites &amp; e-commerce</span></div><em>€490</em></li>
+          <li><i class="ag-oi" aria-hidden="true"><i class="ag-o" data-o="4"><svg viewBox="0 0 24 24"><path d="M3 10.5v3a1 1 0 0 0 1 1h2.5l5.5 4v-13l-5.5 4H4a1 1 0 0 0-1 1z"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6"/><path d="M18.5 6a8.4 8.4 0 0 1 0 12"/></svg></i><i class="ag-in">AC</i></i><div><b>Competitor Ads</b><span>Advertising</span></div><em>€249</em></li>
+          <li><i class="ag-oi" aria-hidden="true"><i class="ag-o" data-o="3"><svg viewBox="0 0 24 24"><path d="M8.5 5.6v12.8a.8.8 0 0 0 1.22.68l10.1-6.4a.8.8 0 0 0 0-1.36L9.72 4.92a.8.8 0 0 0-1.22.68z"/></svg></i><i class="ag-in">MI</i></i><div><b>Instagram Messages</b><span>Social</span></div><em>€149</em></li>
+          <li><i class="ag-oi" aria-hidden="true"><i class="ag-o" data-o="6"><svg viewBox="0 0 24 24"><path d="M20 11.5a8 8 0 0 1-11.7 7.1L4 19.8l1.1-4A8 8 0 1 1 20 11.5z"/><path d="M8.6 11.6h.01M12 11.6h.01M15.4 11.6h.01" class="pt"/></svg></i><i class="ag-in">RE</i></i><div><b>Reviews</b><span>Clients</span></div><em>€149</em></li>
         </ul>
       </div>
     </div>
 
     <div class="pp-pane" id="ppp1" role="tabpanel" aria-labelledby="ppt1" tabindex="0" hidden>
       <div>
-        <h3>Less admin. More time for clients.</h3>
-        <p>Studios and consultants lose hours to email, quotes and reminders. Hand them over.</p>
+        <h3>Less paperwork. More time for clients.</h3>
+        <p>Firms and consultants lose hours on emails, quotes and reminders. Leave them to the agents.</p>
         <ul class="pp-feat">
-          <li><i class="pp-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 3H7.5A1.5 1.5 0 0 0 6 4.5v15A1.5 1.5 0 0 0 7.5 21h9a1.5 1.5 0 0 0 1.5-1.5V7z"/><path d="M14 3v4h4"/><path d="M9 12h6M9 15.5h6"/></svg></i><div><b>Quotes in minutes</b><span>Drafts from your templates, ready for your check.</span></div></li>
-          <li><i class="pp-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="2.5"/><path d="m4.5 7.5 7.5 5.5 7.5-5.5"/></svg></i><div><b>A calm inbox</b><span>Sorted by urgency, summed up every morning.</span></div></li>
-          <li><i class="pp-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9.5 7H20M9.5 12H20M9.5 17h7"/><path d="M5 7h.01M5 12h.01M5 17h.01" stroke-width="2.6"/></svg></i><div><b>Meetings in five lines</b><span>Long calls and documents, summed up.</span></div></li>
-          <li><i class="pp-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3 10h18M7 15h3"/></svg></i><div><b>Paid on time</b><span>Overdue invoices reminded, with the right tone.</span></div></li>
+          <li><i class="pp-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 3H7.5A1.5 1.5 0 0 0 6 4.5v15A1.5 1.5 0 0 0 7.5 21h9a1.5 1.5 0 0 0 1.5-1.5V7z"/><path d="M14 3v4h4"/><path d="M9 12h6M9 15.5h6"/></svg></i><div><b>Quotes in minutes</b><span>Drafts from your templates, ready for your review.</span></div></li>
+          <li><i class="pp-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="2.5"/><path d="m4.5 7.5 7.5 5.5 7.5-5.5"/></svg></i><div><b>A calm inbox</b><span>Sorted by urgency, summarized every morning.</span></div></li>
+          <li><i class="pp-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9.5 7H20M9.5 12H20M9.5 17h7"/><path d="M5 7h.01M5 12h.01M5 17h.01" stroke-width="2.6"/></svg></i><div><b>Meetings in five lines</b><span>Calls and long documents, summarized.</span></div></li>
+          <li><i class="pp-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3 10h18M7 15h3"/></svg></i><div><b>On-time payments</b><span>Reminders for overdue invoices, in the right tone.</span></div></li>
         </ul>
         <div class="ox-ctas start"><a class="b su" href="contatti.html"><i>Book a call</i><s>&rarr;</s></a><a class="b suv" href="servizi/agenti/index.html"><i>See the agents</i><s>&rarr;</s></a></div>
       </div>
       <div class="pp-team ox-card ox-dots">
-        <header><b>Your agent team</b><span class="ox-tag">Example setup</span></header>
+        <header><b>Your team of agents</b><span class="ox-tag">Example setup</span></header>
         <ul>
-          <li><i class="ag-oi" aria-hidden="true"><i class="ag-o" data-o="8"><svg viewBox="0 0 24 24"><path d="M14 3H7a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V7z"/><path d="M14 3v4h4"/><path d="M9.5 12.5h5M9.5 16h3.5"/></svg></i><i class="ag-in">DO</i></i><div><b>Documents</b><span>Admin</span></div><em>&euro;249</em></li>
-          <li><i class="ag-oi" aria-hidden="true"><i class="ag-o" data-o="7"><svg viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="1.6"/><path d="M3.6 6.5 12 13l8.4-6.5"/></svg></i><i class="ag-in">EM</i></i><div><b>Email</b><span>Communication</span></div><em>&euro;249</em></li>
-          <li><i class="ag-oi" aria-hidden="true"><i class="ag-o" data-o="1"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.6"/><path d="M15.6 8.4l-2.1 5.1-5.1 2.1 2.1-5.1z"/></svg></i><i class="ag-in">SU</i></i><div><b>Summaries</b><span>Leadership</span></div><em>&euro;149</em></li>
-          <li><i class="ag-oi" aria-hidden="true"><i class="ag-o" data-o="8"><svg viewBox="0 0 24 24"><path d="M14 3H7a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V7z"/><path d="M14 3v4h4"/><path d="M9.5 12.5h5M9.5 16h3.5"/></svg></i><i class="ag-in">PR</i></i><div><b>Payment Reminders</b><span>Admin</span></div><em>&euro;149</em></li>
+          <li><i class="ag-oi" aria-hidden="true"><i class="ag-o" data-o="8"><svg viewBox="0 0 24 24"><path d="M14 3H7a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V7z"/><path d="M14 3v4h4"/><path d="M9.5 12.5h5M9.5 16h3.5"/></svg></i><i class="ag-in">DO</i></i><div><b>Documents</b><span>Admin</span></div><em>€249</em></li>
+          <li><i class="ag-oi" aria-hidden="true"><i class="ag-o" data-o="7"><svg viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="1.6"/><path d="M3.6 6.5 12 13l8.4-6.5"/></svg></i><i class="ag-in">EM</i></i><div><b>Email</b><span>Communication</span></div><em>€249</em></li>
+          <li><i class="ag-oi" aria-hidden="true"><i class="ag-o" data-o="1"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.6"/><path d="M15.6 8.4l-2.1 5.1-5.1 2.1 2.1-5.1z"/></svg></i><i class="ag-in">RI</i></i><div><b>Summaries</b><span>Management</span></div><em>€149</em></li>
+          <li><i class="ag-oi" aria-hidden="true"><i class="ag-o" data-o="8"><svg viewBox="0 0 24 24"><path d="M14 3H7a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V7z"/><path d="M14 3v4h4"/><path d="M9.5 12.5h5M9.5 16h3.5"/></svg></i><i class="ag-in">SP</i></i><div><b>Payment Reminders</b><span>Admin</span></div><em>€149</em></li>
         </ul>
       </div>
     </div>
 
     <div class="pp-pane" id="ppp2" role="tabpanel" aria-labelledby="ppt2" tabindex="0" hidden>
       <div>
-        <h3>Never miss a call or a booking.</h3>
-        <p>Restaurants, clinics, salons, shops. The phone gets answered, the reviews keep coming.</p>
+        <h3>Never miss a call or a booking again.</h3>
+        <p>Restaurants, clinics, salons, shops. The phone always gets answered, the reviews keep coming.</p>
         <ul class="pp-feat">
-          <li><i class="pp-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6.6 4h2.6l1.5 3.9-1.9 1.2a10 10 0 0 0 4.1 4.1l1.2-1.9 3.9 1.5v2.6a1.6 1.6 0 0 1-1.7 1.6A14 14 0 0 1 5 5.7 1.6 1.6 0 0 1 6.6 4z"/></svg></i><div><b>Every call answered</b><span>Information and bookings, even when you&rsquo;re busy.</span></div></li>
+          <li><i class="pp-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6.6 4h2.6l1.5 3.9-1.9 1.2a10 10 0 0 0 4.1 4.1l1.2-1.9 3.9 1.5v2.6a1.6 1.6 0 0 1-1.7 1.6A14 14 0 0 1 5 5.7 1.6 1.6 0 0 1 6.6 4z"/></svg></i><div><b>Every call handled</b><span>Information and bookings, even when you’re busy.</span></div></li>
           <li><i class="pp-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4l2.4 4.9 5.4.8-3.9 3.8.9 5.4L12 16.4l-4.8 2.5.9-5.4-3.9-3.8 5.4-.8z"/></svg></i><div><b>More Google reviews</b><span>Asked of every customer, never filtered.</span></div></li>
-          <li><i class="pp-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/></svg></i><div><b>A steady feed</b><span>Posts planned and written in your voice.</span></div></li>
-          <li><i class="pp-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M10.5 18h3"/></svg></i><div><b>Daily stories</b><span>Ready every morning, for your approval.</span></div></li>
+          <li><i class="pp-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/></svg></i><div><b>A profile that’s always active</b><span>Posts scheduled and written in your voice.</span></div></li>
+          <li><i class="pp-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M10.5 18h3"/></svg></i><div><b>Stories every day</b><span>Ready every morning, for you to approve.</span></div></li>
         </ul>
         <div class="ox-ctas start"><a class="b su" href="contatti.html"><i>Book a call</i><s>&rarr;</s></a><a class="b suv" href="servizi/agenti/index.html"><i>See the agents</i><s>&rarr;</s></a></div>
       </div>
       <div class="pp-team ox-card ox-dots">
-        <header><b>Your agent team</b><span class="ox-tag">Example setup</span></header>
+        <header><b>Your team of agents</b><span class="ox-tag">Example setup</span></header>
         <ul>
-          <li><i class="ag-oi" aria-hidden="true"><i class="ag-o" data-o="6"><svg viewBox="0 0 24 24"><path d="M20 11.5a8 8 0 0 1-11.7 7.1L4 19.8l1.1-4A8 8 0 1 1 20 11.5z"/><path d="M8.6 11.6h.01M12 11.6h.01M15.4 11.6h.01" class="pt"/></svg></i><i class="ag-in">PS</i></i><div><b>Phone Support</b><span>Customers</span></div><em>&euro;490</em></li>
-          <li><i class="ag-oi" aria-hidden="true"><i class="ag-o" data-o="6"><svg viewBox="0 0 24 24"><path d="M20 11.5a8 8 0 0 1-11.7 7.1L4 19.8l1.1-4A8 8 0 1 1 20 11.5z"/><path d="M8.6 11.6h.01M12 11.6h.01M15.4 11.6h.01" class="pt"/></svg></i><i class="ag-in">RV</i></i><div><b>Reviews</b><span>Customers</span></div><em>&euro;149</em></li>
-          <li><i class="ag-oi" aria-hidden="true"><i class="ag-o" data-o="3"><svg viewBox="0 0 24 24"><path d="M8.5 5.6v12.8a.8.8 0 0 0 1.22.68l10.1-6.4a.8.8 0 0 0 0-1.36L9.72 4.92a.8.8 0 0 0-1.22.68z"/></svg></i><i class="ag-in">SO</i></i><div><b>Social</b><span>Social</span></div><em>&euro;249</em></li>
-          <li><i class="ag-oi" aria-hidden="true"><i class="ag-o" data-o="3"><svg viewBox="0 0 24 24"><path d="M8.5 5.6v12.8a.8.8 0 0 0 1.22.68l10.1-6.4a.8.8 0 0 0 0-1.36L9.72 4.92a.8.8 0 0 0-1.22.68z"/></svg></i><i class="ag-in">IS</i></i><div><b>Instagram Stories</b><span>Social</span></div><em>&euro;249</em></li>
+          <li><i class="ag-oi" aria-hidden="true"><i class="ag-o" data-o="6"><svg viewBox="0 0 24 24"><path d="M20 11.5a8 8 0 0 1-11.7 7.1L4 19.8l1.1-4A8 8 0 1 1 20 11.5z"/><path d="M8.6 11.6h.01M12 11.6h.01M15.4 11.6h.01" class="pt"/></svg></i><i class="ag-in">AT</i></i><div><b>Phone Support</b><span>Clients</span></div><em>€490</em></li>
+          <li><i class="ag-oi" aria-hidden="true"><i class="ag-o" data-o="6"><svg viewBox="0 0 24 24"><path d="M20 11.5a8 8 0 0 1-11.7 7.1L4 19.8l1.1-4A8 8 0 1 1 20 11.5z"/><path d="M8.6 11.6h.01M12 11.6h.01M15.4 11.6h.01" class="pt"/></svg></i><i class="ag-in">RE</i></i><div><b>Reviews</b><span>Clients</span></div><em>€149</em></li>
+          <li><i class="ag-oi" aria-hidden="true"><i class="ag-o" data-o="3"><svg viewBox="0 0 24 24"><path d="M8.5 5.6v12.8a.8.8 0 0 0 1.22.68l10.1-6.4a.8.8 0 0 0 0-1.36L9.72 4.92a.8.8 0 0 0-1.22.68z"/></svg></i><i class="ag-in">SO</i></i><div><b>Social</b><span>Social</span></div><em>€249</em></li>
+          <li><i class="ag-oi" aria-hidden="true"><i class="ag-o" data-o="3"><svg viewBox="0 0 24 24"><path d="M8.5 5.6v12.8a.8.8 0 0 0 1.22.68l10.1-6.4a.8.8 0 0 0 0-1.36L9.72 4.92a.8.8 0 0 0-1.22.68z"/></svg></i><i class="ag-in">SI</i></i><div><b>Instagram Stories</b><span>Social</span></div><em>€249</em></li>
         </ul>
       </div>
     </div>
@@ -2505,20 +2173,20 @@ footer.ft a:focus-visible{outline:2px solid #B7C17E;outline-offset:3px;border-ra
         <h3>Deliver more without hiring.</h3>
         <p>The agents are yours, so you can use them for your clients too.</p>
         <ul class="pp-feat">
-          <li><i class="pp-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg></i><div><b>A full pipeline</b><span>New prospects found and written to, after your yes.</span></div></li>
-          <li><i class="pp-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="12" rx="2"/><path d="M9 20h6M12 16.5V20"/></svg></i><div><b>Landing pages</b><span>Designed and built to bring in contacts.</span></div></li>
-          <li><i class="pp-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="14" rx="2.5"/><circle cx="9" cy="10" r="1.6"/><path d="m4 17 4.5-4 3.5 3 3-2.5 5 4"/></svg></i><div><b>Ad creatives</b><span>Videos and graphics, plus variants of the winners.</span></div></li>
+          <li><i class="pp-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg></i><div><b>Always new leads</b><span>New potential clients found and contacted, after your yes.</span></div></li>
+          <li><i class="pp-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="12" rx="2"/><path d="M9 20h6M12 16.5V20"/></svg></i><div><b>Landing pages</b><span>Designed and built to bring in leads.</span></div></li>
+          <li><i class="pp-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="14" rx="2.5"/><circle cx="9" cy="10" r="1.6"/><path d="m4 17 4.5-4 3.5 3 3-2.5 5 4"/></svg></i><div><b>Ad creatives</b><span>Videos and graphics, more variations of what works.</span></div></li>
           <li><i class="pp-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 20v-7M10 20V8M15 20v-4M20 20V4"/></svg></i><div><b>Monthly reports</b><span>What worked, and three things to try next.</span></div></li>
         </ul>
         <div class="ox-ctas start"><a class="b su" href="contatti.html"><i>Book a call</i><s>&rarr;</s></a><a class="b suv" href="servizi/agenti/index.html"><i>See the agents</i><s>&rarr;</s></a></div>
       </div>
       <div class="pp-team ox-card ox-dots">
-        <header><b>Your agent team</b><span class="ox-tag">Example setup</span></header>
+        <header><b>Your team of agents</b><span class="ox-tag">Example setup</span></header>
         <ul>
-          <li><i class="ag-oi" aria-hidden="true"><i class="ag-o" data-o="2"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></i><i class="ag-in">LF</i></i><div><b>Lead Finder</b><span>Sales</span></div><em>&euro;490</em></li>
-          <li><i class="ag-oi" aria-hidden="true"><i class="ag-o" data-o="5"><svg viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="13" rx="1.6"/><path d="M8.5 20.5h7M12 17.5v3"/></svg></i><i class="ag-in">WL</i></i><div><b>Websites &amp; Landing Pages</b><span>Websites &amp; e-commerce</span></div><em>&euro;249</em></li>
-          <li><i class="ag-oi" aria-hidden="true"><i class="ag-o" data-o="4"><svg viewBox="0 0 24 24"><path d="M3 10.5v3a1 1 0 0 0 1 1h2.5l5.5 4v-13l-5.5 4H4a1 1 0 0 0-1 1z"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6"/><path d="M18.5 6a8.4 8.4 0 0 1 0 12"/></svg></i><i class="ag-in">AC</i></i><div><b>Ad Creatives</b><span>Advertising</span></div><em>&euro;249</em></li>
-          <li><i class="ag-oi" aria-hidden="true"><i class="ag-o" data-o="3"><svg viewBox="0 0 24 24"><path d="M8.5 5.6v12.8a.8.8 0 0 0 1.22.68l10.1-6.4a.8.8 0 0 0 0-1.36L9.72 4.92a.8.8 0 0 0-1.22.68z"/></svg></i><i class="ag-in">IR</i></i><div><b>Instagram Report</b><span>Social</span></div><em>&euro;149</em></li>
+          <li><i class="ag-oi" aria-hidden="true"><i class="ag-o" data-o="2"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></i><i class="ag-in">TC</i></i><div><b>Find Clients</b><span>Sales</span></div><em>€490</em></li>
+          <li><i class="ag-oi" aria-hidden="true"><i class="ag-o" data-o="5"><svg viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="13" rx="1.6"/><path d="M8.5 20.5h7M12 17.5v3"/></svg></i><i class="ag-in">SL</i></i><div><b>Websites &amp; Landing Pages</b><span>Websites &amp; e-commerce</span></div><em>€249</em></li>
+          <li><i class="ag-oi" aria-hidden="true"><i class="ag-o" data-o="4"><svg viewBox="0 0 24 24"><path d="M3 10.5v3a1 1 0 0 0 1 1h2.5l5.5 4v-13l-5.5 4H4a1 1 0 0 0-1 1z"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6"/><path d="M18.5 6a8.4 8.4 0 0 1 0 12"/></svg></i><i class="ag-in">CA</i></i><div><b>Ad Creatives</b><span>Advertising</span></div><em>€249</em></li>
+          <li><i class="ag-oi" aria-hidden="true"><i class="ag-o" data-o="3"><svg viewBox="0 0 24 24"><path d="M8.5 5.6v12.8a.8.8 0 0 0 1.22.68l10.1-6.4a.8.8 0 0 0 0-1.36L9.72 4.92a.8.8 0 0 0-1.22.68z"/></svg></i><i class="ag-in">RI</i></i><div><b>Instagram Reports</b><span>Social</span></div><em>€149</em></li>
         </ul>
       </div>
     </div>
@@ -2526,22 +2194,22 @@ footer.ft a:focus-visible{outline:2px solid #B7C17E;outline-offset:3px;border-ra
     <div class="pp-pane" id="ppp4" role="tabpanel" aria-labelledby="ppt4" tabindex="0" hidden>
       <div>
         <h3>Find buyers while you produce.</h3>
-        <p>New buyers, partners and suppliers, with the right contact. Quotes that never go cold.</p>
+        <p>New buyers, partners and suppliers, with the right contact. Quotes that don’t go cold.</p>
         <ul class="pp-feat">
-          <li><i class="pp-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg></i><div><b>New buyers</b><span>Companies that fit, with a first email ready.</span></div></li>
-          <li><i class="pp-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="16.5" cy="9.5" r="2.3"/><path d="M15.5 14.2A4.5 4.5 0 0 1 21 18.5"/></svg></i><div><b>Suppliers &amp; partners</b><span>Qualified, with the right person to talk to.</span></div></li>
-          <li><i class="pp-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 16.5 9 11l4 4 7.5-7.5"/><path d="M15 7.5h5.5V13"/></svg></i><div><b>Deals followed up</b><span>No quote left without an answer.</span></div></li>
-          <li><i class="pp-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 3H7.5A1.5 1.5 0 0 0 6 4.5v15A1.5 1.5 0 0 0 7.5 21h9a1.5 1.5 0 0 0 1.5-1.5V7z"/><path d="M14 3v4h4"/><path d="M9 12h6M9 15.5h6"/></svg></i><div><b>Paperwork, done</b><span>Quotes and contracts drafted from a request.</span></div></li>
+          <li><i class="pp-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg></i><div><b>New buyers</b><span>Suitable companies, with the first email ready.</span></div></li>
+          <li><i class="pp-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="16.5" cy="9.5" r="2.3"/><path d="M15.5 14.2A4.5 4.5 0 0 1 21 18.5"/></svg></i><div><b>Suppliers &amp; partners</b><span>Verified, with the right person to contact.</span></div></li>
+          <li><i class="pp-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 16.5 9 11l4 4 7.5-7.5"/><path d="M15 7.5h5.5V13"/></svg></i><div><b>Deals followed up</b><span>No quote left unanswered.</span></div></li>
+          <li><i class="pp-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 3H7.5A1.5 1.5 0 0 0 6 4.5v15A1.5 1.5 0 0 0 7.5 21h9a1.5 1.5 0 0 0 1.5-1.5V7z"/><path d="M14 3v4h4"/><path d="M9 12h6M9 15.5h6"/></svg></i><div><b>Paperwork in order</b><span>Quotes and contracts drafted from a request.</span></div></li>
         </ul>
         <div class="ox-ctas start"><a class="b su" href="contatti.html"><i>Book a call</i><s>&rarr;</s></a><a class="b suv" href="servizi/agenti/index.html"><i>See the agents</i><s>&rarr;</s></a></div>
       </div>
       <div class="pp-team ox-card ox-dots">
-        <header><b>Your agent team</b><span class="ox-tag">Example setup</span></header>
+        <header><b>Your team of agents</b><span class="ox-tag">Example setup</span></header>
         <ul>
-          <li><i class="ag-oi" aria-hidden="true"><i class="ag-o" data-o="2"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></i><i class="ag-in">LF</i></i><div><b>Lead Finder</b><span>Sales</span></div><em>&euro;490</em></li>
-          <li><i class="ag-oi" aria-hidden="true"><i class="ag-o" data-o="2"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></i><i class="ag-in">SP</i></i><div><b>Supplier &amp; Partner Finder</b><span>Sales</span></div><em>&euro;249</em></li>
-          <li><i class="ag-oi" aria-hidden="true"><i class="ag-o" data-o="2"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></i><i class="ag-in">CQ</i></i><div><b>CRM &amp; Quotes</b><span>Sales</span></div><em>&euro;249</em></li>
-          <li><i class="ag-oi" aria-hidden="true"><i class="ag-o" data-o="8"><svg viewBox="0 0 24 24"><path d="M14 3H7a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V7z"/><path d="M14 3v4h4"/><path d="M9.5 12.5h5M9.5 16h3.5"/></svg></i><i class="ag-in">DO</i></i><div><b>Documents</b><span>Admin</span></div><em>&euro;249</em></li>
+          <li><i class="ag-oi" aria-hidden="true"><i class="ag-o" data-o="2"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></i><i class="ag-in">TC</i></i><div><b>Find Clients</b><span>Sales</span></div><em>€490</em></li>
+          <li><i class="ag-oi" aria-hidden="true"><i class="ag-o" data-o="2"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></i><i class="ag-in">TF</i></i><div><b>Find Suppliers &amp; Partners</b><span>Sales</span></div><em>€249</em></li>
+          <li><i class="ag-oi" aria-hidden="true"><i class="ag-o" data-o="2"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></i><i class="ag-in">TP</i></i><div><b>Deals &amp; Quotes</b><span>Sales</span></div><em>€249</em></li>
+          <li><i class="ag-oi" aria-hidden="true"><i class="ag-o" data-o="8"><svg viewBox="0 0 24 24"><path d="M14 3H7a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V7z"/><path d="M14 3v4h4"/><path d="M9.5 12.5h5M9.5 16h3.5"/></svg></i><i class="ag-in">DO</i></i><div><b>Documents</b><span>Admin</span></div><em>€249</em></li>
         </ul>
       </div>
     </div>
@@ -2549,48 +2217,32 @@ footer.ft a:focus-visible{outline:2px solid #B7C17E;outline-offset:3px;border-ra
 </section>
 
 <!-- D. Fatti, non promesse (pattern: 4 numeri + 3 schede; solo fatti verificabili, nessuna testimonianza inventata) -->
+
+<!-- E. Perché noi (pattern: 6 schede con icona) -->
 <section class="band ox alt" id="facts" aria-labelledby="fxT">
   <div class="wrap">
     <div class="ox-head">
-      <h2 id="fxT">Facts, not promises.</h2>
-      <p>No made-up reviews. Just numbers from our own business.</p>
+      <h2 id="fxT">What changes in your company.</h2>
+      <p>Fewer hours on repetitive work, more results on what matters.</p>
     </div>
-    <!-- numeri veri: fonte, query, data e metodo di ciascuno in note-design.md (sezione v4k). "Live" solo sui numeri che crescono da soli nei log -->
     <div class="fx-stats">
-      <article class="ox-card"><i class="fx-live">Live</i><b>100+</b><span>hours of human work done by agents, estimated, and counting</span></article>
-      <article class="ox-card"><i class="fx-live">Live</i><b>190+</b><span>agent runs completed, for us and for a client</span></article>
-      <article class="ox-card"><b>22</b><span>AI agents built: 15 for 21studio, 7 work for a client</span></article>
-      <article class="ox-card"><b>23</b><span>reels and carousels made by our agents since October</span></article>
+      <article class="ox-card"><b>Time</b><span><strong>Repetitive work no longer goes through you.</strong> Replies, quotes, reminders and reports are prepared by the agents: you check and approve.</span></article>
+      <article class="ox-card"><b>24/7</b><span><strong>It works even when you’re not there.</strong> At night, at weekends, with every new request. In the morning the work is done.</span></article>
+      <article class="ox-card"><b>Clients</b><span><strong>No lead left behind.</strong> Every request gets a reply and those who don’t reply get followed up.</span></article>
+      <article class="ox-card"><b>Numbers</b><span><strong>Decide on data, not gut feeling.</strong> Every week, the report on sales, advertising and customers, ready to read.</span></article>
     </div>
-    <p class="fx-note">From our own agent logs and files, checked on 2 November 2026. Hours are an estimate: each finished piece of work times the time a person would need.</p>
-    <!-- da riempire con testimonianze reali, con consenso scritto: togliere "hidden" solo quando ci sono 3 recensioni vere -->
-    <div class="fx-cards" hidden>
-      <article class="ox-card"><h3>[Result in one line]</h3><p>&ldquo;[Real quote, with written consent]&rdquo;</p><div class="fx-ft">[Name] · [Company]</div></article>
-      <article class="ox-card"><h3>[Result in one line]</h3><p>&ldquo;[Real quote, with written consent]&rdquo;</p><div class="fx-ft">[Name] · [Company]</div></article>
-      <article class="ox-card"><h3>[Result in one line]</h3><p>&ldquo;[Real quote, with written consent]&rdquo;</p><div class="fx-ft">[Name] · [Company]</div></article>
-    </div>
-    <article class="ox-card fx-own">
-      <div>
-        <h3>We run 21studio on these agents.</h3>
-        <p>Sales research, social content, reports, even this website: our own agents do the work, we check it. On a call we show you the real thing, live, on our business.</p>
-        <ul aria-label="Where our agents work"><li>Sales</li><li>Social</li><li>Reporting</li><li>Websites</li></ul>
-      </div>
-      <a class="b su" href="contatti.html"><i>Book a call</i><s>&rarr;</s></a>
-    </article>
   </div>
 </section>
-
-<!-- E. Perché noi (pattern: 6 schede con icona) -->
 <section class="band ox" id="why" aria-labelledby="whyT">
   <div class="wrap">
-    <div class="ox-head"><h2 id="whyT">Why businesses choose 21studio.</h2></div>
+    <div class="ox-head"><h2 id="whyT">Why companies choose 21studio.</h2></div>
     <div class="why">
-      <article class="ox-card"><span class="ox-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9.5 4.5a3 3 0 0 0-3 3 3 3 0 0 0-2 5 3 3 0 0 0 2 5 3 3 0 0 0 5.5 1.5V6a2.5 2.5 0 0 0-2.5-1.5zM14.5 4.5a3 3 0 0 1 3 3 3 3 0 0 1 2 5 3 3 0 0 1-2 5 3 3 0 0 1-5.5 1.5"/></svg></span><h3>One shared brain</h3><p>Every agent reads your offer, prices, tone and rules before it acts. Nobody starts from a blank page.</p></article>
-      <article class="ox-card"><span class="ox-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 7V3M15 7V3M6 7h12v4a6 6 0 0 1-12 0zM12 17v4"/></svg></span><h3>Works in your tools</h3><p>Gmail, WhatsApp, Shopify, your sheets. The agent works where you already do.</p></article>
-      <article class="ox-card"><span class="ox-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l2.2 5.3L20 9l-4.4 3.8L17 18.5 12 15.6 7 18.5l1.4-5.7L4 9l5.8-.7z"/></svg></span><h3>Built on the AI you trust</h3><p>Claude, ChatGPT or Gemini, whichever fits the job, on an account in your name.</p></article>
-      <article class="ox-card"><span class="ox-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span><h3>Works while you sleep</h3><p>Every morning, every Friday, on every new request. The result waits for you.</p></article>
-      <article class="ox-card"><span class="ox-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.5 3.2 8 7.5 9.5 4.3-1.5 7.5-5 7.5-9.5V6z"/><path d="m9 12 2 2 4-4"/></svg></span><h3>Nothing goes out without your yes</h3><p>Drafts wait for you. You decide what it may do on its own, and when.</p></article>
-      <article class="ox-card"><span class="ox-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/></svg></span><h3>Pay once</h3><p>No subscription required. The AI usage is billed by the provider, at cost, with no markup.</p></article>
+      <article class="ox-card"><span class="ox-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9.5 4.5a3 3 0 0 0-3 3 3 3 0 0 0-2 5 3 3 0 0 0 2 5 3 3 0 0 0 5.5 1.5V6a2.5 2.5 0 0 0-2.5-1.5zM14.5 4.5a3 3 0 0 1 3 3 3 3 0 0 1 2 5 3 3 0 0 1-2 5 3 3 0 0 1-5.5 1.5"/></svg></span><h3>One shared brain</h3><p>Every agent reads your offer, prices, tone and rules before acting. No one starts from scratch.</p></article>
+      <article class="ox-card"><span class="ox-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 7V3M15 7V3M6 7h12v4a6 6 0 0 1-12 0zM12 17v4"/></svg></span><h3>Works in your tools</h3><p>Gmail, WhatsApp, Shopify, your spreadsheets. The agent works where you already work.</p></article>
+      <article class="ox-card"><span class="ox-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l2.2 5.3L20 9l-4.4 3.8L17 18.5 12 15.6 7 18.5l1.4-5.7L4 9l5.8-.7z"/></svg></span><h3>Built on the AI you trust</h3><p>Claude, ChatGPT or Gemini, whichever fits the job best, on an account in your name.</p></article>
+      <article class="ox-card"><span class="ox-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span><h3>Works while you sleep</h3><p>Every morning, every Friday, with every new request. The result is waiting for you.</p></article>
+      <article class="ox-card"><span class="ox-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.5 3.2 8 7.5 9.5 4.3-1.5 7.5-5 7.5-9.5V6z"/><path d="m9 12 2 2 4-4"/></svg></span><h3>Nothing goes out without your yes</h3><p>Drafts wait for you. You decide what it can do on its own, and when.</p></article>
+      <article class="ox-card"><span class="ox-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/></svg></span><h3>Pay once</h3><p>No mandatory subscription. AI usage is billed by the provider, at cost, with no markup.</p></article>
     </div>
   </div>
 </section>
@@ -2599,26 +2251,26 @@ footer.ft a:focus-visible{outline:2px solid #B7C17E;outline-offset:3px;border-ra
 <section class="band ox alt" id="compare" aria-labelledby="cmpT">
   <div class="wrap">
     <div class="ox-head">
-      <h2 id="cmpT">21studio next to what you know.</h2>
-      <p>Most options give you one piece: a chat, a workflow, a person. We give you agents that do the whole job.</p>
+      <h2 id="cmpT">21studio compared with what you know.</h2>
+      <p>Almost every alternative gives you one piece: a chat, an automation, a person. We give you agents that do the whole job.</p>
     </div>
-    <p class="cmp-hint">Swipe to compare &rarr;</p>
+    <p class="cmp-hint">Scroll to compare →</p>
     <div class="cmp-wrap" data-ovok tabindex="0" role="region" aria-label="Comparison table">
       <table class="cmp">
         <thead><tr><td></td>
           <th scope="col" class="us"><b>21studio</b><span>Agents built for you</span></th>
           <th scope="col"><b>AI chat apps</b><span>Assistants</span></th>
-          <th scope="col"><b>Automation tools</b><span>Workflow builders</span></th>
+          <th scope="col"><b>Automation tools</b><span>Workflows to build</span></th>
           <th scope="col"><b>Agencies &amp; freelancers</b><span>People, by the hour</span></th>
           <th scope="col"><b>A new hire</b><span>One more salary</span></th></tr></thead>
         <tbody>
-          <tr><th scope="row">Works on its own</th><td class="us y">On a schedule, while you&rsquo;re away</td><td>Only when you ask</td><td class="y">Runs steps you build and maintain</td><td>In working hours</td><td>In working hours</td></tr>
-          <tr><th scope="row">Knows your business</th><td class="us y">Tuned to your offer, tone and rules</td><td>Starts over in every chat</td><td>Knows only its own steps</td><td>After a long briefing</td><td class="y">After weeks of training</td></tr>
-          <tr><th scope="row">Uses your tools</th><td class="us y">Gmail, WhatsApp, Shopify, your files</td><td>Some connectors</td><td class="y">Its core strength</td><td>Their own tools</td><td class="y">Your tools</td></tr>
-          <tr><th scope="row">Asks before acting</th><td class="us y">Drafts wait for your yes</td><td>Not built for it</td><td>If you build the step</td><td class="y">Usually</td><td class="y">Usually</td></tr>
-          <tr><th scope="row">Who sets it up</th><td class="us y">We do. You don&rsquo;t lift a finger</td><td>You, every time</td><td>You, or a specialist</td><td class="y">They do</td><td>You train them</td></tr>
-          <tr><th scope="row">How you pay</th><td class="us y">Once, from &euro;149 + VAT. Or a plan from &euro;79/month</td><td>Monthly subscription</td><td>Monthly subscription</td><td>Retainer or hourly</td><td>Monthly salary</td></tr>
-          <tr><th scope="row">Who owns it</th><td class="us y">You: agent, code and data</td><td>The platform</td><td>You, on their platform</td><td>Depends on the contract</td><td>Leaves when they leave</td></tr>
+          <tr><th scope="row">Works on its own</th><td class="us y">On a set schedule, even when you’re away</td><td>Only when you ask</td><td class="y">Runs the steps you build and maintain</td><td>During working hours</td><td>During working hours</td></tr>
+          <tr><th scope="row">Knows your business</th><td class="us y">Tuned to your offer, tone and rules</td><td>Starts from scratch every chat</td><td>Knows only its own steps</td><td>After long explanations</td><td class="y">After weeks of training</td></tr>
+          <tr><th scope="row">Uses your tools</th><td class="us y">Gmail, WhatsApp, Shopify, your files</td><td>Some integrations</td><td class="y">Its strong point</td><td>Their tools</td><td class="y">Your tools</td></tr>
+          <tr><th scope="row">Asks before acting</th><td class="us y">Drafts wait for your yes</td><td>Not built for this</td><td>If you build the step</td><td class="y">Usually</td><td class="y">Usually</td></tr>
+          <tr><th scope="row">Who sets it up</th><td class="us y">We do. You don’t lift a finger</td><td>You, every time</td><td>You, or a technician</td><td class="y">They do</td><td>You train them</td></tr>
+          <tr><th scope="row">How you pay</th><td class="us y">Once, from €1,500 + VAT. Pay only if it works</td><td>Monthly subscription</td><td>Monthly subscription</td><td>Monthly retainer or hourly</td><td>Monthly salary</td></tr>
+          <tr><th scope="row">Who owns it</th><td class="us y">You: agent, code and data</td><td>The platform</td><td>You, on their platform</td><td>Depends on the contract</td><td>Leaves with the person</td></tr>
         </tbody>
       </table>
     </div>
@@ -2628,49 +2280,24 @@ footer.ft a:focus-visible{outline:2px solid #B7C17E;outline-offset:3px;border-ra
 
 <!-- G. Il lavoro ripetitivo (pattern orbitagents "Replace the stack": strumento di terzi con prezzo annuo vs agente una tantum.
      Prezzi verificati sulle pagine ufficiali il 31/10/2026, piano base annuale, 1 utente, arrotondati per difetto: fonti in note-design.md) -->
-<section class="band ox" id="busywork" aria-labelledby="bwT">
-  <div class="wrap">
-    <div class="ox-head">
-      <h2 id="bwT">Replace the busywork. And the subscriptions.</h2>
-      <p>Each job below needs a paid tool today, billed every year. The agent does the same job, and you pay for it once. It costs less in the first year.</p>
-    </div>
-    <div class="bw ox-card">
-      <table>
-        <thead><tr><th scope="col">The job</th><th scope="col">The tool you&rsquo;d pay for</th><th scope="col" class="yr">Per year</th><th scope="col">The agent</th><th scope="col" class="pr">Once</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Finding new clients</th><td class="tool"><b>Instantly</b><small>Growth plan</small></td><td class="yr">$451</td><td class="ag"><a href="servizi/agenti/trova-clienti.html">Lead Finder</a></td><td class="pr">&euro;490</td></tr>
-          <tr><th scope="row">Posting every week</th><td class="tool"><b>Metricool</b><small>Starter plan</small></td><td class="yr">$240</td><td class="ag"><a href="servizi/agenti/social.html">Social</a></td><td class="pr">&euro;249</td></tr>
-          <tr><th scope="row">Quotes and contracts</th><td class="tool"><b>PandaDoc</b><small>Starter, 1 seat</small></td><td class="yr">$228</td><td class="ag"><a href="servizi/agenti/documenti.html">Documents</a></td><td class="pr">&euro;249</td></tr>
-          <tr><th scope="row">Watching competitors&rsquo; ads</th><td class="tool"><b>Foreplay</b><small>Basic plan</small></td><td class="yr">$588</td><td class="ag"><a href="servizi/agenti/annunci-concorrenti.html">Competitor Ads</a></td><td class="pr">&euro;249</td></tr>
-          <tr><th scope="row">Chasing late payments</th><td class="tool"><b>InvoiceSherpa</b><small>Sole Proprietor, + 1% of paid invoices</small></td><td class="yr">$492</td><td class="ag"><a href="servizi/agenti/solleciti-pagamenti.html">Payment Reminders</a> <span class="soon">Coming soon</span></td><td class="pr">&euro;149</td></tr>
-          <tr><th scope="row">Answering the phone</th><td class="tool"><b>My AI Front Desk</b><small>Business, 200 minutes a month</small></td><td class="yr">$948</td><td class="ag"><a href="servizi/agenti/assistenza-telefono.html">Phone Support</a> <span class="soon">Coming soon</span></td><td class="pr">&euro;490</td></tr>
-        </tbody>
-        <tfoot><tr><th scope="row">Six jobs</th><td>Separate tools</td><td class="yr">$2,947<small>/year, every year</small></td><td>Six agents</td><td class="pr">&euro;1,876<small> once</small></td></tr></tfoot>
-      </table>
-    </div>
-    <div class="bw-full"><div><b>Full company: all 16 available agents.</b><span>One by one they cost &euro;4,307. Together, one price.</span></div><strong>&euro;2,490<small>once + VAT</small></strong></div>
-    <p class="bw-note">Typical entry plan prices, checked on 31 October 2026 on each vendor&rsquo;s pricing page: annual billing, one user, in US dollars as listed, rounded down, before tax. Higher limits cost more. Our prices + VAT include installation, tuning and 30 days of support; the AI service runs on an account in your name, billed by the provider at cost. Tool names belong to their owners.</p>
-    <div class="ox-ctas"><a class="b su" href="contatti.html"><i>Book a call</i><s>&rarr;</s></a></div>
-  </div>
-</section>
 
 <!-- H. Fiducia (pattern: 3 schede con elenco + una scheda "chi c'è dietro") -->
 <section class="band ox alt" id="trust" aria-labelledby="trT">
   <div class="wrap">
     <div class="ox-head">
-      <h2 id="trT">Built to be trusted with your business.</h2>
-      <p>Your accounts, your clients, your data. Here is how we keep them safe.</p>
+      <h2 id="trT">You can trust it with your business.</h2>
+      <p>Your accounts, your clients, your data. Here’s how we protect them.</p>
     </div>
     <div class="tr">
       <article class="ox-card"><span class="ox-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.5 3.2 8 7.5 9.5 4.3-1.5 7.5-5 7.5-9.5V6z"/><path d="m9 12 2 2 4-4"/></svg></span><h3>You stay in control</h3>
-        <ul><li>Drafts wait for your yes before anything is sent</li><li>You decide what the agent may do alone</li><li>Every action is logged: who, what, when</li></ul></article>
+        <ul><li>Drafts wait for your yes before going out</li><li>You decide what the agent can do on its own</li><li>Every action is logged: who, what, when</li></ul></article>
       <article class="ox-card"><span class="ox-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="m11 12 8-8M16 7l2 2M14 9l2 2"/></svg></span><h3>Security first</h3>
-        <ul><li>Runs on accounts in your name</li><li>Your passwords and keys stay with you</li><li>Agents only touch the tools you allow</li></ul></article>
+        <ul><li>Works on accounts in your name</li><li>Passwords and keys stay with you</li><li>Agents only use the tools you allow</li></ul></article>
       <article class="ox-card"><span class="ox-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg></span><h3>Your data is yours</h3>
         <ul><li>It stays in your tools and accounts</li><li>Never used for other clients</li><li>Never shared with anyone</li></ul></article>
-      <article class="ox-card"><span class="ox-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="9.5" r="2.4"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0M14.5 18.5a4 4 0 0 1 6-3.4"/></svg></span><h3>A real team behind it</h3>
-        <p>21studio installs, tunes and supports every agent. For 30 days after launch, write to us anytime and we fix it.</p>
-        <a class="lk" href="contatti.html">Write to us &rarr;</a></article>
+      <article class="ox-card"><span class="ox-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="9.5" r="2.4"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0M14.5 18.5a4 4 0 0 1 6-3.4"/></svg></span><h3>There’s a real team behind it</h3>
+        <p>21studio installs, fine-tunes and looks after every agent. For 30 days from launch, message us anytime and we fix it.</p>
+        <a class="lk" href="contatti.html">Message us →</a></article>
     </div>
   </div>
 </section>
@@ -2679,27 +2306,27 @@ footer.ft a:focus-visible{outline:2px solid #B7C17E;outline-offset:3px;border-ra
 <section class="band ox" id="control" aria-labelledby="mcT">
   <div class="wrap">
     <div class="ox-head">
-      <span class="ox-eb">Mission control</span>
+      <span class="ox-eb">Control center</span>
       <h2 id="mcT">Every agent reports to you.</h2>
-      <p>One feed for everything your agents did. Approve, reply or redirect from your inbox or WhatsApp.</p>
+      <p>One list for everything your agents have done. Approve, reply or correct from your email or WhatsApp.</p>
     </div>
     <div class="mc ox-dots">
       <div class="mc-feed ox-card">
         <header><b>21studio · this morning</b><span class="ox-tag">Example · sample data</span></header>
         <ol class="mc-rows" id="mcRows" aria-label="Agent activity, example">
-          <li><svg class="app" viewBox="0 0 32 32" aria-hidden="true"><defs><radialGradient id="aIg" cx="30%" cy="107%" r="150%"><stop offset="0" stop-color="#FFDD55"/><stop offset=".1" stop-color="#FFDD55"/><stop offset=".5" stop-color="#FF543E"/><stop offset="1" stop-color="#C837AB"/></radialGradient></defs><rect width="32" height="32" rx="8" fill="url(#aIg)"/><path fill="#fff" transform="translate(7 7) scale(.75)" d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg><div><b>Social</b><span>Thursday&rsquo;s post is scheduled</span></div><span class="ox-pill ok">Done</span><time>08:45</time></li>
-          <li><svg class="app" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#635BFF"/><use href="#lg-stripe" x="7" y="7" width="18" height="18"/></svg><div><b>Payment Reminders</b><span>Reminder for invoice 112 ready</span></div><span class="ox-pill wait">Needs you</span><time>08:37</time></li>
-          <li><svg class="app" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="aDoc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5A9BFF"/><stop offset="1" stop-color="#2B6BE6"/></linearGradient></defs><rect width="32" height="32" rx="8" fill="url(#aDoc)"/><path d="M11 7h7.5l4.5 4.5V24a1 1 0 0 1-1 1H11a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1z" fill="#fff"/><path d="M18.5 7v3.5a1 1 0 0 0 1 1H23z" fill="#CFE0FF"/><path d="M12.8 15h6.4M12.8 18h6.4M12.8 21h4" stroke="#2B6BE6" stroke-width="1.4" stroke-linecap="round"/></svg><div><b>Documents</b><span>Quote drafted from last night&rsquo;s request</span></div><span class="ox-pill ok">Done</span><time>08:23</time></li>
-          <li><svg class="app" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="aLf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#34D399"/><stop offset="1" stop-color="#0E9F6E"/></linearGradient></defs><rect width="32" height="32" rx="8" fill="url(#aLf)"/><circle cx="14.5" cy="14.5" r="5.5" fill="none" stroke="#fff" stroke-width="2.4"/><path d="m18.6 18.6 5 5" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg><div><b>Lead Finder</b><span>4 emails to local companies, ready to send</span></div><span class="ox-pill wait">Needs you</span><time>08:11</time></li>
-          <li><svg class="app" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#fff"/><use href="#lg-meta" x="6" y="6" width="20" height="20"/></svg><div><b>Competitor Ads</b><span>7 new ads, two ideas worth testing</span></div><span class="ox-pill ok">Done</span><time>08:04</time></li>
-          <li><svg class="app" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="aMail" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3FC3FF"/><stop offset="1" stop-color="#1A6DF0"/></linearGradient></defs><rect width="32" height="32" rx="8" fill="url(#aMail)"/><rect x="7" y="10" width="18" height="12.5" rx="1.8" fill="#fff"/><path d="m7.6 10.8 8.4 6.6 8.4-6.6" fill="none" stroke="#9CC3F5" stroke-width="1.3" stroke-linejoin="round"/></svg><div><b>Email</b><span>Night mail sorted: 3 urgent on top</span></div><span class="ox-pill ok">Done</span><time>07:52</time></li>
+          <li><svg class="app" viewBox="0 0 32 32" aria-hidden="true"><defs><radialGradient id="aIg" cx="30%" cy="107%" r="150%"><stop offset="0" stop-color="#FFDD55"/><stop offset=".1" stop-color="#FFDD55"/><stop offset=".5" stop-color="#FF543E"/><stop offset="1" stop-color="#C837AB"/></radialGradient></defs><rect width="32" height="32" rx="8" fill="url(#aIg)"/><path fill="#fff" transform="translate(7 7) scale(.75)" d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg><div><b>Social</b><span>Thursday post scheduled</span></div><span class="ox-pill ok">Done</span><time>08:45</time></li>
+          <li><svg class="app" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#635BFF"/><use href="#lg-stripe" x="7" y="7" width="18" height="18"/></svg><div><b>Payment Reminders</b><span>Invoice 112 reminder ready</span></div><span class="ox-pill wait">Needs your ok</span><time>08:37</time></li>
+          <li><svg class="app" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="aDoc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5A9BFF"/><stop offset="1" stop-color="#2B6BE6"/></linearGradient></defs><rect width="32" height="32" rx="8" fill="url(#aDoc)"/><path d="M11 7h7.5l4.5 4.5V24a1 1 0 0 1-1 1H11a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1z" fill="#fff"/><path d="M18.5 7v3.5a1 1 0 0 0 1 1H23z" fill="#CFE0FF"/><path d="M12.8 15h6.4M12.8 18h6.4M12.8 21h4" stroke="#2B6BE6" stroke-width="1.4" stroke-linecap="round"/></svg><div><b>Documents</b><span>Quote from yesterday’s request</span></div><span class="ox-pill ok">Done</span><time>08:23</time></li>
+          <li><svg class="app" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="aLf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#34D399"/><stop offset="1" stop-color="#0E9F6E"/></linearGradient></defs><rect width="32" height="32" rx="8" fill="url(#aLf)"/><circle cx="14.5" cy="14.5" r="5.5" fill="none" stroke="#fff" stroke-width="2.4"/><path d="m18.6 18.6 5 5" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg><div><b>Find Clients</b><span>4 emails to local companies, ready</span></div><span class="ox-pill wait">Needs your ok</span><time>08:11</time></li>
+          <li><svg class="app" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#fff"/><use href="#lg-meta" x="6" y="6" width="20" height="20"/></svg><div><b>Competitor Ads</b><span>7 new ads, 2 ideas to try</span></div><span class="ox-pill ok">Done</span><time>08:04</time></li>
+          <li><svg class="app" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="aMail" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3FC3FF"/><stop offset="1" stop-color="#1A6DF0"/></linearGradient></defs><rect width="32" height="32" rx="8" fill="url(#aMail)"/><rect x="7" y="10" width="18" height="12.5" rx="1.8" fill="#fff"/><path d="m7.6 10.8 8.4 6.6 8.4-6.6" fill="none" stroke="#9CC3F5" stroke-width="1.3" stroke-linejoin="round"/></svg><div><b>Email</b><span>Overnight mail: 3 urgent at the top</span></div><span class="ox-pill ok">Done</span><time>07:52</time></li>
         </ol>
       </div>
       <div class="mc-side">
         <article class="ox-card"><small>Agents at work</small><p class="n">6 <em>this morning</em></p>
-          <div class="mc-icons" aria-hidden="true"><span class="db-av">EM</span><span class="db-av">CA</span><span class="db-av">LF</span><span class="db-av">DO</span><span class="db-av">PR</span><span class="db-av">SO</span></div></article>
-        <article class="ox-card"><small>Waiting for your yes</small><p class="n">2</p><p>Reply &ldquo;OK&rdquo; to the email or message and they go. Until then, nothing moves.</p></article>
-        <article class="ox-card mc-phone"><span class="ox-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="18" rx="3"/><path d="M10 17h4"/></svg></span><div><b>On your phone too</b><p style="margin-top:2px">Updates arrive in WhatsApp or email. No new app to learn.</p></div></article>
+          <div class="mc-icons" aria-hidden="true"><span class="db-av">EM</span><span class="db-av">AC</span><span class="db-av">TC</span><span class="db-av">DO</span><span class="db-av">SP</span><span class="db-av">SO</span></div></article>
+        <article class="ox-card"><small>Waiting for your yes</small><p class="n">2</p><p>Reply “OK” to the email or message and they go. Until then, nothing moves.</p></article>
+        <article class="ox-card mc-phone"><span class="ox-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="18" rx="3"/><path d="M10 17h4"/></svg></span><div><b>On your phone too</b><p style="margin-top:2px">Updates arrive on WhatsApp or by email. No new app to learn.</p></div></article>
       </div>
     </div>
   </div>
@@ -2708,104 +2335,59 @@ footer.ft a:focus-visible{outline:2px solid #B7C17E;outline-offset:3px;border-ra
 <!-- ============ PREZZI: indicazione "da", sempre con contatto (niente acquisto online) ============ -->
 <!-- ============ IL PERCORSO: cosa succede quando ci contatti (mappa orizzontale della v3 portata a 4 passi: cerchi sulla linea, una scheda per passo).
      "How it works" spiega come lavorano gli agenti; qui i 4 passi dal primo contatto. Linea che si riempie e passo attivo con lo scroll (js/home-orbit.js, blocco "percorso"). ============ -->
+
 <section class="band ox alt" id="journey" aria-labelledby="jrT">
+  <span id="how-it-works" class="pa-anchor"></span>
   <div class="wrap">
     <div class="ox-head">
-      <span class="ox-eb">When you get in touch</span>
-      <h2 id="jrT">From one call to a business that doesn&rsquo;t stop.</h2>
-      <p>Four steps from the first call to agents at work. Nothing starts without your yes.</p>
+      <span class="ox-eb">How it works</span>
+      <h2 id="jrT">Your system, first version in 48 hours.</h2>
+      <p>Four steps from first message to a working system. Nothing goes out without your yes.</p>
     </div>
     <div class="jr" id="jr">
       <span class="jr-line" aria-hidden="true"><i></i></span>
       <ol class="jr-ol">
       <li class="jr-s"><span class="jr-d" aria-hidden="true">01</span>
         <span class="jr-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3.5l1.7 4.3-2.2 1.4a11 11 0 0 0 5.3 5.3l1.4-2.2L19 14.5V18a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span>
-        <h3>Free mapping call</h3><p class="jr-k">A diagnosis, not a pitch.</p><p>30 minutes on where you lose time and money, and which agents fit.</p>
-        <div class="jr-f"><s aria-hidden="true">&#10003;</s>30 min &middot; free</div></li>
+        <h3>You message us</h3><p class="jr-k">Tell us how you work.</p><p>We figure out which jobs to hand to agents. If it makes sense, we book a free call.</p>
+        <div class="jr-f"><s aria-hidden="true">&#10003;</s>Free</div></li>
       <li class="jr-s"><span class="jr-d" aria-hidden="true">02</span>
         <span class="jr-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3.5 6v14L9 18l6 2 5.5-2V4L15 6z"/><path d="M9 4v14M15 6v14"/></svg></span>
-        <h3>Your plan in 48 hours</h3><p class="jr-k">Every step on paper, before you spend a euro.</p><p>Which agents, in what order, what they connect to and where you give the yes. With a video of a system like yours running.</p>
-        <div class="jr-f"><s aria-hidden="true">&#10003;</s>Map + video in 48h</div></li>
+        <h3>Written proposal</h3><p class="jr-k">Everything in black and white.</p><p>Which agents, what each one does, which tools it connects, price and deposit. Before we start.</p>
+        <div class="jr-f"><s aria-hidden="true">&#10003;</s>Fixed price</div></li>
       <li class="jr-s"><span class="jr-d" aria-hidden="true">03</span>
         <span class="jr-i"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></svg></span>
-        <h3>Install &amp; tune</h3><p class="jr-k">The agents start doing the work.</p><p>We build on your real context, connect your tools and hand it to your team.</p>
-        <div class="jr-f"><s aria-hidden="true">&#10003;</s>Agents live</div></li>
+        <h3>Deposit and 48 hours</h3><p class="jr-k">The system starts working.</p><p>You pay the deposit and within 48 hours the first version is working on your processes.</p>
+        <div class="jr-f"><s aria-hidden="true">&#10003;</s>First version in 48 hours</div></li>
       <li class="jr-s"><span class="jr-d" aria-hidden="true">04</span>
         <span class="jr-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.2 7.5 9.5 4.3-1.3 7.5-4.9 7.5-9.5V6z"/><path d="m8.8 12 2.2 2.2 4.2-4.4"/></svg></span>
-        <h3>30 days of support</h3><p class="jr-k">We stay until it runs on its own.</p><p>We watch it run and fix the edge cases. Then it&rsquo;s yours.</p>
+        <h3>Try it, then decide</h3><p class="jr-k">Pay only if you’re satisfied.</p><p>Otherwise you pay nothing. Then 30 days of support included, until it’s perfect.</p>
         <div class="jr-f"><s aria-hidden="true">&#10003;</s>30 days included</div></li>
       </ol>
     </div>
   </div>
 </section>
-
 <section class="band" id="garanzia">
   <span id="pricing" class="pa-anchor"></span>
   <div class="wrap">
     <div class="gar up">
       <span class="lab">Pricing</span>
-      <h2>One price. Yours to keep.</h2>
-      <p class="body">Fixed prices, paid once. Installation, tuning to your business and 30 days of support included. Run it on your machine for &euro;0/month, or on our server with optional Support.</p>
-      <ol class="gpassi gprezzi">
-        <li><b>&euro;149</b><span>Simple agents: one job, like Summaries or Instagram DM</span></li>
-        <li><b>&euro;249</b><span>Mid agents: more steps and your tools, like Social or Documents</span></li>
-        <li><b>&euro;490</b><span>Advanced agents: a whole process, like Lead Finder or Coordinator</span></li>
-      </ol>
-      <p class="gmese"><a class="mlink" href="abbonamento.html">Prefer monthly? Plans from &euro;79/month, AI credits included <span aria-hidden="true">&rarr;</span></a></p>
+      <h2>A clear price, before we start.</h2>
+      <p class="body">You pay once. First a deposit, then you try it: if you’re happy you pay the balance, otherwise you pay nothing. 30 days of support included, until it’s perfect.</p>
       <div class="gpack">
-        <div><h3>Department pack</h3><p>Every available agent in a department, 25% off the sum.</p>
-          <ul>
-            <li><span>Leadership · 4 agents</span><b>&euro;770<small>vs &euro;1,037</small></b></li>
-            <li><span>Social · 4 agents</span><b>&euro;590<small>vs &euro;796</small></b></li>
-            <li><span>Websites &amp; e-commerce · 3 agents</span><b>&euro;740<small>vs &euro;988</small></b></li>
-            <li><span>Sales · 2 agents</span><b>&euro;550<small>vs &euro;739</small></b></li>
-          </ul></div>
-        <div class="gfull"><h3>Full company</h3><p>All 16 available agents, working as one team. One by one: &euro;4,307.</p>
-          <p class="n">&euro;2,490<small>once</small></p><p>You keep &euro;1,817.</p></div>
+        <div class="gfull" style="grid-column:1/-1"><h3>Custom AI system</h3><p>Several agents working together on your company’s processes, with a coordinator. First version in 48 hours.</p>
+          <p class="n">from €1,500<small>one-off</small></p><ul class="g-off"><li><b>Deposit, then you try it.</b> Pay only if it works, otherwise you pay nothing.</li><li><b>Then you pay nothing more.</b> No mandatory subscription.</li><li><b>30 days of support included,</b> for anything, until it’s perfect.</li></ul><p><a class="hlink" href="index.html#garanzia" style="color:#B7C17E">See how it works &rarr;</a></p></div>
       </div>
-      <ol class="gpassi gextra">
-        <li><b>Support, optional &middot; from &euro;49/month + VAT</b><span>Server included. Fixes, updates and new processes. <a class="hlink" href="piano-di-mantenimento.html">See Support</a></span></li>
-        <li><b>Custom systems &middot; priced on a call</b><span>Several departments working together, built around your business. <a class="hlink" href="contatti.html">Book a call</a></span></li>
-      </ol>
-      <p class="gposti"><b>One-time, + VAT.</b> Every agent is tuned to your business, so it starts with a call.</p>
+      <p class="gposti"><b>+ VAT.</b> You’ll find the exact price in the written proposal, before we start.</p>
       <div class="bs" style="flex-direction:row;flex-wrap:wrap;justify-content:center">
-        <a class="b su" href="contatti.html"><i>Book a call</i><s>&rarr;</s></a>
-        <a class="b suv" href="servizi/agenti/index.html"><i>See the agents</i><s>&rarr;</s></a>
+        <a class="b su" href="contatti.html"><i>Message us</i><s>&rarr;</s></a>
+        <a class="b suv" href="index.html#garanzia"><i>See pricing</i><s>&rarr;</s></a>
       </div>
     </div>
   </div>
 </section>
 
 <!-- ============ DOVE GIRA: scritta da zero (la v3 traduceva vaylostudios.com, vedi 01b). Una sola scheda divisa in due, fascia comune sotto ============ -->
-<section class="band ox alt" id="where-it-runs" aria-labelledby="wrT">
-  <div class="wrap">
-    <div class="ox-head">
-      <span class="lab">Where it runs</span>
-      <h2 id="wrT">Your agents. Your choice of home.</h2>
-      <p>Bought once, they&rsquo;re yours either way. Pick the computer they live on.</p>
-    </div>
-    <div class="wr ox-card">
-      <div class="wr-opt">
-        <i class="pp-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="3.5" width="16" height="7" rx="2"/><rect x="4" y="13.5" width="16" height="7" rx="2"/><path d="M8 7h.01M8 17h.01" stroke-width="2.6"/><path d="M12 7h4M12 17h4"/></svg></i>
-        <h3>On our server</h3>
-        <p class="wr-price"><span>from</span><b>&euro;49</b><span>/month + VAT</span></p>
-        <p class="wr-note">Included in Support, for the whole company, not per agent.</p>
-        <p>We keep your agents switched on, apply every update and keep an eye on each job they run. <a class="hlink" href="piano-di-mantenimento.html">See Support</a> <a class="hlink" href="abbonamento.html">or see the monthly plans <span aria-hidden="true">&rarr;</span></a></p>
-      </div>
-      <div class="wr-opt">
-        <i class="pp-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="11.5" rx="2"/><path d="M2 19.5h20"/></svg></i>
-        <h3>On your machine</h3>
-        <p class="wr-price"><b>&euro;0</b><span>/month</span></p>
-        <p class="wr-note">Your computer, or a server of your own. No plan needed.</p>
-        <p>We install the agents where you want them. Files and customer data stay under your roof.</p>
-      </div>
-      <ul class="wr-same">
-        <li><s>&#10003;</s>Same agents</li><li><s>&#10003;</s>Same memory</li><li><s>&#10003;</s>Paid once, yours to keep</li>
-      </ul>
-    </div>
-    <p class="wr-cta">Not sure which fits? <a class="hlink" href="contatti.html">We choose it with you on the call <span aria-hidden="true">&rarr;</span></a></p>
-  </div>
-</section>
 
 <!-- ============ SU MISURA ============ -->
 <section class="band" id="custom">
@@ -2813,12 +2395,12 @@ footer.ft a:focus-visible{outline:2px solid #B7C17E;outline-offset:3px;border-ra
   <div class="wrap">
     <div class="aios mis up">
       <div>
-        <span class="lab">Custom</span>
-        <h3>Need several departments working together?</h3>
+        <span class="lab">Single agents</span>
+        <h3>Need just one agent?</h3>
       </div>
       <div>
-        <p class="body">We design a complete system around your business: connected agents, with a Coordinator that routes the work and checks it before it goes out. It starts with a call, and you know the price before we begin.</p>
-        <div class="bs"><a class="b su" href="contatti.html"><i>Book a call</i><s>&rarr;</s></a></div>
+        <p class="body">If you need just one job done, like social posts or finding clients, our agents are ready, from €149 one-off.</p>
+        <div class="bs"><a class="b su" href="servizi/agenti/index.html"><i>See the agents</i><s>&rarr;</s></a></div>
       </div>
     </div>
   </div>
@@ -2827,19 +2409,19 @@ footer.ft a:focus-visible{outline:2px solid #B7C17E;outline-offset:3px;border-ra
 <!-- ============ DOMANDE ============ -->
 <section class="band ox alt" id="domande" aria-labelledby="fqT">
   <div class="wrap">
-    <div class="ox-head"><h2 id="fqT">Questions, answered.</h2><p>The short version. The rest we cover on the call.</p></div>
+    <div class="ox-head"><h2 id="fqT">Questions and answers.</h2><p>The short version. We cover the rest on a call.</p></div>
     <div class="fq">
-      <details open><summary>What exactly do I pay?</summary><p>Once, the agent&rsquo;s price: &euro;149, &euro;249 or &euro;490 + VAT, shown on its page. A whole department costs 25% less than its agents one by one; all 16 available agents cost &euro;2,490. Installation, tuning and 30 days of support included. After that, Support is optional: from &euro;49/month, server included.</p></details>
-      <details><summary>Can I pay monthly?</summary><p>Yes, with a plan: from &euro;79/month + VAT, with the agents you choose, AI credits, setup and our server included. Minimum 3 months, then cancel anytime. <a class="hlink" href="abbonamento.html">See the plans</a></p></details>
-      <details><summary>Can I buy an agent online right now?</summary><p>Not with one click. Every agent is set up for your business, so we start with a short call. You get a fixed price before anything begins.</p></details>
-      <details><summary>Any other costs?</summary><p>You pay us once, plus Support only if you want it. The agent runs on an AI service under an account in your name: you pay that usage straight to the provider, with no markup. On the call we tell you what it costs in your case.</p></details>
-      <details><summary>What happens after 30 days?</summary><p>The agent stays yours and keeps working: on your machine for &euro;0/month, or on our server with <a class="hlink" href="piano-di-mantenimento.html">Support</a> from &euro;49/month. No minimum term, cancel anytime.</p></details>
-      <details><summary>Do I need anyone technical?</summary><p>No. We install it and tune it. You read what the agent prepares and decide.</p></details>
-      <details><summary>Can it send emails or post on its own?</summary><p>Only if you decide so. By default it prepares everything and waits for your OK.</p></details>
-      <details><summary>What does &ldquo;Coming soon&rdquo; mean?</summary><p>We&rsquo;re building that agent. Join the waitlist from its page and we&rsquo;ll write when it&rsquo;s ready.</p></details>
-      <details><summary>Where does my data go?</summary><p>It stays in your tools and accounts. We don&rsquo;t use it for other clients and we don&rsquo;t share it with anyone.</p></details>
+      <details open><summary>What exactly do I pay?</summary><p>The custom system is paid once, from €1,500 + VAT: first a deposit, then you try it and, if you’re happy, you pay the balance; otherwise you pay nothing. The exact price is in the written proposal, before we start. If you need just one agent, the price is on its page, from €149 one-off.</p></details>
+      <details><summary>Can I pay monthly?</summary><p>Yes, with a plan: from €79/month + VAT, with the agents you choose, AI credits, setup and our server included. 3 months minimum, then cancel anytime. <a class="hlink" href="abbonamento.html">See the plans</a></p></details>
+      <details><summary>Can I buy an agent online, right now?</summary><p>Not with one click. Every agent is set up for your business, so we start with a short call. You get a fixed price before we start.</p></details>
+      <details><summary>Are there other costs?</summary><p>You pay us once, plus Support only if you want it. The agent works with an AI service, on an account in your name: you pay usage directly to the provider, with no markup. On the call we tell you what it costs in your case.</p></details>
+      <details><summary>What happens after the 30 days?</summary><p>The system stays yours and keeps working on your computer, at no extra cost. If you like, support continues with a monthly fee. There’s also a monthly fee if you’d rather we keep it running 24/7 on our servers.</p></details>
+      <details><summary>Do I need a technician?</summary><p>No. We install it and fine-tune it. You read what the agent prepares and decide.</p></details>
+      <details><summary>Can it send emails or post on its own?</summary><p>Only if you decide so. By default it prepares everything and waits for your ok.</p></details>
+      <details><summary>What does “Coming soon” mean?</summary><p>We’re building that agent. Join the waiting list on its page and we’ll message you when it’s ready.</p></details>
+      <details><summary>Where does my data go?</summary><p>It stays in your tools and accounts. We don’t use it for other clients and we don’t share it with anyone.</p></details>
     </div>
-    <div class="ox-ctas"><a class="b suv" href="contatti.html"><i>Write to us</i><s>&rarr;</s></a></div>
+    <div class="ox-ctas"><a class="b suv" href="contatti.html"><i>Message us</i><s>&rarr;</s></a></div>
   </div>
 </section>
 
@@ -2848,16 +2430,16 @@ footer.ft a:focus-visible{outline:2px solid #B7C17E;outline-offset:3px;border-ra
   <div class="wrap">
     <div class="end">
       <i class="hx-glow" aria-hidden="true"></i>
-      <span class="hx-eyebrow">Free 30-minute call</span>
-      <h2 id="endT">Put your first agent to work.</h2>
-      <p>Tell us how you work. We&rsquo;ll tell you which agent to start with, or if custom makes more sense. If it doesn&rsquo;t make sense, we&rsquo;ll say so.</p>
+      <span class="hx-eyebrow">Custom AI system</span>
+      <h2 id="endT">Take repetitive work out of your company.</h2>
+      <p>Tell us how your company works. We’ll tell you which processes agents can handle. If it doesn’t make sense, we’ll tell you.</p>
       <div class="end-card">
-        <b>What should your first agent do?</b>
+        <b>What work do you want off your plate?</b>
         <div class="ox-ctas">
-          <a class="b su" href="contatti.html"><i>Book a call</i><s>&rarr;</s></a>
-          <a class="b suv" href="servizi/agenti/index.html"><i>See the agents</i><s>&rarr;</s></a>
+          <a class="b su" href="contatti.html"><i>Message us</i><s>&rarr;</s></a>
+          <a class="b suv" href="index.html#garanzia"><i>See pricing</i><s>&rarr;</s></a>
         </div>
-        <ul><li>Free call</li><li>No commitment</li><li>Fixed price before we start</li></ul>
+        <ul><li>Free</li><li>No commitment</li><li>Price before we start</li></ul>
         <p class="end-mail">Prefer email? <a href="mailto:info@21studio.io">info@21studio.io</a></p>
       </div>
     </div>
@@ -2871,21 +2453,21 @@ footer.ft a:focus-visible{outline:2px solid #B7C17E;outline-offset:3px;border-ra
     <div class="ft-card">
       <div class="ft-top">
         <div class="ft-brand">
-          <a href="index.html" class="wm" aria-label="21studio, go to the home page">21STUDIO</a>
-          <p>An AI agent for every department of your business. Pay once. It&rsquo;s yours.</p>
+          <a href="index.html" class="wm" aria-label="21studio, home">21STUDIO</a>
+          <p>An AI agent for every department. Built on your business, it stays yours.</p>
           <a href="mailto:info@21studio.io">info@21studio.io</a>
         </div>
-        <nav class="ft-col" aria-label="Site">
-          <h3>Site</h3>
+        <nav class="ft-col" aria-label="Website">
+          <h3>Website</h3>
           <ul>
             <li><a href="servizi/agenti/index.html">Agents</a></li>
             <li><a href="index.html#how-it-works">How it works</a></li>
-            <li><a href="index.html#custom">Custom</a></li>
+            <li><a href="index.html#garanzia">Custom</a></li>
             <li><a href="contatti.html">Contact</a></li>
           </ul>
         </nav>
         <nav class="ft-col" aria-label="Contact">
-          <h3>Let&rsquo;s talk</h3>
+          <h3>Talk to us</h3>
           <ul>
             <li><a href="contatti.html">Book a call</a></li>
             <li><a href="mailto:info@21studio.io">info@21studio.io</a></li>
@@ -3455,7 +3037,7 @@ footer.ft a:focus-visible{outline:2px solid #B7C17E;outline-offset:3px;border-ra
       righe.forEach(function(r,n){
         var on=acc.indexOf(n)>-1;
         r.classList.toggle('is-on',on);
-        r.querySelector('u').textContent = on ? etich[n] : 'not active';
+        r.querySelector('u').textContent = on ? etich[n] : 'non attivo';
       });
     }
     function aggiorna(){
@@ -3508,7 +3090,7 @@ footer.ft a:focus-visible{outline:2px solid #B7C17E;outline-offset:3px;border-ra
     clearTimeout(chiudiTimer);
     menu.hidden=false;
     tog.setAttribute('aria-expanded','true');
-    tog.setAttribute('aria-label','Close the menu');
+    tog.setAttribute('aria-label','Chiudi il menu');
     requestAnimationFrame(function(){ mh.classList.add('is-open') });
     var primo=menu.querySelector('a');
     if(primo) primo.focus({preventScroll:true});
@@ -3517,7 +3099,7 @@ footer.ft a:focus-visible{outline:2px solid #B7C17E;outline-offset:3px;border-ra
     if(tog.getAttribute('aria-expanded')!=='true') return;
     mh.classList.remove('is-open');
     tog.setAttribute('aria-expanded','false');
-    tog.setAttribute('aria-label','Open the menu');
+    tog.setAttribute('aria-label','Apri il menu');
     chiudiTimer=setTimeout(function(){ menu.hidden=true }, RID?0:450);
     if(rimettiFocus) tog.focus({preventScroll:true});
   }
@@ -3538,7 +3120,6 @@ footer.ft a:focus-visible{outline:2px solid #B7C17E;outline-offset:3px;border-ra
 </script>
 <script src="js/home-orbit.js" defer></script>
 <script src="js/hero-ascii.js" defer></script>
-<script src="js/home-passi.js" defer></script>
 <script src="js/dashboard.js" defer></script>
 <script src="js/analisi.js" defer></script>
 <!-- "Book a call": prenotazione a passaggi in modale (catalogo agenti, piano, calendario di contatti.html) -->
