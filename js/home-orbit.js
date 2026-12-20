@@ -208,8 +208,9 @@
         : 'top:' + (a.top + a.height / 2 - r.top).toFixed(1) + 'px;bottom:auto;height:' + (b.top - a.top).toFixed(1) + 'px';
       if (RM) return;
       if (row) {
-        p = (H * .72 - r.top) / (r.height + H * .1);
-        if (p > 0) cur = Math.min(n - 1, Math.floor(p * n * 1.02));
+        /* la linea si riempie mentre i cerchi salgono dall'80% al 30% dello schermo; un cerchio si accende quando la linea lo raggiunge */
+        p = (H * .8 - a.top) / (H * .5);
+        if (p >= 0) cur = Math.min(n - 1, Math.floor(Math.min(1, p) * (n - 1) + 1e-6));
       } else {
         var mid = H * .55;
         p = (mid - a.top - a.height / 2) / (b.top - a.top);
